@@ -1,0 +1,358 @@
+sumber_atau_halaman_asal,path_lokal,jenis_asal,mime,dimensi
+https://demo.accordee.app/apps/excel.png,/sites/accordee/apps/excel.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/gcal.png,/sites/accordee/apps/gcal.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/notion.png,/sites/accordee/apps/notion.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/slack.png,/sites/accordee/apps/slack.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/stripe.png,/sites/accordee/apps/stripe.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/mesh/g1.jpg,/sites/accordee/chat/g1.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g2.jpg,/sites/accordee/chat/g2.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g3.jpg,/sites/accordee/chat/g3.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g4.jpg,/sites/accordee/chat/g4.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g5.jpg,/sites/accordee/chat/g5.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g6.jpg,/sites/accordee/chat/g6.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/avatars/a02.jpg,/sites/accordee/communications/a02.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a03.jpg,/sites/accordee/communications/a03.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a04.jpg,/sites/accordee/communications/a04.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a05.jpg,/sites/accordee/communications/a05.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a06.jpg,/sites/accordee/communications/a06.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a07.jpg,/sites/accordee/communications/a07.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a08.jpg,/sites/accordee/communications/a08.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a09.jpg,/sites/accordee/communications/a09.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a10.jpg,/sites/accordee/communications/a10.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a11.jpg,/sites/accordee/communications/a11.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a12.jpg,/sites/accordee/communications/a12.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a13.jpg,/sites/accordee/communications/a13.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a15.jpg,/sites/accordee/communications/a15.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a17.jpg,/sites/accordee/communications/a17.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a18.jpg,/sites/accordee/communications/a18.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a19.jpg,/sites/accordee/communications/a19.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a20.jpg,/sites/accordee/communications/a20.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a21.jpg,/sites/accordee/communications/a21.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a22.jpg,/sites/accordee/communications/a22.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a23.jpg,/sites/accordee/communications/a23.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a25.jpg,/sites/accordee/communications/a25.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a26.jpg,/sites/accordee/communications/a26.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a29.jpg,/sites/accordee/communications/a29.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/,/sites/accordee/communications/google.png,aset gambar dari konten halaman,image/png,128x128
+https://demo.accordee.app/customers/0,/sites/accordee/customer-dashboards/0.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/1,/sites/accordee/customer-dashboards/1.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/10,/sites/accordee/customer-dashboards/10.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/11,/sites/accordee/customer-dashboards/11.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/12,/sites/accordee/customer-dashboards/12.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/13,/sites/accordee/customer-dashboards/13.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/14,/sites/accordee/customer-dashboards/14.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/15,/sites/accordee/customer-dashboards/15.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/16,/sites/accordee/customer-dashboards/16.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/17,/sites/accordee/customer-dashboards/17.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/18,/sites/accordee/customer-dashboards/18.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/19,/sites/accordee/customer-dashboards/19.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/2,/sites/accordee/customer-dashboards/2.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/20,/sites/accordee/customer-dashboards/20.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/21,/sites/accordee/customer-dashboards/21.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/22,/sites/accordee/customer-dashboards/22.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/23,/sites/accordee/customer-dashboards/23.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/24,/sites/accordee/customer-dashboards/24.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/25,/sites/accordee/customer-dashboards/25.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/26,/sites/accordee/customer-dashboards/26.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/27,/sites/accordee/customer-dashboards/27.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/28,/sites/accordee/customer-dashboards/28.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/29,/sites/accordee/customer-dashboards/29.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/3,/sites/accordee/customer-dashboards/3.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/30,/sites/accordee/customer-dashboards/30.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/31,/sites/accordee/customer-dashboards/31.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/32,/sites/accordee/customer-dashboards/32.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/33,/sites/accordee/customer-dashboards/33.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/34,/sites/accordee/customer-dashboards/34.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/35,/sites/accordee/customer-dashboards/35.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/36,/sites/accordee/customer-dashboards/36.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/37,/sites/accordee/customer-dashboards/37.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/38,/sites/accordee/customer-dashboards/38.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/39,/sites/accordee/customer-dashboards/39.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/4,/sites/accordee/customer-dashboards/4.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/40,/sites/accordee/customer-dashboards/40.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/41,/sites/accordee/customer-dashboards/41.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/42,/sites/accordee/customer-dashboards/42.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/43,/sites/accordee/customer-dashboards/43.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/44,/sites/accordee/customer-dashboards/44.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/45,/sites/accordee/customer-dashboards/45.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/46,/sites/accordee/customer-dashboards/46.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/47,/sites/accordee/customer-dashboards/47.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/48,/sites/accordee/customer-dashboards/48.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/49,/sites/accordee/customer-dashboards/49.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/5,/sites/accordee/customer-dashboards/5.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/50,/sites/accordee/customer-dashboards/50.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/6,/sites/accordee/customer-dashboards/6.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/7,/sites/accordee/customer-dashboards/7.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/8,/sites/accordee/customer-dashboards/8.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers/9,/sites/accordee/customer-dashboards/9.json,kartu dan grafik milik pelanggan,application/json,
+https://demo.accordee.app/customers,/sites/accordee/customer-map.svg,geometri dari tampilan Map pelanggan,image/svg+xml,
+https://demo.accordee.app/home,/sites/accordee/dashboard-library.json,konten dan susunan kartu dashboard yang dapat ditambahkan,application/json,
+https://demo.accordee.app/apps/adobe.png,/sites/accordee/discovery/adobe.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/airtable.png,/sites/accordee/discovery/airtable.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/amazon.png,/sites/accordee/discovery/amazon.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps,/sites/accordee/discovery/api.svg,ikon sebaris dari katalog aplikasi,image/svg+xml,
+https://demo.accordee.app/apps/asana.png,/sites/accordee/discovery/asana.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/aws.png,/sites/accordee/discovery/aws.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/chatgpt.png,/sites/accordee/discovery/chatgpt.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/clickup.png,/sites/accordee/discovery/clickup.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/confluence.png,/sites/accordee/discovery/confluence.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/creativecloud.png,/sites/accordee/discovery/creativecloud.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps,/sites/accordee/discovery/csv.svg,ikon sebaris dari katalog aplikasi,image/svg+xml,
+https://demo.accordee.app/apps/discord.png,/sites/accordee/discovery/discord.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/dropbox.png,/sites/accordee/discovery/dropbox.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps,/sites/accordee/discovery/email.svg,ikon sebaris dari katalog aplikasi,image/svg+xml,
+https://demo.accordee.app/apps/evernote.png,/sites/accordee/discovery/evernote.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/figma.png,/sites/accordee/discovery/figma.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/framer.png,/sites/accordee/discovery/framer.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/freshbooks.png,/sites/accordee/discovery/freshbooks.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/gads.png,/sites/accordee/discovery/gads.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/ganalytics.png,/sites/accordee/discovery/ganalytics.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/gdrive.png,/sites/accordee/discovery/gdrive.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/github.png,/sites/accordee/discovery/github.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/gitlab.png,/sites/accordee/discovery/gitlab.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/gmeet.png,/sites/accordee/discovery/gmeet.png,logo aplikasi,image/png,160x160
+https://demo.accordee.app/apps/google.png,/sites/accordee/discovery/google.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/intercom.png,/sites/accordee/discovery/intercom.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/jira.png,/sites/accordee/discovery/jira.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/jirawm.png,/sites/accordee/discovery/jirawm.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/jsm.png,/sites/accordee/discovery/jsm.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/linear.png,/sites/accordee/discovery/linear.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/loom.png,/sites/accordee/discovery/loom.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/mailchimp.png,/sites/accordee/discovery/mailchimp.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/meta.png,/sites/accordee/discovery/meta.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/monday.png,/sites/accordee/discovery/monday.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/office.png,/sites/accordee/discovery/office.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/onedrive.png,/sites/accordee/discovery/onedrive.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/onenote.png,/sites/accordee/discovery/onenote.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/openai.png,/sites/accordee/discovery/openai.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/opsgenie.png,/sites/accordee/discovery/opsgenie.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/outlook.png,/sites/accordee/discovery/outlook.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/paypal.png,/sites/accordee/discovery/paypal.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/pinterest.png,/sites/accordee/discovery/pinterest.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/powerpoint.png,/sites/accordee/discovery/powerpoint.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/quickbooks.png,/sites/accordee/discovery/quickbooks.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/shopify.png,/sites/accordee/discovery/shopify.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/statuspage.png,/sites/accordee/discovery/statuspage.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/teams.png,/sites/accordee/discovery/teams.png,logo aplikasi,image/png,152x160
+https://demo.accordee.app/apps/telegram.png,/sites/accordee/discovery/telegram.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/treehouse.png,/sites/accordee/discovery/treehouse.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/trello.png,/sites/accordee/discovery/trello.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/uber.png,/sites/accordee/discovery/uber.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/webflow.png,/sites/accordee/discovery/webflow.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps,/sites/accordee/discovery/webhooks.svg,ikon sebaris dari katalog aplikasi,image/svg+xml,
+https://demo.accordee.app/apps/wise.png,/sites/accordee/discovery/wise.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/word.png,/sites/accordee/discovery/word.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/workflowy.png,/sites/accordee/discovery/workflowy.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/zapier.png,/sites/accordee/discovery/zapier.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/zendesk.png,/sites/accordee/discovery/zendesk.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/apps/zoom.png,/sites/accordee/discovery/zoom.png,logo aplikasi,image/png,128x128
+https://demo.accordee.app/documents,/sites/accordee/documents/library-1.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-10.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-11.csv,unduhan dari penampil dokumen,application/vnd.ms-excel,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-12.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-13.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-14.csv,unduhan dari penampil dokumen,application/vnd.ms-excel,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-15.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-16.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-17.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-18.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-19.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-2.csv,unduhan dari penampil dokumen,application/vnd.ms-excel,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-20.csv,unduhan dari penampil dokumen,application/vnd.ms-excel,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-21.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-22.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-23.csv,unduhan dari penampil dokumen,application/vnd.ms-excel,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-3.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-4.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-5.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-6.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-7.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-8.csv,unduhan dari penampil dokumen,application/vnd.ms-excel,
+https://demo.accordee.app/documents,/sites/accordee/documents/library-9.md,unduhan dari penampil dokumen,text/markdown,
+https://demo.accordee.app/_next/static/immutable/media/HedvigLettersSerif_Latin-s.p.35h2t4-aay5b9.woff2,/sites/accordee/hedvig.woff2,font sumber,,
+https://demo.accordee.app/_next/static/immutable/media/InterVariable_Latin-s.0rpdhg_4ubdtf.woff2,/sites/accordee/inter.woff2,font sumber,,
+https://demo.accordee.app/apps/teams.png,/sites/accordee/media/00df4d03d3-teams.png,berkas sumber,image/png,152x160
+https://demo.accordee.app/flags/australia.svg,/sites/accordee/media/03f970b6b3-australia.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/italy.svg,/sites/accordee/media/07ac0d39a8-italy.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/confluence.png,/sites/accordee/media/08814b642e-confluence.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/statuspage.png,/sites/accordee/media/099e0ffa2d-statuspage.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/clickup.png,/sites/accordee/media/0ac42936fa-clickup.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/paypal.png,/sites/accordee/media/0b1c218f33-paypal.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/thailand.svg,/sites/accordee/media/0e2ab0c46c-thailand.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/trello.png,/sites/accordee/media/0e7effe016-trello.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/meta.png,/sites/accordee/media/0e801320ee-meta.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/powerpoint.png,/sites/accordee/media/10cbc8e460-powerpoint.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/amazon-dark.png,/sites/accordee/media/14b7b60cd7-amazon-dark.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/treehouse.png,/sites/accordee/media/1520add9af-treehouse.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/openai.png,/sites/accordee/media/1597982d34-openai.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/ganalytics.png,/sites/accordee/media/190e61578b-ganalytics.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/indonesia.svg,/sites/accordee/media/19d584fa83-indonesia.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/mexico.svg,/sites/accordee/media/1f0b0bbe14-mexico.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/onedrive.png,/sites/accordee/media/20407a9818-onedrive.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/figma.png,/sites/accordee/media/2189b97953-figma.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/outlook.png,/sites/accordee/media/266a41d3f0-outlook.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/greece.svg,/sites/accordee/media/27449a49b0-greece.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/ireland.svg,/sites/accordee/media/27e3180132-ireland.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/france.svg,/sites/accordee/media/303ecef8f9-france.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/gads.png,/sites/accordee/media/3116a2d4e8-gads.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/sweden.svg,/sites/accordee/media/312aab2c7d-sweden.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/united-kingdom.svg,/sites/accordee/media/3a88814f83-united-kingdom.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/quickbooks.png,/sites/accordee/media/4704ed1578-quickbooks.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/norway.svg,/sites/accordee/media/4992c15658-norway.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/freshbooks.png,/sites/accordee/media/4aafc510c6-freshbooks.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/payments/paypal.svg,/sites/accordee/media/4ad137bda7-paypal.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/canada.svg,/sites/accordee/media/4b96f6bb2a-canada.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/south-africa.svg,/sites/accordee/media/4c6744933b-south-africa.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/morocco.svg,/sites/accordee/media/4cd44e1f71-morocco.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/nigeria.svg,/sites/accordee/media/5149f8ea7e-nigeria.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/webflow.png,/sites/accordee/media/51f802e97f-webflow.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/israel.svg,/sites/accordee/media/5267f13d4f-israel.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/switzerland.svg,/sites/accordee/media/548e5b61c0-switzerland.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/payments/revolut.svg,/sites/accordee/media/55027de680-revolut.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/amazon.png,/sites/accordee/media/550fcecca0-amazon.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/intercom.png,/sites/accordee/media/5513739662-intercom.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/egypt.svg,/sites/accordee/media/5541be3537-egypt.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/gmeet.png,/sites/accordee/media/555d4a9c6f-gmeet.png,berkas sumber,image/png,160x160
+https://demo.accordee.app/apps/aws.png,/sites/accordee/media/55abcdbad2-aws.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/chile.svg,/sites/accordee/media/564e3a9137-chile.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/malaysia.svg,/sites/accordee/media/58020e954a-malaysia.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/github.png,/sites/accordee/media/587ef8d6d6-github.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/peru.svg,/sites/accordee/media/5a4e9e7389-peru.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/aws-dark.png,/sites/accordee/media/5a684cbc49-aws-dark.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/russia.svg,/sites/accordee/media/5db829bd5a-russia.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/adobe.png,/sites/accordee/media/5ec145af06-adobe.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/mailchimp.png,/sites/accordee/media/5ef6a11957-mailchimp.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/china.svg,/sites/accordee/media/5fead0ec12-china.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/onenote.png,/sites/accordee/media/609e18ea8f-onenote.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/jsm.png,/sites/accordee/media/6444ae87c7-jsm.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/workflowy.png,/sites/accordee/media/6782dffaed-workflowy.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/dropbox.png,/sites/accordee/media/6abd87c860-dropbox.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/linear.png,/sites/accordee/media/6ad7035c70-linear.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/saudi-arabia.svg,/sites/accordee/media/6d17b55d5c-saudi-arabia.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/zendesk.png,/sites/accordee/media/6f9e66af39-zendesk.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/argentina.svg,/sites/accordee/media/70bff1a771-argentina.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/wise.png,/sites/accordee/media/7243457e6a-wise.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/framer.png,/sites/accordee/media/72eba09c46-framer.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/chatgpt.png,/sites/accordee/media/73dd4b948b-chatgpt.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/gdrive.png,/sites/accordee/media/787206d601-gdrive.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/airtable.png,/sites/accordee/media/7a9ce5056a-airtable.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/payments/wise.svg,/sites/accordee/media/7ad0630f89-wise.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/uber.png,/sites/accordee/media/7b05f921ac-uber.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/opsgenie.png,/sites/accordee/media/7b181d39b9-opsgenie.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/zapier.png,/sites/accordee/media/7b79b33eee-zapier.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/finland.svg,/sites/accordee/media/8095a45d34-finland.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/denmark.svg,/sites/accordee/media/82223c962b-denmark.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/vietnam.svg,/sites/accordee/media/826f3008a0-vietnam.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/south-korea.svg,/sites/accordee/media/8631924ec0-south-korea.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/india.svg,/sites/accordee/media/880c9fdeda-india.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/spain.svg,/sites/accordee/media/8a42174d12-spain.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/philippines.svg,/sites/accordee/media/8bbb186668-philippines.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/turkey.svg,/sites/accordee/media/8c4c0e1e98-turkey.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/portugal.svg,/sites/accordee/media/8ee29bc95d-portugal.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/evernote.png,/sites/accordee/media/924973868f-evernote.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/new-zealand.svg,/sites/accordee/media/98401210cc-new-zealand.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/united-states.svg,/sites/accordee/media/98fdefec7c-united-states.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/belgium.svg,/sites/accordee/media/99704f9c9c-belgium.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/zoom.png,/sites/accordee/media/9c30347726-zoom.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/netherlands.svg,/sites/accordee/media/9c8a9bdec9-netherlands.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/payments/visa.svg,/sites/accordee/media/9f9fdbc265-visa.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/jira.png,/sites/accordee/media/a14a84c1a3-jira.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/poland.svg,/sites/accordee/media/a3435ece51-poland.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/asana.png,/sites/accordee/media/a50524bfb3-asana.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/office.png,/sites/accordee/media/a7441dee79-office.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/czech-republic.svg,/sites/accordee/media/abdb9fc841-czech-republic.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/germany.svg,/sites/accordee/media/aec6609abb-germany.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/austria.svg,/sites/accordee/media/b81e57170b-austria.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/payments/mastercard.svg,/sites/accordee/media/b8b1a4c9ed-mastercard.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/shopify.png,/sites/accordee/media/bf03d56c7f-shopify.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/jirawm.png,/sites/accordee/media/c5bb09fda6-jirawm.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/google.png,/sites/accordee/media/c6086f2fb8-google.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/word.png,/sites/accordee/media/c78193585d-word.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/japan.svg,/sites/accordee/media/ca161b00fc-japan.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/colombia.svg,/sites/accordee/media/cd7ed8ac2e-colombia.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/payments/apple-pay.svg,/sites/accordee/media/d6ea2658d2-apple-pay.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/payments/amex.svg,/sites/accordee/media/d75536e957-amex.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/monday.png,/sites/accordee/media/d7f58a20c5-monday.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/payments/stripe.svg,/sites/accordee/media/d816bc93ee-stripe.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/telegram.png,/sites/accordee/media/d975b86710-telegram.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/brazil.svg,/sites/accordee/media/da893723e1-brazil.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/kenya.svg,/sites/accordee/media/e17d7586a4-kenya.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/taiwan.svg,/sites/accordee/media/e1fafeae75-taiwan.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/loom.png,/sites/accordee/media/e4844e647f-loom.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/discord.png,/sites/accordee/media/e5a16a83f7-discord.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/apps/pinterest.png,/sites/accordee/media/e79ce727ea-pinterest.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/flags/singapore.svg,/sites/accordee/media/e82497e43b-singapore.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/flags/united-arab-emirates.svg,/sites/accordee/media/e9ac1e25bd-united-arab-emirates.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/gitlab.png,/sites/accordee/media/ea1727298d-gitlab.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/payments/amazon-pay.svg,/sites/accordee/media/edc93b3766-amazon-pay.svg,berkas sumber,image/svg+xml,
+https://demo.accordee.app/apps/creativecloud.png,/sites/accordee/media/f8c9c33b7a-creativecloud.png,berkas sumber,image/png,128x128
+https://demo.accordee.app/,/sites/accordee/rune.png,gambar PNG tertanam pada halaman Ask Rune,image/png,112x112
+https://demo.accordee.app/avatars/a01.jpg,/sites/accordee/shell/a01.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a03.jpg,/sites/accordee/shell/a03.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a04.jpg,/sites/accordee/shell/a04.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a07.jpg,/sites/accordee/shell/a07.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a08.jpg,/sites/accordee/shell/a08.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a09.jpg,/sites/accordee/shell/a09.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a11.jpg,/sites/accordee/shell/a11.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a12.jpg,/sites/accordee/shell/a12.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a13.jpg,/sites/accordee/shell/a13.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a14.jpg,/sites/accordee/shell/a14.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a16.jpg,/sites/accordee/shell/a16.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a17.jpg,/sites/accordee/shell/a17.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a19.jpg,/sites/accordee/shell/a19.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a20.jpg,/sites/accordee/shell/a20.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a21.jpg,/sites/accordee/shell/a21.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a24.jpg,/sites/accordee/shell/a24.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a25.jpg,/sites/accordee/shell/a25.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a27.jpg,/sites/accordee/shell/a27.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/avatars/a28.jpg,/sites/accordee/shell/a28.jpg,avatar,image/jpeg,96x96
+https://demo.accordee.app/,/sites/accordee/shell/company-map.svg,aset gambar dari konten halaman,image/svg+xml,
+https://demo.accordee.app/mesh/g1.jpg,/sites/accordee/shell/g1.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g2.jpg,/sites/accordee/shell/g2.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g3.jpg,/sites/accordee/shell/g3.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g4.jpg,/sites/accordee/shell/g4.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g5.jpg,/sites/accordee/shell/g5.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/mesh/g6.jpg,/sites/accordee/shell/g6.jpg,gradien mesh,image/jpeg,96x96
+https://demo.accordee.app/settings/preferences,/sites/accordee/shell/geist-mono.woff2,font tema dari antarmuka,,
+https://demo.accordee.app/settings/preferences,/sites/accordee/shell/geist.woff2,font tema dari antarmuka,,
+https://demo.accordee.app/,/sites/accordee/shell/icons.svg,kumpulan ikon sebaris dari antarmuka,image/svg+xml,
+https://demo.accordee.app/settings/preferences,/sites/accordee/shell/jetbrainsMono.woff2,font tema dari antarmuka,,
+https://demo.accordee.app/settings/preferences,/sites/accordee/shell/literata.woff2,font tema dari antarmuka,,
+https://demo.accordee.app/settings/preferences,/sites/accordee/shell/sourceSerif.woff2,font tema dari antarmuka,,
+https://demo.accordee.app/,/sites/accordee/symbols.svg,kumpulan ikon sebaris dari antarmuka,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1001.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1002.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1003.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1004.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1005.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1006.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1007.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1008.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1009.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1010.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1011.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1012.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1013.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1014.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1015.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/WB-1016.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-account-plan.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-buyer-personas.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-churn-risk-review.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-competitive-battlecard.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-customer-journey-map.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-deal-review.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-expansion-and-upsell-map.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-ideal-customer-profile.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-kickoff-meeting-board.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-mutual-action-plan.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-onboarding-plan.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-pipeline-review.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-product-feedback-board.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-quarterly-business-review.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-renewal-plan.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-sales-to-success-handoff.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-stakeholder-map.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-swot-analysis.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-territory-plan.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,
+https://demo.accordee.app/whiteboards,/sites/accordee/whiteboards/template-win-loss-analysis.svg,pratinjau vektor dari editor atau katalog templat,image/svg+xml,

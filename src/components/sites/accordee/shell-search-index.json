@@ -1,0 +1,4927 @@
+[
+  {
+    "title": "Acme Robotics",
+    "group": "Leads",
+    "detail": "New · $88,800 · John Harry",
+    "href": "/leads/LD-1001"
+  },
+  {
+    "title": "Adobe Acrobat integration",
+    "group": "App Library",
+    "detail": "adobe.com/sign",
+    "href": "/apps"
+  },
+  {
+    "title": "Adobe Creative Cloud integration",
+    "group": "App Library",
+    "detail": "adobe.com/creativecloud",
+    "href": "/apps"
+  },
+  {
+    "title": "Aegean Technologies",
+    "group": "Customers",
+    "detail": "Athens, Greece",
+    "href": "/customers/47"
+  },
+  {
+    "title": "Aegean Technologies",
+    "group": "Leads",
+    "detail": "Won · $35,280 · John Harry",
+    "href": "/leads/LD-1070"
+  },
+  {
+    "title": "Agenda for tomorrow's contract extension meeting",
+    "group": "Emails",
+    "detail": "John Harry · 9:40 AM",
+    "href": "/emails#EM-002"
+  },
+  {
+    "title": "Agents · Ask Rune",
+    "group": "Page",
+    "detail": "",
+    "href": "/"
+  },
+  {
+    "title": "AI agents",
+    "group": "Settings",
+    "detail": "AI Agents",
+    "href": "/settings/ai-agents#agents"
+  },
+  {
+    "title": "AI credits",
+    "group": "Settings",
+    "detail": "AI Usage",
+    "href": "/settings/ai-usage#allowance"
+  },
+  {
+    "title": "AI usage alert",
+    "group": "Settings",
+    "detail": "AI Usage",
+    "href": "/settings/ai-usage#ai-alert"
+  },
+  {
+    "title": "Airtable integration",
+    "group": "App Library",
+    "detail": "airtable.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Allowed email domains",
+    "group": "Settings",
+    "detail": "Security & Permissions",
+    "href": "/settings/security#allowed-domains"
+  },
+  {
+    "title": "Alpine Secure",
+    "group": "Customers",
+    "detail": "Zurich, Switzerland",
+    "href": "/customers/30"
+  },
+  {
+    "title": "Alpine Secure",
+    "group": "Leads",
+    "detail": "Won · $41,040 · Veronica Han",
+    "href": "/leads/LD-1054"
+  },
+  {
+    "title": "Amara Becker",
+    "group": "People",
+    "detail": "Revenue Operations Lead · Maple Foods · Cold",
+    "href": "/network/LD-1013-c1"
+  },
+  {
+    "title": "Amara Becker",
+    "group": "People",
+    "detail": "Head of Operations · Driftwood Games · Cold",
+    "href": "/network/LD-1004-c1"
+  },
+  {
+    "title": "Amara Brennan",
+    "group": "People",
+    "detail": "Finance Manager · Cortex Technologies · Strong",
+    "href": "/network/ct-9-3"
+  },
+  {
+    "title": "Amara Moreau",
+    "group": "People",
+    "detail": "Head of Customer Success · Maple Foods · Cold",
+    "href": "/network/LD-1013-c2"
+  },
+  {
+    "title": "Amara Osei",
+    "group": "People",
+    "detail": "CEO · Nimbus Weather · Cold",
+    "href": "/network/LD-1014-c2"
+  },
+  {
+    "title": "Amara Whitfield",
+    "group": "People",
+    "detail": "Finance Manager · Oasis Ventures · Weak",
+    "href": "/network/ct-40-2"
+  },
+  {
+    "title": "Amazon Business integration",
+    "group": "App Library",
+    "detail": "business.amazon.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Amazon Web Services integration",
+    "group": "App Library",
+    "detail": "aws.amazon.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Andes Fintech",
+    "group": "Customers",
+    "detail": "Santiago, Chile",
+    "href": "/customers/36"
+  },
+  {
+    "title": "Andes Fintech",
+    "group": "Leads",
+    "detail": "Won · $33,120 · Lily Sinh Katty",
+    "href": "/leads/LD-1060"
+  },
+  {
+    "title": "Apex Dynamics",
+    "group": "Customers",
+    "detail": "Sydney, Australia",
+    "href": "/customers/6"
+  },
+  {
+    "title": "Apex Dynamics",
+    "group": "Leads",
+    "detail": "Won · $13,680 · Veronica Han",
+    "href": "/leads/LD-1034"
+  },
+  {
+    "title": "Apex Dynamics · upsell",
+    "group": "Leads",
+    "detail": "Negotiation · $9,120 · Veronica Han",
+    "href": "/leads/LD-1026"
+  },
+  {
+    "title": "API keys",
+    "group": "Settings",
+    "detail": "API",
+    "href": "/settings/api#api-keys"
+  },
+  {
+    "title": "App Library",
+    "group": "Page",
+    "detail": "",
+    "href": "/apps"
+  },
+  {
+    "title": "Archipelago Labs",
+    "group": "Customers",
+    "detail": "Manila, Philippines",
+    "href": "/customers/34"
+  },
+  {
+    "title": "Archipelago Labs",
+    "group": "Leads",
+    "detail": "Won · $8,640 · Veronica Han",
+    "href": "/leads/LD-1058"
+  },
+  {
+    "title": "Asana integration",
+    "group": "App Library",
+    "detail": "asana.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Atlas Commerce",
+    "group": "Customers",
+    "detail": "Casablanca, Morocco",
+    "href": "/customers/46"
+  },
+  {
+    "title": "Atlas Commerce",
+    "group": "Leads",
+    "detail": "Won · $9,720 · Veronica Han",
+    "href": "/leads/LD-1069"
+  },
+  {
+    "title": "Atomium Software",
+    "group": "Customers",
+    "detail": "Brussels, Belgium",
+    "href": "/customers/43"
+  },
+  {
+    "title": "Atomium Software",
+    "group": "Leads",
+    "detail": "Won · $51,360 · John Harry",
+    "href": "/leads/LD-1067"
+  },
+  {
+    "title": "Audit log",
+    "group": "Settings",
+    "detail": "Audit Log",
+    "href": "/settings/audit-log#events"
+  },
+  {
+    "title": "Aurora Networks",
+    "group": "Customers",
+    "detail": "Helsinki, Finland",
+    "href": "/customers/41"
+  },
+  {
+    "title": "Aurora Networks",
+    "group": "Leads",
+    "detail": "Won · $36,360 · Jane Moore",
+    "href": "/leads/LD-1065"
+  },
+  {
+    "title": "Aurora Networks renewal plan",
+    "group": "Board",
+    "detail": "Aurora Networks · 27 items",
+    "href": "/whiteboards/WB-1004"
+  },
+  {
+    "title": "Avatar",
+    "group": "Settings",
+    "detail": "Profile",
+    "href": "/settings/profile#avatar"
+  },
+  {
+    "title": "Balances",
+    "group": "Page",
+    "detail": "",
+    "href": "/balances"
+  },
+  {
+    "title": "BCC logging address",
+    "group": "Settings",
+    "detail": "Email",
+    "href": "/settings/email#bcc"
+  },
+  {
+    "title": "Big renewals to finance",
+    "group": "Workflow",
+    "detail": "On · Renewal within 60 days",
+    "href": "/workflows/WF-big-renewal"
+  },
+  {
+    "title": "Billing address",
+    "group": "Settings",
+    "detail": "Billing",
+    "href": "/settings/billing#billing-address"
+  },
+  {
+    "title": "Billing email",
+    "group": "Settings",
+    "detail": "Billing",
+    "href": "/settings/billing#billing-email"
+  },
+  {
+    "title": "Bluebird Payments",
+    "group": "Leads",
+    "detail": "New · $20,160 · Jane Moore",
+    "href": "/leads/LD-1002"
+  },
+  {
+    "title": "Book renewal QBRs",
+    "group": "Workflow",
+    "detail": "On · Renewal within 60 days",
+    "href": "/workflows/WF-renewal-qbr"
+  },
+  {
+    "title": "Bosphorus Systems",
+    "group": "Customers",
+    "detail": "Istanbul, Turkey",
+    "href": "/customers/38"
+  },
+  {
+    "title": "Browser notifications",
+    "group": "Settings",
+    "detail": "Notifications",
+    "href": "/settings/notifications#browser"
+  },
+  {
+    "title": "Budget approval for the renewal",
+    "group": "Emails",
+    "detail": "Amara Brennan · Sat",
+    "href": "/emails#EM-011"
+  },
+  {
+    "title": "ByteWave Technologies",
+    "group": "Customers",
+    "detail": "Buenos Aires, Argentina",
+    "href": "/customers/17"
+  },
+  {
+    "title": "Call when a quote is viewed twice",
+    "group": "Workflow",
+    "detail": "On · Quote viewed 2 times",
+    "href": "/workflows/WF-quote-viewed"
+  },
+  {
+    "title": "Catalyst Cybernetics",
+    "group": "Customers",
+    "detail": "Singapore",
+    "href": "/customers/14"
+  },
+  {
+    "title": "Catalyst Cybernetics churn risk",
+    "group": "Board",
+    "detail": "Catalyst Cybernetics · 20 items",
+    "href": "/whiteboards/WB-1012"
+  },
+  {
+    "title": "Celebrate new deals",
+    "group": "Workflow",
+    "detail": "Paused · Contract is signed",
+    "href": "/workflows/WF-signed-slack"
+  },
+  {
+    "title": "Celestial Technologies",
+    "group": "Customers",
+    "detail": "Bangkok, Thailand",
+    "href": "/customers/22"
+  },
+  {
+    "title": "Chase overdue invoices",
+    "group": "Workflow",
+    "detail": "On · Invoice becomes overdue",
+    "href": "/workflows/WF-overdue"
+  },
+  {
+    "title": "Chase payment for INV-00006",
+    "group": "Tasks",
+    "detail": "2 days late · Summit Software Systems",
+    "href": "/customers/2#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00007",
+    "group": "Tasks",
+    "detail": "Today · Summit Software Systems",
+    "href": "/customers/2#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00008",
+    "group": "Tasks",
+    "detail": "In 3 days · Quantum Innovations",
+    "href": "/customers/3#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00010",
+    "group": "Tasks",
+    "detail": "2 days late · Quantum Innovations",
+    "href": "/customers/3#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00016",
+    "group": "Tasks",
+    "detail": "Today · Apex Dynamics",
+    "href": "/customers/6#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00029",
+    "group": "Tasks",
+    "detail": "In 3 days · Elevate Digital",
+    "href": "/customers/11#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00038",
+    "group": "Tasks",
+    "detail": "2 days late · Hyperion Labs",
+    "href": "/customers/12#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00056",
+    "group": "Tasks",
+    "detail": "Today · InnovaTech Corp",
+    "href": "/customers/15#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00059",
+    "group": "Tasks",
+    "detail": "In 3 days · InnovaTech Corp",
+    "href": "/customers/15#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00084",
+    "group": "Tasks",
+    "detail": "2 days late · EchoWare Solutions",
+    "href": "/customers/19#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00086",
+    "group": "Tasks",
+    "detail": "Today · EchoWare Solutions",
+    "href": "/customers/19#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00112",
+    "group": "Tasks",
+    "detail": "In 3 days · Matrix Networks",
+    "href": "/customers/23#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00126",
+    "group": "Tasks",
+    "detail": "2 days late · Fjord Robotics",
+    "href": "/customers/27#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00148",
+    "group": "Tasks",
+    "detail": "Today · Lotus Commerce",
+    "href": "/customers/33#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00150",
+    "group": "Tasks",
+    "detail": "In 3 days · Archipelago Labs",
+    "href": "/customers/34#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00176",
+    "group": "Tasks",
+    "detail": "2 days late · Atomium Software",
+    "href": "/customers/43#tasks"
+  },
+  {
+    "title": "Chase payment for INV-00179",
+    "group": "Tasks",
+    "detail": "Today · Atomium Software",
+    "href": "/customers/43#tasks"
+  },
+  {
+    "title": "Chase quiet leads",
+    "group": "Workflow",
+    "detail": "On · Lead quiet for 7 days",
+    "href": "/workflows/WF-lead-quiet"
+  },
+  {
+    "title": "Competitive battlecard",
+    "group": "Board",
+    "detail": "16 items",
+    "href": "/whiteboards/WB-1014"
+  },
+  {
+    "title": "Confluence integration",
+    "group": "App Library",
+    "detail": "atlassian.com/confluence",
+    "href": "/apps"
+  },
+  {
+    "title": "Contract extension: two options for 2027",
+    "group": "Emails",
+    "detail": "John Harry · 8:12 AM",
+    "href": "/emails#EM-001"
+  },
+  {
+    "title": "Contracts",
+    "group": "Page",
+    "detail": "",
+    "href": "/contracts"
+  },
+  {
+    "title": "Cortex Technologies",
+    "group": "Customers",
+    "detail": "Rio de Janeiro, Brazil",
+    "href": "/customers/9"
+  },
+  {
+    "title": "Cortex Technologies · upsell",
+    "group": "Leads",
+    "detail": "New · $8,640 · Jane Moore",
+    "href": "/leads/LD-1028"
+  },
+  {
+    "title": "Crescent Hotels",
+    "group": "Leads",
+    "detail": "New · $184,200 · Lily Sinh Katty",
+    "href": "/leads/LD-1003"
+  },
+  {
+    "title": "CSV import integration",
+    "group": "App Library",
+    "detail": "Built in",
+    "href": "/apps"
+  },
+  {
+    "title": "CT-1001 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Global Dynamics Corp",
+    "href": "/contracts/CT-1001"
+  },
+  {
+    "title": "CT-1002 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Heritage Manufacturing",
+    "href": "/contracts/CT-1002"
+  },
+  {
+    "title": "CT-1003 · Starter plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Summit Software Systems",
+    "href": "/contracts/CT-1003"
+  },
+  {
+    "title": "CT-1004 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Quantum Innovations",
+    "href": "/contracts/CT-1004"
+  },
+  {
+    "title": "CT-1005 · Premium support add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Quantum Innovations",
+    "href": "/contracts/CT-1005"
+  },
+  {
+    "title": "CT-1006 · Enterprise plan subscription",
+    "group": "Contracts",
+    "detail": "Active · NexGen Solutions",
+    "href": "/contracts/CT-1006"
+  },
+  {
+    "title": "CT-1007 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Synergy Tech",
+    "href": "/contracts/CT-1007"
+  },
+  {
+    "title": "CT-1008 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Apex Dynamics",
+    "href": "/contracts/CT-1008"
+  },
+  {
+    "title": "CT-1009 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Fusion Networks",
+    "href": "/contracts/CT-1009"
+  },
+  {
+    "title": "CT-1010 · Enterprise plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Vertex Systems",
+    "href": "/contracts/CT-1010"
+  },
+  {
+    "title": "CT-1011 · Workflow automation add-on",
+    "group": "Contracts",
+    "detail": "Draft · Vertex Systems",
+    "href": "/contracts/CT-1011"
+  },
+  {
+    "title": "CT-1012 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Expiring · Cortex Technologies",
+    "href": "/contracts/CT-1012"
+  },
+  {
+    "title": "CT-1013 · Starter plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Pinnacle Software",
+    "href": "/contracts/CT-1013"
+  },
+  {
+    "title": "CT-1014 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Elevate Digital",
+    "href": "/contracts/CT-1014"
+  },
+  {
+    "title": "CT-1015 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Hyperion Labs",
+    "href": "/contracts/CT-1015"
+  },
+  {
+    "title": "CT-1016 · Workflow automation add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Hyperion Labs",
+    "href": "/contracts/CT-1016"
+  },
+  {
+    "title": "CT-1017 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Nimbus Data Solutions",
+    "href": "/contracts/CT-1017"
+  },
+  {
+    "title": "CT-1018 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Catalyst Cybernetics",
+    "href": "/contracts/CT-1018"
+  },
+  {
+    "title": "CT-1019 · Premium support add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Catalyst Cybernetics",
+    "href": "/contracts/CT-1019"
+  },
+  {
+    "title": "CT-1020 · Starter plan subscription",
+    "group": "Contracts",
+    "detail": "Active · InnovaTech Corp",
+    "href": "/contracts/CT-1020"
+  },
+  {
+    "title": "CT-1021 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Expiring · Stratosphere Innovations",
+    "href": "/contracts/CT-1021"
+  },
+  {
+    "title": "CT-1022 · Workflow automation add-on",
+    "group": "Contracts",
+    "detail": "Draft · Stratosphere Innovations",
+    "href": "/contracts/CT-1022"
+  },
+  {
+    "title": "CT-1023 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · ByteWave Technologies",
+    "href": "/contracts/CT-1023"
+  },
+  {
+    "title": "CT-1024 · Workflow automation add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · ByteWave Technologies",
+    "href": "/contracts/CT-1024"
+  },
+  {
+    "title": "CT-1025 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Luminary Systems",
+    "href": "/contracts/CT-1025"
+  },
+  {
+    "title": "CT-1026 · Workflow automation add-on",
+    "group": "Contracts",
+    "detail": "Draft · Luminary Systems",
+    "href": "/contracts/CT-1026"
+  },
+  {
+    "title": "CT-1027 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · EchoWare Solutions",
+    "href": "/contracts/CT-1027"
+  },
+  {
+    "title": "CT-1028 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · TerraTech Innovations",
+    "href": "/contracts/CT-1028"
+  },
+  {
+    "title": "CT-1029 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Expiring · Vanguard Digital",
+    "href": "/contracts/CT-1029"
+  },
+  {
+    "title": "CT-1030 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Celestial Technologies",
+    "href": "/contracts/CT-1030"
+  },
+  {
+    "title": "CT-1031 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Expiring · Matrix Networks",
+    "href": "/contracts/CT-1031"
+  },
+  {
+    "title": "CT-1032 · Premium support add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Matrix Networks",
+    "href": "/contracts/CT-1032"
+  },
+  {
+    "title": "CT-1033 · Enterprise plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Dynamo Systems",
+    "href": "/contracts/CT-1033"
+  },
+  {
+    "title": "CT-1034 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Northwind Analytics",
+    "href": "/contracts/CT-1034"
+  },
+  {
+    "title": "CT-1035 · Workflow automation add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Northwind Analytics",
+    "href": "/contracts/CT-1035"
+  },
+  {
+    "title": "CT-1036 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Polaris Cloud",
+    "href": "/contracts/CT-1036"
+  },
+  {
+    "title": "CT-1037 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Expiring · Fjord Robotics",
+    "href": "/contracts/CT-1037"
+  },
+  {
+    "title": "CT-1038 · Enterprise plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Harbor Logistics",
+    "href": "/contracts/CT-1038"
+  },
+  {
+    "title": "CT-1039 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Emerald Health Tech",
+    "href": "/contracts/CT-1039"
+  },
+  {
+    "title": "CT-1040 · Growth plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Alpine Secure",
+    "href": "/contracts/CT-1040"
+  },
+  {
+    "title": "CT-1042 · Starter plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Savanna Payments",
+    "href": "/contracts/CT-1042"
+  },
+  {
+    "title": "CT-1043 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Lotus Commerce",
+    "href": "/contracts/CT-1043"
+  },
+  {
+    "title": "CT-1045 · Starter plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Kiwi Data Works",
+    "href": "/contracts/CT-1045"
+  },
+  {
+    "title": "CT-1047 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Cumbre Digital",
+    "href": "/contracts/CT-1047"
+  },
+  {
+    "title": "CT-1048 · Enterprise plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Bosphorus Systems",
+    "href": "/contracts/CT-1048"
+  },
+  {
+    "title": "CT-1050 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Oasis Ventures",
+    "href": "/contracts/CT-1050"
+  },
+  {
+    "title": "CT-1051 · Premium support add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Oasis Ventures",
+    "href": "/contracts/CT-1051"
+  },
+  {
+    "title": "CT-1053 · Premium support add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Aurora Networks",
+    "href": "/contracts/CT-1053"
+  },
+  {
+    "title": "CT-1055 · Workflow automation add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Danube Cloudworks",
+    "href": "/contracts/CT-1055"
+  },
+  {
+    "title": "CT-1056 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Atomium Software",
+    "href": "/contracts/CT-1056"
+  },
+  {
+    "title": "CT-1057 · Enterprise plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Straits Digital Labs",
+    "href": "/contracts/CT-1057"
+  },
+  {
+    "title": "CT-1058 · Workflow automation add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Straits Digital Labs",
+    "href": "/contracts/CT-1058"
+  },
+  {
+    "title": "CT-1059 · Starter plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Inca Data Systems",
+    "href": "/contracts/CT-1059"
+  },
+  {
+    "title": "CT-1060 · Premium support add-on",
+    "group": "Contracts",
+    "detail": "Awaiting signature · Inca Data Systems",
+    "href": "/contracts/CT-1060"
+  },
+  {
+    "title": "CT-1063 · Scale plan subscription",
+    "group": "Contracts",
+    "detail": "Expiring · Vltava Interactive",
+    "href": "/contracts/CT-1063"
+  },
+  {
+    "title": "CT-1064 · Enterprise plan subscription",
+    "group": "Contracts",
+    "detail": "Active · Formosa Semiconductors",
+    "href": "/contracts/CT-1064"
+  },
+  {
+    "title": "Cumbre Digital",
+    "group": "Customers",
+    "detail": "Bogotá, Colombia",
+    "href": "/customers/37"
+  },
+  {
+    "title": "Custom branding",
+    "group": "Settings",
+    "detail": "General",
+    "href": "/settings/general#branding"
+  },
+  {
+    "title": "Customer success roundup",
+    "group": "Workflow",
+    "detail": "On · Every week",
+    "href": "/workflows/WF-digest-cs"
+  },
+  {
+    "title": "Customers",
+    "group": "Page",
+    "detail": "",
+    "href": "/customers"
+  },
+  {
+    "title": "Daily summary",
+    "group": "Settings",
+    "detail": "Notifications",
+    "href": "/settings/notifications#daily-summary"
+  },
+  {
+    "title": "Daniel Novak",
+    "group": "People",
+    "detail": "IT Lead · Kiwi Data Works · Good",
+    "href": "/network/ct-35-2"
+  },
+  {
+    "title": "Danube Cloudworks",
+    "group": "Customers",
+    "detail": "Vienna, Austria",
+    "href": "/customers/42"
+  },
+  {
+    "title": "Dashboard",
+    "group": "Page",
+    "detail": "",
+    "href": "/home"
+  },
+  {
+    "title": "Data processing addendum.pdf",
+    "group": "Documents",
+    "detail": "Alpine Secure · September 19, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Data%20processing%20addendum.pdf&id=library-12"
+  },
+  {
+    "title": "Date format",
+    "group": "Settings",
+    "detail": "Preferences",
+    "href": "/settings/preferences#date-format"
+  },
+  {
+    "title": "Demo request from Brightline Health",
+    "group": "Emails",
+    "detail": "Dev Anand · Wed",
+    "href": "/emails#EM-027"
+  },
+  {
+    "title": "Density",
+    "group": "Settings",
+    "detail": "Preferences",
+    "href": "/settings/preferences#density"
+  },
+  {
+    "title": "Dev Anand",
+    "group": "People",
+    "detail": "Brightline · Weak",
+    "href": "/network/px-dev-brightline-health"
+  },
+  {
+    "title": "Diego Rossi",
+    "group": "People",
+    "detail": "Head of Customer Success · Umbra Security · Good",
+    "href": "/network/LD-1021-c1"
+  },
+  {
+    "title": "Discord integration",
+    "group": "App Library",
+    "detail": "discord.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Documents",
+    "group": "Page",
+    "detail": "",
+    "href": "/documents"
+  },
+  {
+    "title": "Driftwood Games",
+    "group": "Leads",
+    "detail": "New · $7,560 · Veronica Han",
+    "href": "/leads/LD-1004"
+  },
+  {
+    "title": "Dropbox integration",
+    "group": "App Library",
+    "detail": "dropbox.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Dynamo Systems",
+    "group": "Customers",
+    "detail": "Jakarta, Indonesia",
+    "href": "/customers/24"
+  },
+  {
+    "title": "EchoWare Solutions",
+    "group": "Customers",
+    "detail": "Madrid, Spain",
+    "href": "/customers/19"
+  },
+  {
+    "title": "Elevate Digital",
+    "group": "Customers",
+    "detail": "Beijing, China",
+    "href": "/customers/11"
+  },
+  {
+    "title": "Elevate Digital",
+    "group": "Leads",
+    "detail": "Won · $38,880 · John Harry",
+    "href": "/leads/LD-1039"
+  },
+  {
+    "title": "Elif Ahmed",
+    "group": "People",
+    "detail": "Head of Operations · Crescent Hotels · Cold",
+    "href": "/network/LD-1003-c1"
+  },
+  {
+    "title": "Email address",
+    "group": "Settings",
+    "detail": "Profile",
+    "href": "/settings/profile#email"
+  },
+  {
+    "title": "Email inbox integration",
+    "group": "App Library",
+    "detail": "Built in · IMAP / SMTP",
+    "href": "/apps"
+  },
+  {
+    "title": "Email integration",
+    "group": "Settings",
+    "detail": "Email",
+    "href": "/settings/email#email-enabled"
+  },
+  {
+    "title": "Email notifications",
+    "group": "Settings",
+    "detail": "Notifications",
+    "href": "/settings/notifications#email"
+  },
+  {
+    "title": "Email signature",
+    "group": "Settings",
+    "detail": "Email",
+    "href": "/settings/email#signature"
+  },
+  {
+    "title": "Emails",
+    "group": "Page",
+    "detail": "",
+    "href": "/emails"
+  },
+  {
+    "title": "Emerald Health Tech",
+    "group": "Customers",
+    "detail": "Dublin, Ireland",
+    "href": "/customers/29"
+  },
+  {
+    "title": "Emerald Health Tech",
+    "group": "Leads",
+    "detail": "Won · $136,800 · Jane Moore",
+    "href": "/leads/LD-1053"
+  },
+  {
+    "title": "Enterprise onboarding",
+    "group": "Workflow",
+    "detail": "On · Contract is signed",
+    "href": "/workflows/WF-signed-enterprise"
+  },
+  {
+    "title": "Enterprise renewal plan",
+    "group": "Workflow",
+    "detail": "On · Renewal within 90 days",
+    "href": "/workflows/WF-renewal-90"
+  },
+  {
+    "title": "Escalate 30-day overdue",
+    "group": "Workflow",
+    "detail": "On · Invoice becomes overdue",
+    "href": "/workflows/WF-overdue-30"
+  },
+  {
+    "title": "Escalate Enterprise tickets about to breach",
+    "group": "Workflow",
+    "detail": "On · Ticket is due soon or late",
+    "href": "/workflows/WF-ticket-escalate"
+  },
+  {
+    "title": "Evergreen Energy",
+    "group": "Leads",
+    "detail": "New · $42,240 · John Harry",
+    "href": "/leads/LD-1005"
+  },
+  {
+    "title": "Evernote integration",
+    "group": "App Library",
+    "detail": "evernote.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Exec Monday brief",
+    "group": "Workflow",
+    "detail": "Paused · Every week",
+    "href": "/workflows/WF-digest-exec"
+  },
+  {
+    "title": "Export data",
+    "group": "Settings",
+    "detail": "Imports / Exports",
+    "href": "/settings/imports#backup"
+  },
+  {
+    "title": "Figma integration",
+    "group": "App Library",
+    "detail": "figma.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Fiscal year",
+    "group": "Settings",
+    "detail": "General",
+    "href": "/settings/general#fiscal-year"
+  },
+  {
+    "title": "Fjord Robotics",
+    "group": "Customers",
+    "detail": "Oslo, Norway",
+    "href": "/customers/27"
+  },
+  {
+    "title": "Flag manual renewals",
+    "group": "Workflow",
+    "detail": "On · Renewal within 30 days",
+    "href": "/workflows/WF-no-autorenew"
+  },
+  {
+    "title": "Follow up on signature for CT-1005",
+    "group": "Tasks",
+    "detail": "Done · Quantum Innovations",
+    "href": "/customers/3#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1016",
+    "group": "Tasks",
+    "detail": "In 2 days · Hyperion Labs",
+    "href": "/customers/12#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1019",
+    "group": "Tasks",
+    "detail": "Yesterday · Catalyst Cybernetics",
+    "href": "/customers/14#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1024",
+    "group": "Tasks",
+    "detail": "In 4 days · ByteWave Technologies",
+    "href": "/customers/17#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1032",
+    "group": "Tasks",
+    "detail": "Today · Matrix Networks",
+    "href": "/customers/23#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1035",
+    "group": "Tasks",
+    "detail": "In 3 days · Northwind Analytics",
+    "href": "/customers/25#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1051",
+    "group": "Tasks",
+    "detail": "Tomorrow · Oasis Ventures",
+    "href": "/customers/40#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1053",
+    "group": "Tasks",
+    "detail": "Done · Aurora Networks",
+    "href": "/customers/41#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1055",
+    "group": "Tasks",
+    "detail": "Yesterday · Danube Cloudworks",
+    "href": "/customers/42#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1058",
+    "group": "Tasks",
+    "detail": "In 2 days · Straits Digital Labs",
+    "href": "/customers/44#tasks"
+  },
+  {
+    "title": "Follow up on signature for CT-1060",
+    "group": "Tasks",
+    "detail": "In 4 days · Inca Data Systems",
+    "href": "/customers/45#tasks"
+  },
+  {
+    "title": "Font",
+    "group": "Settings",
+    "detail": "Preferences",
+    "href": "/settings/preferences#font"
+  },
+  {
+    "title": "Forecast model.xlsx",
+    "group": "Documents",
+    "detail": "Summit Software Systems · October 15, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Forecast%20model.xlsx&id=library-8"
+  },
+  {
+    "title": "Forecast model.xlsx",
+    "group": "Documents",
+    "detail": "Andes Fintech · December 31, 2025",
+    "href": "/documents",
+    "localHref": "/documents?doc=Forecast%20model.xlsx&id=library-20"
+  },
+  {
+    "title": "Formosa Semiconductors",
+    "group": "Leads",
+    "detail": "Won · $222,000 · Jane Moore",
+    "href": "/leads/LD-1072"
+  },
+  {
+    "title": "Formosa Semiconductors",
+    "group": "Customers",
+    "detail": "Taipei, Taiwan",
+    "href": "/customers/49"
+  },
+  {
+    "title": "Foxglove Health",
+    "group": "Leads",
+    "detail": "New · $22,680 · Jane Moore",
+    "href": "/leads/LD-1006"
+  },
+  {
+    "title": "FreshBooks integration",
+    "group": "App Library",
+    "detail": "freshbooks.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Friendly payment reminder",
+    "group": "Workflow",
+    "detail": "Paused · Invoice becomes overdue",
+    "href": "/workflows/WF-overdue-email"
+  },
+  {
+    "title": "Friendly reminder: INV-00029",
+    "group": "Emails",
+    "detail": "Lily Sinh Katty · Wed",
+    "href": "/emails#EM-007"
+  },
+  {
+    "title": "Full name",
+    "group": "Settings",
+    "detail": "Profile",
+    "href": "/settings/profile#name"
+  },
+  {
+    "title": "Fusion Networks",
+    "group": "Customers",
+    "detail": "Toronto, Canada",
+    "href": "/customers/7"
+  },
+  {
+    "title": "Fusion Networks · upsell",
+    "group": "Leads",
+    "detail": "Qualified · $11,040 · John Harry",
+    "href": "/leads/LD-1027"
+  },
+  {
+    "title": "Glacier Cloud",
+    "group": "Leads",
+    "detail": "New · $12,240 · Lily Sinh Katty",
+    "href": "/leads/LD-1007"
+  },
+  {
+    "title": "Global Dynamics Corp",
+    "group": "Customers",
+    "detail": "San Francisco, California, United States of America",
+    "href": "/customers/0"
+  },
+  {
+    "title": "Google Ads integration",
+    "group": "App Library",
+    "detail": "ads.google.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Google Analytics integration",
+    "group": "App Library",
+    "detail": "analytics.google.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Google Calendar integration",
+    "group": "App Library",
+    "detail": "calendar.google.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Google Drive integration",
+    "group": "App Library",
+    "detail": "drive.google.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Google Meet integration",
+    "group": "App Library",
+    "detail": "meet.google.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Google Workspace integration",
+    "group": "App Library",
+    "detail": "workspace.google.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Hana Haddad",
+    "group": "People",
+    "detail": "Procurement Lead · Stratosphere Innovations · Strong",
+    "href": "/network/ct-16-2"
+  },
+  {
+    "title": "Handover notes: Pinnacle Software",
+    "group": "Emails",
+    "detail": "Lily Sinh Katty · Oct 18",
+    "href": "/emails#EM-003"
+  },
+  {
+    "title": "Harbor Freight Labs",
+    "group": "Leads",
+    "detail": "Lost · $14,400 · Veronica Han",
+    "href": "/leads/LD-1074"
+  },
+  {
+    "title": "Harbor Logistics",
+    "group": "Customers",
+    "detail": "Copenhagen, Denmark",
+    "href": "/customers/28"
+  },
+  {
+    "title": "Helix Genomics",
+    "group": "Leads",
+    "detail": "Qualified · $37,440 · Veronica Han",
+    "href": "/leads/LD-1008"
+  },
+  {
+    "title": "Helpdesk",
+    "group": "Page",
+    "detail": "",
+    "href": "/helpdesk"
+  },
+  {
+    "title": "Heritage Manufacturing",
+    "group": "Customers",
+    "detail": "Berlin, Germany",
+    "href": "/customers/1"
+  },
+  {
+    "title": "Hyperion Labs",
+    "group": "Customers",
+    "detail": "Dubai, UAE",
+    "href": "/customers/12"
+  },
+  {
+    "title": "Hyperion Labs mutual action plan",
+    "group": "Board",
+    "detail": "Hyperion Labs · 26 items",
+    "href": "/whiteboards/WB-1008"
+  },
+  {
+    "title": "Ideal customer profile",
+    "group": "Board",
+    "detail": "17 items",
+    "href": "/whiteboards/WB-1011"
+  },
+  {
+    "title": "Inbox",
+    "group": "Page",
+    "detail": "",
+    "href": "/inbox"
+  },
+  {
+    "title": "Inbox notifications",
+    "group": "Settings",
+    "detail": "Notifications",
+    "href": "/settings/notifications#inbox"
+  },
+  {
+    "title": "Inca Data Systems",
+    "group": "Leads",
+    "detail": "Won · $960 · Jane Moore",
+    "href": "/leads/LD-1068"
+  },
+  {
+    "title": "Inca Data Systems",
+    "group": "Customers",
+    "detail": "Lima, Peru",
+    "href": "/customers/45"
+  },
+  {
+    "title": "Indigo Learning",
+    "group": "Leads",
+    "detail": "Qualified · $69,120 · John Harry",
+    "href": "/leads/LD-1009"
+  },
+  {
+    "title": "InnovaTech Corp",
+    "group": "Customers",
+    "detail": "Seoul, South Korea",
+    "href": "/customers/15"
+  },
+  {
+    "title": "Intercom integration",
+    "group": "App Library",
+    "detail": "intercom.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Intro the success manager",
+    "group": "Workflow",
+    "detail": "Paused · Contract is signed",
+    "href": "/workflows/WF-signed-intro"
+  },
+  {
+    "title": "Intro: Accordee for Northpeak Labs?",
+    "group": "Emails",
+    "detail": "Priya Raman · Yesterday",
+    "href": "/emails#EM-026"
+  },
+  {
+    "title": "INV-00001 · $11,880",
+    "group": "Invoices",
+    "detail": "Paid · Global Dynamics Corp · due Mar 31, 2026",
+    "href": "/invoices?open=INV-00001"
+  },
+  {
+    "title": "INV-00002 · $11,880",
+    "group": "Invoices",
+    "detail": "Paid · Global Dynamics Corp · due Jul 1, 2026",
+    "href": "/invoices?open=INV-00002"
+  },
+  {
+    "title": "INV-00003 · $11,880",
+    "group": "Invoices",
+    "detail": "Paid · Global Dynamics Corp · due Oct 1, 2026",
+    "href": "/invoices?open=INV-00003"
+  },
+  {
+    "title": "INV-00004 · $12,480",
+    "group": "Invoices",
+    "detail": "Paid · Heritage Manufacturing · due Aug 31, 2026",
+    "href": "/invoices?open=INV-00004"
+  },
+  {
+    "title": "INV-00005 · $420",
+    "group": "Invoices",
+    "detail": "Paid · Summit Software Systems · due Mar 31, 2026",
+    "href": "/invoices?open=INV-00005"
+  },
+  {
+    "title": "INV-00006 · $420",
+    "group": "Invoices",
+    "detail": "Overdue · Summit Software Systems · due Jul 1, 2026",
+    "href": "/invoices?open=INV-00006"
+  },
+  {
+    "title": "INV-00007 · $420",
+    "group": "Invoices",
+    "detail": "Overdue · Summit Software Systems · due Oct 1, 2026",
+    "href": "/invoices?open=INV-00007"
+  },
+  {
+    "title": "INV-00008 · $2,130",
+    "group": "Invoices",
+    "detail": "Overdue · Quantum Innovations · due Jul 31, 2026",
+    "href": "/invoices?open=INV-00008"
+  },
+  {
+    "title": "INV-00009 · $2,130",
+    "group": "Invoices",
+    "detail": "Paid · Quantum Innovations · due Aug 31, 2026",
+    "href": "/invoices?open=INV-00009"
+  },
+  {
+    "title": "INV-00010 · $2,130",
+    "group": "Invoices",
+    "detail": "Overdue · Quantum Innovations · due Oct 1, 2026",
+    "href": "/invoices?open=INV-00010"
+  },
+  {
+    "title": "INV-00011 · $2,130",
+    "group": "Invoices",
+    "detail": "Paid · Quantum Innovations · due Oct 31, 2026",
+    "href": "/invoices?open=INV-00011"
+  },
+  {
+    "title": "INV-00012 · $217,800",
+    "group": "Invoices",
+    "detail": "Paid · NexGen Solutions · due Mar 31, 2026",
+    "href": "/invoices?open=INV-00012"
+  },
+  {
+    "title": "INV-00013 · $15,120",
+    "group": "Invoices",
+    "detail": "Paid · Synergy Tech · due Oct 1, 2026",
+    "href": "/invoices?open=INV-00013"
+  },
+  {
+    "title": "INV-00014 · $3,420",
+    "group": "Invoices",
+    "detail": "Paid · Apex Dynamics · due Jan 31, 2026",
+    "href": "/invoices?open=INV-00014"
+  },
+  {
+    "title": "INV-00015 · $3,420",
+    "group": "Invoices",
+    "detail": "Paid · Apex Dynamics · due May 1, 2026",
+    "href": "/invoices?open=INV-00015"
+  },
+  {
+    "title": "INV-00016 · $3,420",
+    "group": "Invoices",
+    "detail": "Overdue · Apex Dynamics · due Jul 31, 2026",
+    "href": "/invoices?open=INV-00016"
+  },
+  {
+    "title": "INV-00017 · $3,420",
+    "group": "Invoices",
+    "detail": "Open · Apex Dynamics · due Oct 31, 2026",
+    "href": "/invoices?open=INV-00017"
+  },
+  {
+    "title": "INV-00018 · $10,350",
+    "group": "Invoices",
+    "detail": "Paid · Fusion Networks · due May 31, 2026",
+    "href": "/invoices?open=INV-00018"
+  },
+  {
+    "title": "INV-00019 · $10,350",
+    "group": "Invoices",
+    "detail": "Paid · Fusion Networks · due Aug 31, 2026",
+    "href": "/invoices?open=INV-00019"
+  },
+  {
+    "title": "INV-00020 · $155,400",
+    "group": "Invoices",
+    "detail": "Paid · Vertex Systems · due Aug 31, 2026",
+    "href": "/invoices?open=INV-00020"
+  },
+  {
+    "title": "INV-00021 · $4,410",
+    "group": "Invoices",
+    "detail": "Paid · Cortex Technologies · due Dec 31, 2025",
+    "href": "/invoices?open=INV-00021"
+  },
+  {
+    "title": "INV-00022 · $4,410",
+    "group": "Invoices",
+    "detail": "Paid · Cortex Technologies · due Mar 31, 2026",
+    "href": "/invoices?open=INV-00022"
+  },
+  {
+    "title": "INV-00023 · $4,410",
+    "group": "Invoices",
+    "detail": "Paid · Cortex Technologies · due Jul 1, 2026",
+    "href": "/invoices?open=INV-00023"
+  },
+  {
+    "title": "INV-00024 · $4,410",
+    "group": "Invoices",
+    "detail": "Paid · Cortex Technologies · due Oct 1, 2026",
+    "href": "/invoices?open=INV-00024"
+  },
+  {
+    "title": "INV-00025 · $420",
+    "group": "Invoices",
+    "detail": "Paid · Pinnacle Software · due Aug 31, 2026",
+    "href": "/invoices?open=INV-00025"
+  },
+  {
+    "title": "INV-00026 · $3,240",
+    "group": "Invoices",
+    "detail": "Paid · Elevate Digital · due May 31, 2026",
+    "href": "/invoices?open=INV-00026"
+  },
+  {
+    "title": "INV-00027 · $3,240",
+    "group": "Invoices",
+    "detail": "Paid · Elevate Digital · due Jul 1, 2026",
+    "href": "/invoices?open=INV-00027"
+  },
+  {
+    "title": "INV-00028 · $3,240",
+    "group": "Invoices",
+    "detail": "Paid · Elevate Digital · due Jul 31, 2026",
+    "href": "/invoices?open=INV-00028"
+  },
+  {
+    "title": "INV-00029 · $3,240",
+    "group": "Invoices",
+    "detail": "Overdue · Elevate Digital · due Aug 31, 2026",
+    "href": "/invoices?open=INV-00029"
+  },
+  {
+    "title": "INV-00030 · $3,240",
+    "group": "Invoices",
+    "detail": "Paid · Elevate Digital · due Oct 1, 2026",
+    "href": "/invoices?open=INV-00030"
+  },
+  {
+    "title": "INV-00031 · $3,240",
+    "group": "Invoices",
+    "detail": "Open · Elevate Digital · due Oct 31, 2026",
+    "href": "/invoices?open=INV-00031"
+  },
+  {
+    "title": "INV-00032 · $3,760",
+    "group": "Invoices",
+    "detail": "Paid · Hyperion Labs · due Mar 31, 2026",
+    "href": "/invoices?open=INV-00032"
+  },
+  {
+    "title": "INV-00033 · $3,760",
+    "group": "Invoices",
+    "detail": "Paid · Hyperion Labs · due May 1, 2026",
+    "href": "/invoices?open=INV-00033"
+  },
+  {
+    "title": "INV-00034 · $3,760",
+    "group": "Invoices",
+    "detail": "Paid · Hyperion Labs · due May 31, 2026",
+    "href": "/invoices?open=INV-00034"
+  },
+  {
+    "title": "INV-00035 · $3,760",
+    "group": "Invoices",
+    "detail": "Paid · Hyperion Labs · due Jul 1, 2026",
+    "href": "/invoices?open=INV-00035"
+  },
+  {
+    "title": "INV-00036 · $3,760",
+    "group": "Invoices",
+    "detail": "Paid · Hyperion Labs · due Jul 31, 2026",
+    "href": "/invoices?open=INV-00036"
+  },
+  {
+    "title": "INV-00037 · $3,760",
+    "group": "Invoices",
+    "detail": "Paid · Hyperion Labs · due Aug 31, 2026",
+    "href": "/invoices?open=INV-00037"
+  },
+  {
+    "title": "INV-00038 · $3,760",
+    "group": "Invoices",
+    "detail": "Overdue · Hyperion Labs · due Oct 1, 2026",
+    "href": "/invoices?open=INV-00038"
+  },
+  {
+    "title": "INV-00039 · $3,760",
+    "group": "Invoices",
+    "detail": "Open · Hyperion Labs · due Oct 31, 2026",
+    "href": "/invoices?open=INV-00039"
+  },
+  {
+    "title": "INV-00040 · $5,490",
+    "group": "Invoices",
+    "detail": "Paid · Nimbus Data Solutions · due Jul 1, 2025",
+    "href": "/invoices?open=INV-00040"
+  },
+  {
+    "title": "INV-00072 approved for payment",
+    "group": "Emails",
+    "detail": "Priya Silva · Sun",
+    "href": "/emails#EM-024"
+  },
+  {
+    "title": "Invoice emails",
+    "group": "Settings",
+    "detail": "Billing",
+    "href": "/settings/billing#invoice-emails"
+  },
+  {
+    "title": "Invoice INV-00006",
+    "group": "Messages",
+    "detail": "Summit Software Systems · Oct 16",
+    "href": "/messages#TH-0003"
+  },
+  {
+    "title": "Invoice INV-00008",
+    "group": "Messages",
+    "detail": "Quantum Innovations · Fri",
+    "href": "/messages#TH-0005"
+  },
+  {
+    "title": "Invoice INV-00016",
+    "group": "Messages",
+    "detail": "Apex Dynamics · Oct 20",
+    "href": "/messages#TH-0009"
+  },
+  {
+    "title": "Invoice INV-00029",
+    "group": "Messages",
+    "detail": "Elevate Digital · Fri",
+    "href": "/messages#TH-0016"
+  },
+  {
+    "title": "Invoice INV-00038",
+    "group": "Messages",
+    "detail": "Hyperion Labs · Oct 17",
+    "href": "/messages#TH-0018"
+  },
+  {
+    "title": "Invoice INV-00117 for October",
+    "group": "Emails",
+    "detail": "Mei Novak · Oct 1",
+    "href": "/emails#EM-019"
+  },
+  {
+    "title": "Invoice INV-00126",
+    "group": "Messages",
+    "detail": "Fjord Robotics · Oct 19",
+    "href": "/messages#TH-0039"
+  },
+  {
+    "title": "Invoices",
+    "group": "Page",
+    "detail": "",
+    "href": "/invoices"
+  },
+  {
+    "title": "James Karen Baker",
+    "group": "People",
+    "detail": "Founder & CEO · Global Dynamics Corp · Strong",
+    "href": "/network/ct-0-1"
+  },
+  {
+    "title": "Jira integration",
+    "group": "App Library",
+    "detail": "atlassian.com/jira",
+    "href": "/apps"
+  },
+  {
+    "title": "Jira Service Management integration",
+    "group": "App Library",
+    "detail": "atlassian.com/jira/service-management",
+    "href": "/apps"
+  },
+  {
+    "title": "Jira Work Management integration",
+    "group": "App Library",
+    "detail": "atlassian.com/jira/work-management",
+    "href": "/apps"
+  },
+  {
+    "title": "Job title",
+    "group": "Settings",
+    "detail": "Profile",
+    "href": "/settings/profile#title"
+  },
+  {
+    "title": "John Harry",
+    "group": "People",
+    "detail": "Founder & CEO · Pinnacle Software · Strong",
+    "href": "/network/ct-10-1"
+  },
+  {
+    "title": "John Harry",
+    "group": "People",
+    "detail": "Founder & CEO · Summit Software Systems · Strong",
+    "href": "/network/ct-2-1"
+  },
+  {
+    "title": "John Harry",
+    "group": "People",
+    "detail": "Founder & CEO · EchoWare Solutions · Strong",
+    "href": "/network/ct-19-1"
+  },
+  {
+    "title": "John Harry",
+    "group": "People",
+    "detail": "Founder & CEO · Catalyst Cybernetics · Strong",
+    "href": "/network/ct-14-1"
+  },
+  {
+    "title": "John Harry",
+    "group": "People",
+    "detail": "Founder & CEO · Vanguard Digital · Strong",
+    "href": "/network/ct-21-1"
+  },
+  {
+    "title": "John Harry",
+    "group": "People",
+    "detail": "Founder & CEO · Dynamo Systems · Good",
+    "href": "/network/ct-24-1"
+  },
+  {
+    "title": "John Harry",
+    "group": "People",
+    "detail": "Founder & CEO · Bosphorus Systems · Good",
+    "href": "/network/ct-38-1"
+  },
+  {
+    "title": "John Harry",
+    "group": "People",
+    "detail": "Founder & CEO · Savanna Payments · Good",
+    "href": "/network/ct-32-1"
+  },
+  {
+    "title": "Jonas Novak",
+    "group": "People",
+    "detail": "IT Lead · Vertex Systems · Strong",
+    "href": "/network/ct-8-2"
+  },
+  {
+    "title": "Jonas Silva",
+    "group": "People",
+    "detail": "Head of Operations · Atomium Software · Strong",
+    "href": "/network/ct-43-2"
+  },
+  {
+    "title": "Jonas Tanaka",
+    "group": "People",
+    "detail": "Procurement Lead · Harbor Logistics · Strong",
+    "href": "/network/ct-28-2"
+  },
+  {
+    "title": "Juniper Legal",
+    "group": "Leads",
+    "detail": "Qualified · $7,920 · Jane Moore",
+    "href": "/leads/LD-1010"
+  },
+  {
+    "title": "Kenji Costa",
+    "group": "People",
+    "detail": "CEO · Nimbus Weather · Weak",
+    "href": "/network/LD-1014-c1"
+  },
+  {
+    "title": "Kenji Osei",
+    "group": "People",
+    "detail": "VP Sales · Vantage Clinics · Weak",
+    "href": "/network/LD-1022-c1"
+  },
+  {
+    "title": "Kestrel Analytics",
+    "group": "Leads",
+    "detail": "Lost · $20,520 · Jane Moore",
+    "href": "/leads/LD-1076"
+  },
+  {
+    "title": "Kickoff deck.pptx",
+    "group": "Documents",
+    "detail": "Vistula Software · October 24, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Kickoff%20deck.pptx&id=library-5"
+  },
+  {
+    "title": "Kickoff deck.pptx",
+    "group": "Documents",
+    "detail": "InnovaTech Corp · June 19, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Kickoff%20deck.pptx&id=library-17"
+  },
+  {
+    "title": "Kite Mobility",
+    "group": "Leads",
+    "detail": "Qualified · $15,480 · Lily Sinh Katty",
+    "href": "/leads/LD-1011"
+  },
+  {
+    "title": "Kiwi Data Works",
+    "group": "Customers",
+    "detail": "Auckland, New Zealand",
+    "href": "/customers/35"
+  },
+  {
+    "title": "Large overdue amounts",
+    "group": "Workflow",
+    "detail": "On · Invoice becomes overdue",
+    "href": "/workflows/WF-overdue-large"
+  },
+  {
+    "title": "Last-month renewal alert",
+    "group": "Workflow",
+    "detail": "On · Renewal within 30 days",
+    "href": "/workflows/WF-renewal-30-alert"
+  },
+  {
+    "title": "Leads",
+    "group": "Page",
+    "detail": "",
+    "href": "/leads"
+  },
+  {
+    "title": "Lighthouse Media",
+    "group": "Leads",
+    "detail": "Qualified · $9,360 · Veronica Han",
+    "href": "/leads/LD-1012"
+  },
+  {
+    "title": "Lily Sinh Katty",
+    "group": "People",
+    "detail": "Founder & CEO · Quantum Innovations · Strong",
+    "href": "/network/ct-3-1"
+  },
+  {
+    "title": "Lily Sinh Katty",
+    "group": "People",
+    "detail": "Founder & CEO · Inca Data Systems · Strong",
+    "href": "/network/ct-45-1"
+  },
+  {
+    "title": "Lily Sinh Katty",
+    "group": "People",
+    "detail": "Founder & CEO · InnovaTech Corp · Good",
+    "href": "/network/ct-15-1"
+  },
+  {
+    "title": "Lily Sinh Katty",
+    "group": "People",
+    "detail": "Founder & CEO · Fjord Robotics · Good",
+    "href": "/network/ct-27-1"
+  },
+  {
+    "title": "Linear integration",
+    "group": "App Library",
+    "detail": "linear.app",
+    "href": "/apps"
+  },
+  {
+    "title": "Log overdue on the account",
+    "group": "Workflow",
+    "detail": "On · Invoice becomes overdue",
+    "href": "/workflows/WF-overdue-note"
+  },
+  {
+    "title": "Loom integration",
+    "group": "App Library",
+    "detail": "loom.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Lotus Commerce",
+    "group": "Customers",
+    "detail": "Ho Chi Minh City, Vietnam",
+    "href": "/customers/33"
+  },
+  {
+    "title": "Lucas Haddad",
+    "group": "People",
+    "detail": "IT Lead · Straits Digital Labs · Strong",
+    "href": "/network/ct-44-2"
+  },
+  {
+    "title": "Lucas Kim",
+    "group": "People",
+    "detail": "IT Lead · Lotus Commerce · Strong",
+    "href": "/network/ct-33-2"
+  },
+  {
+    "title": "Lucas Lindqvist",
+    "group": "People",
+    "detail": "Finance Manager · Cortex Technologies · Good",
+    "href": "/network/ct-9-2"
+  },
+  {
+    "title": "Luminary Systems",
+    "group": "Customers",
+    "detail": "Rome, Italy",
+    "href": "/customers/18"
+  },
+  {
+    "title": "Mailchimp integration",
+    "group": "App Library",
+    "detail": "mailchimp.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Maple Foods",
+    "group": "Leads",
+    "detail": "Qualified · $265,200 · John Harry",
+    "href": "/leads/LD-1013"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Quantum Innovations · Today",
+    "href": "/documents",
+    "localHref": "/documents?doc=Master%20services%20agreement.pdf&id=library-1"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Cumbre Digital · September 10, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Master%20services%20agreement.pdf&id=library-13"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Global Dynamics Corp · 2.4 MB",
+    "href": "/customers/0#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Heritage Manufacturing · 2.4 MB",
+    "href": "/customers/1#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Summit Software Systems · 2.4 MB",
+    "href": "/customers/2#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Quantum Innovations · 2.4 MB",
+    "href": "/customers/3#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "NexGen Solutions · 2.4 MB",
+    "href": "/customers/4#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Synergy Tech · 2.4 MB",
+    "href": "/customers/5#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Apex Dynamics · 2.4 MB",
+    "href": "/customers/6#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Fusion Networks · 2.4 MB",
+    "href": "/customers/7#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Vertex Systems · 2.4 MB",
+    "href": "/customers/8#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Cortex Technologies · 2.4 MB",
+    "href": "/customers/9#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Pinnacle Software · 2.4 MB",
+    "href": "/customers/10#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Elevate Digital · 2.4 MB",
+    "href": "/customers/11#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Hyperion Labs · 2.4 MB",
+    "href": "/customers/12#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Nimbus Data Solutions · 2.4 MB",
+    "href": "/customers/13#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Catalyst Cybernetics · 2.4 MB",
+    "href": "/customers/14#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "InnovaTech Corp · 2.4 MB",
+    "href": "/customers/15#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Stratosphere Innovations · 2.4 MB",
+    "href": "/customers/16#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "ByteWave Technologies · 2.4 MB",
+    "href": "/customers/17#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Luminary Systems · 2.4 MB",
+    "href": "/customers/18#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "EchoWare Solutions · 2.4 MB",
+    "href": "/customers/19#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "TerraTech Innovations · 2.4 MB",
+    "href": "/customers/20#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Vanguard Digital · 2.4 MB",
+    "href": "/customers/21#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Celestial Technologies · 2.4 MB",
+    "href": "/customers/22#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Matrix Networks · 2.4 MB",
+    "href": "/customers/23#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Dynamo Systems · 2.4 MB",
+    "href": "/customers/24#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Northwind Analytics · 2.4 MB",
+    "href": "/customers/25#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Polaris Cloud · 2.4 MB",
+    "href": "/customers/26#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Fjord Robotics · 2.4 MB",
+    "href": "/customers/27#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Harbor Logistics · 2.4 MB",
+    "href": "/customers/28#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Emerald Health Tech · 2.4 MB",
+    "href": "/customers/29#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Alpine Secure · 2.4 MB",
+    "href": "/customers/30#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Vistula Software · 2.4 MB",
+    "href": "/customers/31#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Savanna Payments · 2.4 MB",
+    "href": "/customers/32#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Lotus Commerce · 2.4 MB",
+    "href": "/customers/33#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Archipelago Labs · 2.4 MB",
+    "href": "/customers/34#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Kiwi Data Works · 2.4 MB",
+    "href": "/customers/35#documents"
+  },
+  {
+    "title": "Master services agreement.pdf",
+    "group": "Documents",
+    "detail": "Andes Fintech · 2.4 MB",
+    "href": "/customers/36#documents"
+  },
+  {
+    "title": "Matrix Networks",
+    "group": "Customers",
+    "detail": "Lagos, Nigeria",
+    "href": "/customers/23"
+  },
+  {
+    "title": "Matrix Networks customer journey",
+    "group": "Board",
+    "detail": "Matrix Networks · 20 items",
+    "href": "/whiteboards/WB-1015"
+  },
+  {
+    "title": "Meeting notes.docx",
+    "group": "Documents",
+    "detail": "ByteWave Technologies · Yesterday",
+    "href": "/documents",
+    "localHref": "/documents?doc=Meeting%20notes.docx&id=library-3"
+  },
+  {
+    "title": "Meeting notes.docx",
+    "group": "Documents",
+    "detail": "Heritage Manufacturing · August 10, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Meeting%20notes.docx&id=library-15"
+  },
+  {
+    "title": "Meetings",
+    "group": "Page",
+    "detail": "",
+    "href": "/meetings"
+  },
+  {
+    "title": "Mei Lindqvist",
+    "group": "People",
+    "detail": "Head of Operations · Hyperion Labs · Strong",
+    "href": "/network/ct-12-2"
+  },
+  {
+    "title": "Mei Lindqvist",
+    "group": "People",
+    "detail": "Head of Operations · Vistula Software · Strong",
+    "href": "/network/ct-31-2"
+  },
+  {
+    "title": "Mei Novak",
+    "group": "People",
+    "detail": "VP of Sales · Polaris Cloud · Strong",
+    "href": "/network/ct-26-2"
+  },
+  {
+    "title": "Mei Novak",
+    "group": "People",
+    "detail": "Finance Manager · Andes Fintech · Strong",
+    "href": "/network/ct-36-2"
+  },
+  {
+    "title": "Mei Silva",
+    "group": "People",
+    "detail": "Head of Operations · Nimbus Data Solutions · Good",
+    "href": "/network/ct-13-2"
+  },
+  {
+    "title": "Memory",
+    "group": "Page",
+    "detail": "",
+    "href": "/memory"
+  },
+  {
+    "title": "Meridian Health Group",
+    "group": "Leads",
+    "detail": "Lost · $120,480 · John Harry",
+    "href": "/leads/LD-1075"
+  },
+  {
+    "title": "Messages",
+    "group": "Page",
+    "detail": "",
+    "href": "/messages"
+  },
+  {
+    "title": "Meta Ads integration",
+    "group": "App Library",
+    "detail": "business.facebook.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Microsoft Excel integration",
+    "group": "App Library",
+    "detail": "microsoft.com/excel",
+    "href": "/apps"
+  },
+  {
+    "title": "Microsoft PowerPoint integration",
+    "group": "App Library",
+    "detail": "microsoft.com/powerpoint",
+    "href": "/apps"
+  },
+  {
+    "title": "Microsoft Teams integration",
+    "group": "App Library",
+    "detail": "teams.microsoft.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Microsoft Word integration",
+    "group": "App Library",
+    "detail": "microsoft.com/word",
+    "href": "/apps"
+  },
+  {
+    "title": "Negev AI",
+    "group": "Leads",
+    "detail": "Won · $8,640 · John Harry",
+    "href": "/leads/LD-1063"
+  },
+  {
+    "title": "Negev AI",
+    "group": "Customers",
+    "detail": "Tel Aviv, Israel",
+    "href": "/customers/39"
+  },
+  {
+    "title": "Network",
+    "group": "Page",
+    "detail": "",
+    "href": "/network"
+  },
+  {
+    "title": "NexGen Solutions",
+    "group": "Customers",
+    "detail": "Tokyo, Japan",
+    "href": "/customers/4"
+  },
+  {
+    "title": "NexGen Solutions · upsell",
+    "group": "Leads",
+    "detail": "Qualified · $70,800 · Lily Sinh Katty",
+    "href": "/leads/LD-1024"
+  },
+  {
+    "title": "NexGen Solutions deal review",
+    "group": "Board",
+    "detail": "NexGen Solutions · 21 items",
+    "href": "/whiteboards/WB-1010"
+  },
+  {
+    "title": "Nimbus Data Solutions",
+    "group": "Customers",
+    "detail": "Mumbai, India",
+    "href": "/customers/13"
+  },
+  {
+    "title": "Nimbus Weather",
+    "group": "Leads",
+    "detail": "Proposal · $960 · Jane Moore",
+    "href": "/leads/LD-1014"
+  },
+  {
+    "title": "Northwind Analytics",
+    "group": "Customers",
+    "detail": "Amsterdam, Netherlands",
+    "href": "/customers/25"
+  },
+  {
+    "title": "Northwind Analytics",
+    "group": "Leads",
+    "detail": "Won · $20,160 · Jane Moore",
+    "href": "/leads/LD-1050"
+  },
+  {
+    "title": "Northwind Analytics onboarding plan",
+    "group": "Board",
+    "detail": "Northwind Analytics · 25 items",
+    "href": "/whiteboards/WB-1013"
+  },
+  {
+    "title": "Notes",
+    "group": "Page",
+    "detail": "",
+    "href": "/notes"
+  },
+  {
+    "title": "Notion integration",
+    "group": "App Library",
+    "detail": "notion.so",
+    "href": "/apps"
+  },
+  {
+    "title": "Nudge quotes before they end",
+    "group": "Workflow",
+    "detail": "On · Quote ends in 3 days",
+    "href": "/workflows/WF-quote-expiring"
+  },
+  {
+    "title": "Oasis Ventures",
+    "group": "Customers",
+    "detail": "Riyadh, Saudi Arabia",
+    "href": "/customers/40"
+  },
+  {
+    "title": "Oliver Haddad",
+    "group": "People",
+    "detail": "IT Lead · Aegean Technologies · Good",
+    "href": "/network/ct-47-2"
+  },
+  {
+    "title": "Oliver Lindqvist",
+    "group": "People",
+    "detail": "IT Lead · Negev AI · Good",
+    "href": "/network/ct-39-2"
+  },
+  {
+    "title": "Oliver Moreau",
+    "group": "People",
+    "detail": "VP of Sales · Aurora Networks · Weak",
+    "href": "/network/ct-41-3"
+  },
+  {
+    "title": "Oliver Okafor",
+    "group": "People",
+    "detail": "IT Lead · NexGen Solutions · Strong",
+    "href": "/network/ct-4-2"
+  },
+  {
+    "title": "Oliver Tanaka",
+    "group": "People",
+    "detail": "IT Lead · Elevate Digital · Strong",
+    "href": "/network/ct-11-2"
+  },
+  {
+    "title": "Oliver Tanaka",
+    "group": "People",
+    "detail": "IT Lead · ByteWave Technologies · Good",
+    "href": "/network/ct-17-2"
+  },
+  {
+    "title": "Oliver Whitfield",
+    "group": "People",
+    "detail": "IT Lead · Dynamo Systems · Strong",
+    "href": "/network/ct-24-2"
+  },
+  {
+    "title": "Onboarding check-in",
+    "group": "Board",
+    "detail": "Summit Software Systems · 10 items",
+    "href": "/whiteboards/WB-1002"
+  },
+  {
+    "title": "Onboarding notes.docx",
+    "group": "Documents",
+    "detail": "Global Dynamics Corp · 210 KB",
+    "href": "/customers/0#documents"
+  },
+  {
+    "title": "Onboarding notes.docx",
+    "group": "Documents",
+    "detail": "Heritage Manufacturing · 210 KB",
+    "href": "/customers/1#documents"
+  },
+  {
+    "title": "Onboarding plan.docx",
+    "group": "Documents",
+    "detail": "Inca Data Systems · October 19, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Onboarding%20plan.docx&id=library-7"
+  },
+  {
+    "title": "Onboarding plan.docx",
+    "group": "Documents",
+    "detail": "Emerald Health Tech · March 11, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Onboarding%20plan.docx&id=library-19"
+  },
+  {
+    "title": "OneDrive integration",
+    "group": "App Library",
+    "detail": "onedrive.live.com",
+    "href": "/apps"
+  },
+  {
+    "title": "OneNote integration",
+    "group": "App Library",
+    "detail": "onenote.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Opal Architects",
+    "group": "Leads",
+    "detail": "Proposal · $20,160 · Lily Sinh Katty",
+    "href": "/leads/LD-1015"
+  },
+  {
+    "title": "Opsgenie integration",
+    "group": "App Library",
+    "detail": "atlassian.com/opsgenie",
+    "href": "/apps"
+  },
+  {
+    "title": "Our payment run has moved",
+    "group": "Emails",
+    "detail": "Tomás Lindqvist · Sat",
+    "href": "/emails#EM-006"
+  },
+  {
+    "title": "Outlook integration",
+    "group": "App Library",
+    "detail": "outlook.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Outstanding balance for EchoWare Solutions",
+    "group": "Emails",
+    "detail": "John Harry · Oct 18",
+    "href": "/emails#EM-008"
+  },
+  {
+    "title": "Overdue tasks roundup",
+    "group": "Workflow",
+    "detail": "On · Every week",
+    "href": "/workflows/WF-digest-tasks"
+  },
+  {
+    "title": "Overdue to accounting",
+    "group": "Workflow",
+    "detail": "Paused · Invoice becomes overdue",
+    "href": "/workflows/WF-overdue-webhook"
+  },
+  {
+    "title": "Payment · $1,560",
+    "group": "Transactions",
+    "detail": "Fjord Robotics · INV-00128 · Oct 26, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $1,560",
+    "group": "Transactions",
+    "detail": "Fjord Robotics · INV-00127 · Sep 28, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $100",
+    "group": "Transactions",
+    "detail": "InnovaTech Corp · INV-00060 · Oct 25, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $100",
+    "group": "Transactions",
+    "detail": "InnovaTech Corp · INV-00058 · Aug 29, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $11,400",
+    "group": "Transactions",
+    "detail": "Emerald Health Tech · INV-00133 · Oct 15, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $11,400",
+    "group": "Transactions",
+    "detail": "Emerald Health Tech · INV-00132 · Sep 7, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $11,400",
+    "group": "Transactions",
+    "detail": "Emerald Health Tech · INV-00131 · Aug 16, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $11,880",
+    "group": "Transactions",
+    "detail": "Global Dynamics Corp · INV-00003 · Sep 23, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $12,480",
+    "group": "Transactions",
+    "detail": "Heritage Manufacturing · INV-00004 · Aug 19, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $15,120",
+    "group": "Transactions",
+    "detail": "Synergy Tech · INV-00013 · Sep 8, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $155,400",
+    "group": "Transactions",
+    "detail": "Vertex Systems · INV-00020 · Aug 24, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $16,320",
+    "group": "Transactions",
+    "detail": "Cumbre Digital · INV-00157 · Sep 19, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $17,640",
+    "group": "Transactions",
+    "detail": "Stratosphere Innovations · INV-00064 · Aug 20, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $2,130",
+    "group": "Transactions",
+    "detail": "Quantum Innovations · INV-00011 · Oct 24, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $2,130",
+    "group": "Transactions",
+    "detail": "Quantum Innovations · INV-00009 · Aug 26, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $2,160",
+    "group": "Transactions",
+    "detail": "Negev AI · INV-00159 · Sep 15, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $2,700",
+    "group": "Transactions",
+    "detail": "Thames Creative Studio · INV-00200 · Sep 14, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $200",
+    "group": "Transactions",
+    "detail": "Savanna Payments · INV-00146 · Oct 22, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $200",
+    "group": "Transactions",
+    "detail": "Savanna Payments · INV-00145 · Sep 16, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $200",
+    "group": "Transactions",
+    "detail": "Savanna Payments · INV-00144 · Aug 15, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $222,000",
+    "group": "Transactions",
+    "detail": "Formosa Semiconductors · INV-00199 · Sep 10, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $240",
+    "group": "Transactions",
+    "detail": "Inca Data Systems · INV-00183 · Sep 10, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $3,240",
+    "group": "Transactions",
+    "detail": "Elevate Digital · INV-00031 · Oct 26, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $3,240",
+    "group": "Transactions",
+    "detail": "Elevate Digital · INV-00030 · Sep 15, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $3,760",
+    "group": "Transactions",
+    "detail": "Hyperion Labs · INV-00037 · Aug 23, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $4,280",
+    "group": "Transactions",
+    "detail": "Vanguard Digital · INV-00101 · Sep 11, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $4,410",
+    "group": "Transactions",
+    "detail": "Cortex Technologies · INV-00024 · Sep 9, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $5,040",
+    "group": "Transactions",
+    "detail": "Northwind Analytics · INV-00114 · Aug 29, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $5,490",
+    "group": "Transactions",
+    "detail": "Nimbus Data Solutions · INV-00045 · Sep 28, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $7,800",
+    "group": "Transactions",
+    "detail": "Catalyst Cybernetics · INV-00052 · Sep 26, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $7,840",
+    "group": "Transactions",
+    "detail": "EchoWare Solutions · INV-00088 · Oct 26, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $7,840",
+    "group": "Transactions",
+    "detail": "EchoWare Solutions · INV-00087 · Sep 27, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $8,820",
+    "group": "Transactions",
+    "detail": "Aegean Technologies · INV-00186 · Aug 13, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $810",
+    "group": "Transactions",
+    "detail": "ByteWave Technologies · INV-00068 · Oct 6, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $810",
+    "group": "Transactions",
+    "detail": "ByteWave Technologies · INV-00067 · Sep 16, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $810",
+    "group": "Transactions",
+    "detail": "ByteWave Technologies · INV-00066 · Aug 18, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $9,090",
+    "group": "Transactions",
+    "detail": "Aurora Networks · INV-00167 · Aug 18, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $9,360",
+    "group": "Transactions",
+    "detail": "Polaris Cloud · INV-00116 · Sep 10, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $9,840",
+    "group": "Transactions",
+    "detail": "Vltava Interactive · INV-00197 · Sep 19, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment · $9,840",
+    "group": "Transactions",
+    "detail": "Vltava Interactive · INV-00196 · Aug 24, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Payment reminder: INV-00007",
+    "group": "Emails",
+    "detail": "John Harry · Yesterday",
+    "href": "/emails#EM-004"
+  },
+  {
+    "title": "Payment terms",
+    "group": "Settings",
+    "detail": "General",
+    "href": "/settings/general#payment-terms"
+  },
+  {
+    "title": "Phone number",
+    "group": "Settings",
+    "detail": "Profile",
+    "href": "/settings/profile#phone"
+  },
+  {
+    "title": "Pinnacle Software",
+    "group": "Customers",
+    "detail": "Moscow, Russia",
+    "href": "/customers/10"
+  },
+  {
+    "title": "Pinnacle Software",
+    "group": "Leads",
+    "detail": "Won · $1,680 · Veronica Han",
+    "href": "/leads/LD-1038"
+  },
+  {
+    "title": "Pinnacle Software account plan",
+    "group": "Board",
+    "detail": "Pinnacle Software · 17 items",
+    "href": "/whiteboards/WB-1001"
+  },
+  {
+    "title": "Polaris Cloud",
+    "group": "Customers",
+    "detail": "Stockholm, Sweden",
+    "href": "/customers/26"
+  },
+  {
+    "title": "Polaris Cloud",
+    "group": "Leads",
+    "detail": "Won · $112,320 · Veronica Han",
+    "href": "/leads/LD-1051"
+  },
+  {
+    "title": "Premium support add-on",
+    "group": "Emails",
+    "detail": "John Harry · Sat",
+    "href": "/emails#EM-023"
+  },
+  {
+    "title": "Premium support add-on – ready to sign",
+    "group": "Messages",
+    "detail": "Catalyst Cybernetics · Oct 16",
+    "href": "/messages#TH-0020"
+  },
+  {
+    "title": "Premium support add-on – ready to sign",
+    "group": "Messages",
+    "detail": "Inca Data Systems · Oct 15",
+    "href": "/messages#TH-0061"
+  },
+  {
+    "title": "Premium support add-on – ready to sign",
+    "group": "Messages",
+    "detail": "Oasis Ventures · Oct 12",
+    "href": "/messages#TH-0053"
+  },
+  {
+    "title": "Premium support add-on – ready to sign",
+    "group": "Messages",
+    "detail": "Quantum Innovations · Oct 10",
+    "href": "/messages#TH-0006"
+  },
+  {
+    "title": "Premium support add-on – ready to sign",
+    "group": "Messages",
+    "detail": "Aurora Networks · Oct 8",
+    "href": "/messages#TH-0055"
+  },
+  {
+    "title": "Prepare renewal quote for CT-1012",
+    "group": "Tasks",
+    "detail": "In 4 days · Cortex Technologies",
+    "href": "/customers/9#tasks"
+  },
+  {
+    "title": "Prepare renewal quote for CT-1021",
+    "group": "Tasks",
+    "detail": "In 4 days · Stratosphere Innovations",
+    "href": "/customers/16#tasks"
+  },
+  {
+    "title": "Prepare renewal quote for CT-1029",
+    "group": "Tasks",
+    "detail": "In 3 days · Vanguard Digital",
+    "href": "/customers/21#tasks"
+  },
+  {
+    "title": "Prepare renewal quote for CT-1031",
+    "group": "Tasks",
+    "detail": "In 5 days · Matrix Networks",
+    "href": "/customers/23#tasks"
+  },
+  {
+    "title": "Prepare renewal quote for CT-1037",
+    "group": "Tasks",
+    "detail": "In 2 days · Fjord Robotics",
+    "href": "/customers/27#tasks"
+  },
+  {
+    "title": "Prepare renewal quote for CT-1052",
+    "group": "Tasks",
+    "detail": "Nov 4, 2026 · Aurora Networks",
+    "href": "/customers/41#tasks"
+  },
+  {
+    "title": "Prepare renewal quote for CT-1054",
+    "group": "Tasks",
+    "detail": "Nov 6, 2026 · Danube Cloudworks",
+    "href": "/customers/42#tasks"
+  },
+  {
+    "title": "Prepare renewal quote for CT-1063",
+    "group": "Tasks",
+    "detail": "Nov 6, 2026 · Vltava Interactive",
+    "href": "/customers/48#tasks"
+  },
+  {
+    "title": "Pricing breakdown.xlsx",
+    "group": "Documents",
+    "detail": "Matrix Networks · September 28, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Pricing%20breakdown.xlsx&id=library-11"
+  },
+  {
+    "title": "Pricing breakdown.xlsx",
+    "group": "Documents",
+    "detail": "Fusion Networks · July 29, 2025",
+    "href": "/documents",
+    "localHref": "/documents?doc=Pricing%20breakdown.xlsx&id=library-23"
+  },
+  {
+    "title": "Pricing breakdown.xlsx",
+    "group": "Documents",
+    "detail": "Global Dynamics Corp · 96 KB",
+    "href": "/customers/0#documents"
+  },
+  {
+    "title": "Pricing breakdown.xlsx",
+    "group": "Documents",
+    "detail": "Heritage Manufacturing · 96 KB",
+    "href": "/customers/1#documents"
+  },
+  {
+    "title": "Pricing breakdown.xlsx",
+    "group": "Documents",
+    "detail": "Summit Software Systems · 96 KB",
+    "href": "/customers/2#documents"
+  },
+  {
+    "title": "Pricing for 40 more seats",
+    "group": "Emails",
+    "detail": "Oliver Whitfield · Fri",
+    "href": "/emails#EM-017"
+  },
+  {
+    "title": "Prism Analytics",
+    "group": "Leads",
+    "detail": "Proposal · $10,440 · Veronica Han",
+    "href": "/leads/LD-1016"
+  },
+  {
+    "title": "Priya Brennan",
+    "group": "People",
+    "detail": "Procurement Lead · Aurora Networks · Good",
+    "href": "/network/ct-41-2"
+  },
+  {
+    "title": "Priya Lindqvist",
+    "group": "People",
+    "detail": "VP of Sales · Bosphorus Systems · Strong",
+    "href": "/network/ct-38-2"
+  },
+  {
+    "title": "Priya Silva",
+    "group": "People",
+    "detail": "IT Lead · Luminary Systems · Strong",
+    "href": "/network/ct-18-2"
+  },
+  {
+    "title": "Purchase order.pdf",
+    "group": "Documents",
+    "detail": "Stratosphere Innovations · October 6, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Purchase%20order.pdf&id=library-10"
+  },
+  {
+    "title": "Purchase order.pdf",
+    "group": "Documents",
+    "detail": "Thames Creative Studio · September 2, 2025",
+    "href": "/documents",
+    "localHref": "/documents?doc=Purchase%20order.pdf&id=library-22"
+  },
+  {
+    "title": "Q3 business review.pptx",
+    "group": "Documents",
+    "detail": "Bosphorus Systems · October 22, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Q3%20business%20review.pptx&id=library-6"
+  },
+  {
+    "title": "Q3 business review.pptx",
+    "group": "Documents",
+    "detail": "Celestial Technologies · May 10, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Q3%20business%20review.pptx&id=library-18"
+  },
+  {
+    "title": "Q3 feature requests",
+    "group": "Board",
+    "detail": "7 items",
+    "href": "/whiteboards/WB-1003"
+  },
+  {
+    "title": "Q3 win/loss review",
+    "group": "Board",
+    "detail": "15 items",
+    "href": "/whiteboards/WB-1016"
+  },
+  {
+    "title": "Q4 pipeline review",
+    "group": "Board",
+    "detail": "16 items",
+    "href": "/whiteboards/WB-1007"
+  },
+  {
+    "title": "QBR deck for this afternoon",
+    "group": "Emails",
+    "detail": "Lucas Kim · Yesterday",
+    "href": "/emails#EM-014"
+  },
+  {
+    "title": "QT-1003 · Growth plan for Aurora Networks",
+    "group": "Quotes",
+    "detail": "Accepted · $36,360 · Aurora Networks",
+    "href": "/quotes/QT-1003"
+  },
+  {
+    "title": "QT-1011 · Growth plan for Apex Dynamics",
+    "group": "Quotes",
+    "detail": "Accepted · $27,360 · Apex Dynamics",
+    "href": "/quotes/QT-1011"
+  },
+  {
+    "title": "QT-1012 · Scale plan for Atomium Software",
+    "group": "Quotes",
+    "detail": "Accepted · $51,360 · Atomium Software",
+    "href": "/quotes/QT-1012"
+  },
+  {
+    "title": "QT-1013 · Enterprise plan for Bosphorus Systems",
+    "group": "Quotes",
+    "detail": "Accepted · $439,200 · Bosphorus Systems",
+    "href": "/quotes/QT-1013"
+  },
+  {
+    "title": "QT-1015 · Enterprise plan for NexGen Solutions",
+    "group": "Quotes",
+    "detail": "Accepted · $217,800 · NexGen Solutions",
+    "href": "/quotes/QT-1015"
+  },
+  {
+    "title": "QT-1022 · Scale plan for Elevate Digital",
+    "group": "Quotes",
+    "detail": "Accepted · $77,760 · Elevate Digital",
+    "href": "/quotes/QT-1022"
+  },
+  {
+    "title": "QT-1023 · Growth plan for Alpine Secure",
+    "group": "Quotes",
+    "detail": "Accepted · $41,040 · Alpine Secure",
+    "href": "/quotes/QT-1023"
+  },
+  {
+    "title": "QT-1025 · Enterprise plan for Dynamo Systems",
+    "group": "Quotes",
+    "detail": "Accepted · $123,600 · Dynamo Systems",
+    "href": "/quotes/QT-1025"
+  },
+  {
+    "title": "QT-1027 · Growth plan for TerraTech Innovations",
+    "group": "Quotes",
+    "detail": "Accepted · $33,120 · TerraTech Innovations",
+    "href": "/quotes/QT-1027"
+  },
+  {
+    "title": "QT-1028 · Growth plan for Atlas Commerce",
+    "group": "Quotes",
+    "detail": "Accepted · $19,440 · Atlas Commerce",
+    "href": "/quotes/QT-1028"
+  },
+  {
+    "title": "QT-1029 · Growth plan for Pinegrove Schools",
+    "group": "Quotes",
+    "detail": "Expired · $43,180 · Pinegrove Schools",
+    "href": "/quotes/QT-1029"
+  },
+  {
+    "title": "QT-1030 · Growth plan for Ironclad Security",
+    "group": "Quotes",
+    "detail": "Declined · $16,900 · Ironclad Security",
+    "href": "/quotes/QT-1030"
+  },
+  {
+    "title": "QT-1031 · Scale plan for Cumbre Digital",
+    "group": "Quotes",
+    "detail": "Accepted · $130,560 · Cumbre Digital",
+    "href": "/quotes/QT-1031"
+  },
+  {
+    "title": "QT-1032 · Growth plan for Archipelago Labs",
+    "group": "Quotes",
+    "detail": "Accepted · $8,640 · Archipelago Labs",
+    "href": "/quotes/QT-1032"
+  },
+  {
+    "title": "QT-1033 · Growth plan for Coral Reef Media",
+    "group": "Quotes",
+    "detail": "Expired · $17,980 · Coral Reef Media",
+    "href": "/quotes/QT-1033"
+  },
+  {
+    "title": "QT-1034 · Growth plan for Quantum Innovations",
+    "group": "Quotes",
+    "detail": "Accepted · $25,560 · Quantum Innovations",
+    "href": "/quotes/QT-1034"
+  },
+  {
+    "title": "QT-1035 · Growth plan for Celestial Technologies",
+    "group": "Quotes",
+    "detail": "Accepted · $74,160 · Celestial Technologies",
+    "href": "/quotes/QT-1035"
+  },
+  {
+    "title": "QT-1036 · Growth plan for ByteWave Technologies",
+    "group": "Quotes",
+    "detail": "Accepted · $9,720 · ByteWave Technologies",
+    "href": "/quotes/QT-1036"
+  },
+  {
+    "title": "QT-1037 · Scale plan for Tundra Logistics",
+    "group": "Quotes",
+    "detail": "Declined · $141,700 · Tundra Logistics",
+    "href": "/quotes/QT-1037"
+  },
+  {
+    "title": "QT-1038 · Growth plan for Northwind Analytics",
+    "group": "Quotes",
+    "detail": "Accepted · $40,320 · Northwind Analytics",
+    "href": "/quotes/QT-1038"
+  },
+  {
+    "title": "QT-1039 · Starter plan for Pinnacle Software",
+    "group": "Quotes",
+    "detail": "Accepted · $3,360 · Pinnacle Software",
+    "href": "/quotes/QT-1039"
+  },
+  {
+    "title": "QT-1040 · Scale plan for Polaris Cloud",
+    "group": "Quotes",
+    "detail": "Accepted · $224,640 · Polaris Cloud",
+    "href": "/quotes/QT-1040"
+  },
+  {
+    "title": "QT-1041 · Scale plan for Emerald Health Tech",
+    "group": "Quotes",
+    "detail": "Accepted · $136,800 · Emerald Health Tech",
+    "href": "/quotes/QT-1041"
+  },
+  {
+    "title": "QT-1042 · Scale plan for Heritage Manufacturing",
+    "group": "Quotes",
+    "detail": "Accepted · $49,920 · Heritage Manufacturing",
+    "href": "/quotes/QT-1042"
+  },
+  {
+    "title": "QT-1043 · Enterprise plan for Vertex Systems",
+    "group": "Quotes",
+    "detail": "Accepted · $310,800 · Vertex Systems",
+    "href": "/quotes/QT-1043"
+  },
+  {
+    "title": "QT-1044 · Growth plan for Aegean Technologies",
+    "group": "Quotes",
+    "detail": "Accepted · $35,280 · Aegean Technologies",
+    "href": "/quotes/QT-1044"
+  },
+  {
+    "title": "QT-1045 · Growth plan for Andes Fintech",
+    "group": "Quotes",
+    "detail": "Accepted · $66,240 · Andes Fintech",
+    "href": "/quotes/QT-1045"
+  },
+  {
+    "title": "QT-1046 · Enterprise plan for Formosa Semiconductors",
+    "group": "Quotes",
+    "detail": "Accepted · $222,000 · Formosa Semiconductors",
+    "href": "/quotes/QT-1046"
+  },
+  {
+    "title": "QT-1047 · Growth plan for Negev AI",
+    "group": "Quotes",
+    "detail": "Accepted · $8,640 · Negev AI",
+    "href": "/quotes/QT-1047"
+  },
+  {
+    "title": "QT-1048 · Growth plan for Thames Creative Studio",
+    "group": "Quotes",
+    "detail": "Accepted · $10,800 · Thames Creative Studio",
+    "href": "/quotes/QT-1048"
+  },
+  {
+    "title": "QT-1049 · Scale plan for Synergy Tech",
+    "group": "Quotes",
+    "detail": "Accepted · $60,480 · Synergy Tech",
+    "href": "/quotes/QT-1049"
+  },
+  {
+    "title": "QT-1050 · Starter plan for Inca Data Systems",
+    "group": "Quotes",
+    "detail": "Accepted · $960 · Inca Data Systems",
+    "href": "/quotes/QT-1050"
+  },
+  {
+    "title": "QT-1051 · Scale plan for Meridian Health Group",
+    "group": "Quotes",
+    "detail": "Declined · $116,831 · Meridian Health Group",
+    "href": "/quotes/QT-1051"
+  },
+  {
+    "title": "QT-1052 · Scale plan for Sparrow Logistics",
+    "group": "Quotes",
+    "detail": "Viewed · $108,167 · Sparrow Logistics",
+    "href": "/quotes/QT-1052"
+  },
+  {
+    "title": "QT-1053 · Growth plan for Vantage Clinics",
+    "group": "Quotes",
+    "detail": "Viewed · $28,060 · Vantage Clinics",
+    "href": "/quotes/QT-1053"
+  },
+  {
+    "title": "QT-1054 · Starter plan for Wildflower Bakery",
+    "group": "Quotes",
+    "detail": "Viewed · $960 · Wildflower Bakery",
+    "href": "/quotes/QT-1054"
+  },
+  {
+    "title": "QT-1055 · v2 · Growth plan for Tidal Apparel",
+    "group": "Quotes",
+    "detail": "Viewed · $21,185 · Tidal Apparel",
+    "href": "/quotes/QT-1055-v2"
+  },
+  {
+    "title": "QT-1056 · Enterprise plan for Synergy Tech",
+    "group": "Quotes",
+    "detail": "Sent · $19,200 · Synergy Tech",
+    "href": "/quotes/QT-1056"
+  },
+  {
+    "title": "QT-1057 · Growth plan for Opal Architects",
+    "group": "Quotes",
+    "detail": "Sent · $22,660 · Opal Architects",
+    "href": "/quotes/QT-1057"
+  },
+  {
+    "title": "QT-1058 · v2 · Growth plan for Umbra Security",
+    "group": "Quotes",
+    "detail": "Viewed · $9,576 · Umbra Security",
+    "href": "/quotes/QT-1058-v2"
+  },
+  {
+    "title": "QT-1059 · Starter plan for Nimbus Weather",
+    "group": "Quotes",
+    "detail": "Sent · $960 · Nimbus Weather",
+    "href": "/quotes/QT-1059"
+  },
+  {
+    "title": "QT-1060 · v2 · Scale plan for Apex Dynamics",
+    "group": "Quotes",
+    "detail": "Viewed · $9,576 · Apex Dynamics",
+    "href": "/quotes/QT-1060-v2"
+  },
+  {
+    "title": "QT-1061 · Growth plan for Prism Analytics",
+    "group": "Quotes",
+    "detail": "Sent · $10,440 · Prism Analytics",
+    "href": "/quotes/QT-1061"
+  },
+  {
+    "title": "QT-1062 · Growth plan for Redwood Capital",
+    "group": "Quotes",
+    "detail": "Sent · $29,860 · Redwood Capital",
+    "href": "/quotes/QT-1062"
+  },
+  {
+    "title": "QT-1063 · Scale plan for Quarry Construction",
+    "group": "Quotes",
+    "detail": "Sent · $68,740 · Quarry Construction",
+    "href": "/quotes/QT-1063"
+  },
+  {
+    "title": "QT-1064 · Growth plan for Kite Mobility",
+    "group": "Quotes",
+    "detail": "Draft · $17,980 · Kite Mobility",
+    "href": "/quotes/QT-1064"
+  },
+  {
+    "title": "QT-1065 · Growth plan for Juniper Legal",
+    "group": "Quotes",
+    "detail": "Draft · $7,920 · Juniper Legal",
+    "href": "/quotes/QT-1065"
+  },
+  {
+    "title": "QT-1066 · Enterprise plan for NexGen Solutions",
+    "group": "Quotes",
+    "detail": "Draft · $73,300 · NexGen Solutions",
+    "href": "/quotes/QT-1066"
+  },
+  {
+    "title": "Quantum Innovations",
+    "group": "Customers",
+    "detail": "Paris, France",
+    "href": "/customers/3"
+  },
+  {
+    "title": "Quantum Innovations QBR",
+    "group": "Board",
+    "detail": "Quantum Innovations · 23 items",
+    "href": "/whiteboards/WB-1006"
+  },
+  {
+    "title": "Quarry Construction",
+    "group": "Leads",
+    "detail": "Proposal · $66,240 · John Harry",
+    "href": "/leads/LD-1017"
+  },
+  {
+    "title": "Quarterly business review.docx",
+    "group": "Documents",
+    "detail": "Global Dynamics Corp · 820 KB",
+    "href": "/customers/0#documents"
+  },
+  {
+    "title": "Quarterly business review.docx",
+    "group": "Documents",
+    "detail": "Heritage Manufacturing · 820 KB",
+    "href": "/customers/1#documents"
+  },
+  {
+    "title": "Quarterly business review.docx",
+    "group": "Documents",
+    "detail": "Summit Software Systems · 820 KB",
+    "href": "/customers/2#documents"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Heritage Manufacturing · 5:00 AM",
+    "href": "/messages#TH-0002"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Formosa Semiconductors · Yesterday",
+    "href": "/messages#TH-0067"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Alpine Secure · Yesterday",
+    "href": "/messages#TH-0042"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Bosphorus Systems · Yesterday",
+    "href": "/messages#TH-0051"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Summit Software Systems · Yesterday",
+    "href": "/messages#TH-0004"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Cumbre Digital · Yesterday",
+    "href": "/messages#TH-0050"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "NexGen Solutions · Sun",
+    "href": "/messages#TH-0007"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Savanna Payments · Sun",
+    "href": "/messages#TH-0044"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "TerraTech Innovations · Sun",
+    "href": "/messages#TH-0030"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Pinnacle Software · Sat",
+    "href": "/messages#TH-0015"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Inca Data Systems · Sat",
+    "href": "/messages#TH-0062"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Celestial Technologies · Sat",
+    "href": "/messages#TH-0033"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Cortex Technologies · Sat",
+    "href": "/messages#TH-0014"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Harbor Logistics · Fri",
+    "href": "/messages#TH-0040"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Fusion Networks · Fri",
+    "href": "/messages#TH-0011"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Kiwi Data Works · Thu",
+    "href": "/messages#TH-0048"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "EchoWare Solutions · Thu",
+    "href": "/messages#TH-0029"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Elevate Digital · Tue",
+    "href": "/messages#TH-0017"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Emails",
+    "detail": "Veronica Han · Oct 20",
+    "href": "/emails#EM-021"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "ByteWave Technologies · Oct 20",
+    "href": "/messages#TH-0026"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Dynamo Systems · Oct 20",
+    "href": "/messages#TH-0035"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Atlas Commerce · Oct 19",
+    "href": "/messages#TH-0063"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "InnovaTech Corp · Oct 16",
+    "href": "/messages#TH-0023"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Northwind Analytics · Oct 16",
+    "href": "/messages#TH-0037"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Atomium Software · Oct 16",
+    "href": "/messages#TH-0059"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Luminary Systems · Oct 15",
+    "href": "/messages#TH-0027"
+  },
+  {
+    "title": "Quarterly check-in",
+    "group": "Messages",
+    "detail": "Emerald Health Tech · Oct 15",
+    "href": "/messages#TH-0041"
+  },
+  {
+    "title": "Question on invoice INV-00010",
+    "group": "Emails",
+    "detail": "Sarah Silva · Yesterday",
+    "href": "/emails#EM-005"
+  },
+  {
+    "title": "Questions about the workflow automation add-on",
+    "group": "Emails",
+    "detail": "Oliver Tanaka · Sun",
+    "href": "/emails#EM-015"
+  },
+  {
+    "title": "QuickBooks integration",
+    "group": "App Library",
+    "detail": "quickbooks.intuit.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Quiet hours",
+    "group": "Settings",
+    "detail": "Notifications",
+    "href": "/settings/notifications#quiet-hours"
+  },
+  {
+    "title": "Quote numbers and validity",
+    "group": "Settings",
+    "detail": "Quotes",
+    "href": "/settings/quotes#quote-numbers"
+  },
+  {
+    "title": "Quote signatures and terms",
+    "group": "Settings",
+    "detail": "Quotes",
+    "href": "/settings/quotes#quote-acceptance"
+  },
+  {
+    "title": "Quotes",
+    "group": "Page",
+    "detail": "",
+    "href": "/quotes"
+  },
+  {
+    "title": "Reduce motion",
+    "group": "Settings",
+    "detail": "Preferences",
+    "href": "/settings/preferences#reduce-motion"
+  },
+  {
+    "title": "Redwood Capital",
+    "group": "Leads",
+    "detail": "Proposal · $27,360 · Jane Moore",
+    "href": "/leads/LD-1018"
+  },
+  {
+    "title": "Refund · $1,902",
+    "group": "Transactions",
+    "detail": "Emerald Health Tech · INV-00131 · Sep 10, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Refund · $193",
+    "group": "Transactions",
+    "detail": "ByteWave Technologies · INV-00066 · Sep 2, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Refund · $24,360",
+    "group": "Transactions",
+    "detail": "Formosa Semiconductors · INV-00199 · Sep 24, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Refund · $424",
+    "group": "Transactions",
+    "detail": "Thames Creative Studio · INV-00200 · Sep 27, 2026",
+    "href": "/transactions"
+  },
+  {
+    "title": "Renewal and the open invoice",
+    "group": "Emails",
+    "detail": "Lily Sinh Katty · Sep 19",
+    "href": "/emails#EM-012"
+  },
+  {
+    "title": "Renewal before November 1",
+    "group": "Emails",
+    "detail": "Veronica Han · 7:55 AM",
+    "href": "/emails#EM-009"
+  },
+  {
+    "title": "Renewal of growth plan subscription",
+    "group": "Messages",
+    "detail": "Danube Cloudworks · Oct 18",
+    "href": "/messages#TH-0056"
+  },
+  {
+    "title": "Renewal of growth plan subscription",
+    "group": "Messages",
+    "detail": "Cortex Technologies · Oct 15",
+    "href": "/messages#TH-0013"
+  },
+  {
+    "title": "Renewal of scale plan subscription",
+    "group": "Messages",
+    "detail": "Vanguard Digital · Oct 17",
+    "href": "/messages#TH-0031"
+  },
+  {
+    "title": "Renewal of scale plan subscription",
+    "group": "Messages",
+    "detail": "Stratosphere Innovations · Oct 15",
+    "href": "/messages#TH-0024"
+  },
+  {
+    "title": "Renewal of scale plan subscription",
+    "group": "Messages",
+    "detail": "Vltava Interactive · Oct 15",
+    "href": "/messages#TH-0065"
+  },
+  {
+    "title": "Renewal paperwork with our redlines",
+    "group": "Emails",
+    "detail": "Hana Haddad · Yesterday",
+    "href": "/emails#EM-010"
+  },
+  {
+    "title": "Renewal proposal.pdf",
+    "group": "Documents",
+    "detail": "Cortex Technologies · October 11, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Renewal%20proposal.pdf&id=library-9"
+  },
+  {
+    "title": "Renewal proposal.pdf",
+    "group": "Documents",
+    "detail": "Atomium Software · October 2, 2025",
+    "href": "/documents",
+    "localHref": "/documents?doc=Renewal%20proposal.pdf&id=library-21"
+  },
+  {
+    "title": "Renewal proposal.pptx",
+    "group": "Documents",
+    "detail": "Global Dynamics Corp · 5.1 MB",
+    "href": "/customers/0#documents"
+  },
+  {
+    "title": "Renewal proposal.pptx",
+    "group": "Documents",
+    "detail": "Heritage Manufacturing · 5.1 MB",
+    "href": "/customers/1#documents"
+  },
+  {
+    "title": "Renewal proposal.pptx",
+    "group": "Documents",
+    "detail": "Summit Software Systems · 5.1 MB",
+    "href": "/customers/2#documents"
+  },
+  {
+    "title": "Renewal reminders",
+    "group": "Workflow",
+    "detail": "On · Renewal within 60 days",
+    "href": "/workflows/WF-renewals"
+  },
+  {
+    "title": "Renewal window",
+    "group": "Settings",
+    "detail": "General",
+    "href": "/settings/general#renewal-window"
+  },
+  {
+    "title": "REST API integration",
+    "group": "App Library",
+    "detail": "Built in · api keys",
+    "href": "/apps"
+  },
+  {
+    "title": "Route billing tickets to Finance",
+    "group": "Workflow",
+    "detail": "On · Ticket comes in",
+    "href": "/workflows/WF-ticket-billing"
+  },
+  {
+    "title": "Route new leads",
+    "group": "Workflow",
+    "detail": "On · Lead is created",
+    "href": "/workflows/WF-lead-routing"
+  },
+  {
+    "title": "Sarah Novak",
+    "group": "People",
+    "detail": "VP of Sales · Vltava Interactive · Good",
+    "href": "/network/ct-48-2"
+  },
+  {
+    "title": "Sarah Silva",
+    "group": "People",
+    "detail": "Procurement Lead · Quantum Innovations · Strong",
+    "href": "/network/ct-3-2"
+  },
+  {
+    "title": "Sarah Silva",
+    "group": "People",
+    "detail": "Procurement Lead · Alpine Secure · Strong",
+    "href": "/network/ct-30-2"
+  },
+  {
+    "title": "Savanna Payments",
+    "group": "Customers",
+    "detail": "Nairobi, Kenya",
+    "href": "/customers/32"
+  },
+  {
+    "title": "Schedule quarterly business review",
+    "group": "Tasks",
+    "detail": "In 6 days · Global Dynamics Corp",
+    "href": "/customers/0#tasks"
+  },
+  {
+    "title": "Schedule quarterly business review",
+    "group": "Tasks",
+    "detail": "In 6 days · Vertex Systems",
+    "href": "/customers/8#tasks"
+  },
+  {
+    "title": "Security questionnaire",
+    "group": "Emails",
+    "detail": "Sarah Silva · Thu",
+    "href": "/emails#EM-022"
+  },
+  {
+    "title": "Security questionnaire.docx",
+    "group": "Documents",
+    "detail": "Dynamo Systems · Yesterday",
+    "href": "/documents",
+    "localHref": "/documents?doc=Security%20questionnaire.docx&id=library-4"
+  },
+  {
+    "title": "Security questionnaire.docx",
+    "group": "Documents",
+    "detail": "Vertex Systems · July 24, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Security%20questionnaire.docx&id=library-16"
+  },
+  {
+    "title": "Settings",
+    "group": "Page",
+    "detail": "",
+    "href": "/settings/profile"
+  },
+  {
+    "title": "Share adoption report with Andes Fintech",
+    "group": "Tasks",
+    "detail": "Done · Andes Fintech",
+    "href": "/customers/36#tasks"
+  },
+  {
+    "title": "Share adoption report with Harbor Logistics",
+    "group": "Tasks",
+    "detail": "Done · Harbor Logistics",
+    "href": "/customers/28#tasks"
+  },
+  {
+    "title": "Share adoption report with Hyperion Labs",
+    "group": "Tasks",
+    "detail": "Done · Hyperion Labs",
+    "href": "/customers/12#tasks"
+  },
+  {
+    "title": "Share adoption report with NexGen Solutions",
+    "group": "Tasks",
+    "detail": "Done · NexGen Solutions",
+    "href": "/customers/4#tasks"
+  },
+  {
+    "title": "Share adoption report with Straits Digital Labs",
+    "group": "Tasks",
+    "detail": "Done · Straits Digital Labs",
+    "href": "/customers/44#tasks"
+  },
+  {
+    "title": "Share adoption report with TerraTech Innovations",
+    "group": "Tasks",
+    "detail": "Done · TerraTech Innovations",
+    "href": "/customers/20#tasks"
+  },
+  {
+    "title": "Shopify integration",
+    "group": "App Library",
+    "detail": "shopify.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Signed: workflow automation add-on",
+    "group": "Emails",
+    "detail": "Mei Lindqvist · Yesterday",
+    "href": "/emails#EM-016"
+  },
+  {
+    "title": "Slack integration",
+    "group": "App Library",
+    "detail": "slack.com/apps/crm",
+    "href": "/apps"
+  },
+  {
+    "title": "Slack notifications",
+    "group": "Settings",
+    "detail": "Notifications",
+    "href": "/settings/notifications#slack"
+  },
+  {
+    "title": "Solace Insurance",
+    "group": "Leads",
+    "detail": "Lost · $357,600 · Lily Sinh Katty",
+    "href": "/leads/LD-1077"
+  },
+  {
+    "title": "Sparrow Logistics",
+    "group": "Leads",
+    "detail": "Negotiation · $111,360 · Lily Sinh Katty",
+    "href": "/leads/LD-1019"
+  },
+  {
+    "title": "SSO setup before the kickoff",
+    "group": "Emails",
+    "detail": "Oliver Okafor · 7:30 AM",
+    "href": "/emails#EM-013"
+  },
+  {
+    "title": "Starter upgrade nudge",
+    "group": "Workflow",
+    "detail": "Paused · Renewal within 30 days",
+    "href": "/workflows/WF-renewal-starter"
+  },
+  {
+    "title": "Statuspage integration",
+    "group": "App Library",
+    "detail": "atlassian.com/statuspage",
+    "href": "/apps"
+  },
+  {
+    "title": "Straits Digital Labs",
+    "group": "Customers",
+    "detail": "Kuala Lumpur, Malaysia",
+    "href": "/customers/44"
+  },
+  {
+    "title": "Stratosphere Innovations",
+    "group": "Customers",
+    "detail": "Mexico City, Mexico",
+    "href": "/customers/16"
+  },
+  {
+    "title": "Stripe MCP integration",
+    "group": "App Library",
+    "detail": "stripe.com/apps/mcp",
+    "href": "/apps"
+  },
+  {
+    "title": "Summit Software Systems",
+    "group": "Customers",
+    "detail": "San Francisco, United States",
+    "href": "/customers/2"
+  },
+  {
+    "title": "Support address and ratings",
+    "group": "Settings",
+    "detail": "Helpdesk",
+    "href": "/settings/helpdesk#helpdesk-more"
+  },
+  {
+    "title": "Sync signed deals",
+    "group": "Workflow",
+    "detail": "Paused · Contract is signed",
+    "href": "/workflows/WF-signed-crm-sync"
+  },
+  {
+    "title": "Synergy Tech",
+    "group": "Customers",
+    "detail": "New York, USA",
+    "href": "/customers/5"
+  },
+  {
+    "title": "Synergy Tech",
+    "group": "Leads",
+    "detail": "Won · $60,480 · Jane Moore",
+    "href": "/leads/LD-1033"
+  },
+  {
+    "title": "Synergy Tech · upsell",
+    "group": "Leads",
+    "detail": "Proposal · $19,200 · Jane Moore",
+    "href": "/leads/LD-1025"
+  },
+  {
+    "title": "Synergy Tech stakeholder map",
+    "group": "Board",
+    "detail": "Synergy Tech · 19 items",
+    "href": "/whiteboards/WB-1005"
+  },
+  {
+    "title": "Tasks",
+    "group": "Page",
+    "detail": "",
+    "href": "/tasks"
+  },
+  {
+    "title": "TerraTech Innovations",
+    "group": "Customers",
+    "detail": "Lisbon, Portugal",
+    "href": "/customers/20"
+  },
+  {
+    "title": "Thames Creative Studio",
+    "group": "Leads",
+    "detail": "Won · $10,800 · Veronica Han",
+    "href": "/leads/LD-1073"
+  },
+  {
+    "title": "Thank-you from the founder",
+    "group": "Workflow",
+    "detail": "Paused · Contract is signed",
+    "href": "/workflows/WF-signed-thanks"
+  },
+  {
+    "title": "Thanks for a smooth onboarding",
+    "group": "Emails",
+    "detail": "Priya Silva · Aug 19",
+    "href": "/emails#EM-018"
+  },
+  {
+    "title": "Theme",
+    "group": "Settings",
+    "detail": "Preferences",
+    "href": "/settings/preferences#theme"
+  },
+  {
+    "title": "Theme colour",
+    "group": "Settings",
+    "detail": "Preferences",
+    "href": "/settings/preferences#theme-colour"
+  },
+  {
+    "title": "Tidal Apparel",
+    "group": "Leads",
+    "detail": "Negotiation · $18,000 · Veronica Han",
+    "href": "/leads/LD-1020"
+  },
+  {
+    "title": "Time zone",
+    "group": "Settings",
+    "detail": "Profile",
+    "href": "/settings/profile#timezone"
+  },
+  {
+    "title": "TK-1013 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Oasis Ventures · Amara Whitfield",
+    "href": "/helpdesk/TK-1013"
+  },
+  {
+    "title": "TK-1015 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Alpine Secure · Sarah Silva",
+    "href": "/helpdesk/TK-1015"
+  },
+  {
+    "title": "TK-1040 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Synergy Tech · Priya Silva",
+    "href": "/helpdesk/TK-1040"
+  },
+  {
+    "title": "TK-1048 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Bosphorus Systems · Priya Lindqvist",
+    "href": "/helpdesk/TK-1048"
+  },
+  {
+    "title": "TK-1050 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Stratosphere Innovations · Hana Haddad",
+    "href": "/helpdesk/TK-1050"
+  },
+  {
+    "title": "TK-1058 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Elevate Digital · Oliver Tanaka",
+    "href": "/helpdesk/TK-1058"
+  },
+  {
+    "title": "TK-1059 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Synergy Tech · Priya Silva",
+    "href": "/helpdesk/TK-1059"
+  },
+  {
+    "title": "TK-1067 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Vertex Systems · Jonas Novak",
+    "href": "/helpdesk/TK-1067"
+  },
+  {
+    "title": "TK-1077 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Vertex Systems · Jonas Novak",
+    "href": "/helpdesk/TK-1077"
+  },
+  {
+    "title": "TK-1081 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Closed · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1081"
+  },
+  {
+    "title": "TK-1084 · Need a W-9 and a vendor form",
+    "group": "Tickets",
+    "detail": "Closed · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1084"
+  },
+  {
+    "title": "TK-1085 · Need a W-9 and a vendor form",
+    "group": "Tickets",
+    "detail": "Closed · Stratosphere Innovations · Hana Haddad",
+    "href": "/helpdesk/TK-1085"
+  },
+  {
+    "title": "TK-1087 · CSV import fails at row 214",
+    "group": "Tickets",
+    "detail": "Closed · Straits Digital Labs · Lucas Haddad",
+    "href": "/helpdesk/TK-1087"
+  },
+  {
+    "title": "TK-1088 · Please update our billing address",
+    "group": "Tickets",
+    "detail": "Closed · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1088"
+  },
+  {
+    "title": "TK-1090 · How do we add a new teammate?",
+    "group": "Tickets",
+    "detail": "Closed · Vertex Systems · Jonas Novak",
+    "href": "/helpdesk/TK-1090"
+  },
+  {
+    "title": "TK-1091 · Please update our billing address",
+    "group": "Tickets",
+    "detail": "Solved · Andes Fintech · Mei Novak",
+    "href": "/helpdesk/TK-1091"
+  },
+  {
+    "title": "TK-1093 · Question about our latest invoice",
+    "group": "Tickets",
+    "detail": "Solved · Luminary Systems · Priya Silva",
+    "href": "/helpdesk/TK-1093"
+  },
+  {
+    "title": "TK-1096 · Please update our billing address",
+    "group": "Tickets",
+    "detail": "Solved · Polaris Cloud · Mei Novak",
+    "href": "/helpdesk/TK-1096"
+  },
+  {
+    "title": "TK-1097 · Question about our latest invoice",
+    "group": "Tickets",
+    "detail": "Solved · Quantum Innovations · Sarah Silva",
+    "href": "/helpdesk/TK-1097"
+  },
+  {
+    "title": "TK-1098 · Question about our latest invoice",
+    "group": "Tickets",
+    "detail": "Solved · Vltava Interactive · Sarah Novak",
+    "href": "/helpdesk/TK-1098"
+  },
+  {
+    "title": "TK-1099 · Can't sign in after the password reset",
+    "group": "Tickets",
+    "detail": "Solved · Alpine Secure · Sarah Silva",
+    "href": "/helpdesk/TK-1099"
+  },
+  {
+    "title": "TK-1100 · Need a W-9 and a vendor form",
+    "group": "Tickets",
+    "detail": "Solved · Straits Digital Labs · Lucas Haddad",
+    "href": "/helpdesk/TK-1100"
+  },
+  {
+    "title": "TK-1102 · CSV import fails at row 214",
+    "group": "Tickets",
+    "detail": "Solved · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1102"
+  },
+  {
+    "title": "TK-1103 · Question about our latest invoice",
+    "group": "Tickets",
+    "detail": "Solved · Bosphorus Systems · Priya Lindqvist",
+    "href": "/helpdesk/TK-1103"
+  },
+  {
+    "title": "TK-1107 · API returns 429 too many requests",
+    "group": "Tickets",
+    "detail": "Solved · Bosphorus Systems · Priya Lindqvist",
+    "href": "/helpdesk/TK-1107"
+  },
+  {
+    "title": "TK-1108 · CSV import fails at row 214",
+    "group": "Tickets",
+    "detail": "Solved · Hyperion Labs · Mei Lindqvist",
+    "href": "/helpdesk/TK-1108"
+  },
+  {
+    "title": "TK-1114 · Two-factor codes not arriving",
+    "group": "Tickets",
+    "detail": "Solved · Straits Digital Labs · Lucas Haddad",
+    "href": "/helpdesk/TK-1114"
+  },
+  {
+    "title": "TK-1117 · Two-factor codes not arriving",
+    "group": "Tickets",
+    "detail": "On hold · Vertex Systems · Jonas Novak",
+    "href": "/helpdesk/TK-1117"
+  },
+  {
+    "title": "TK-1118 · Calendar sync shows meetings twice",
+    "group": "Tickets",
+    "detail": "Solved · Straits Digital Labs · Lucas Haddad",
+    "href": "/helpdesk/TK-1118"
+  },
+  {
+    "title": "TK-1120 · API returns 429 too many requests",
+    "group": "Tickets",
+    "detail": "On hold · Aegean Technologies · Oliver Haddad",
+    "href": "/helpdesk/TK-1120"
+  },
+  {
+    "title": "TK-1121 · Card was declined on renewal",
+    "group": "Tickets",
+    "detail": "Solved · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1121"
+  },
+  {
+    "title": "TK-1122 · Please update our billing address",
+    "group": "Tickets",
+    "detail": "Solved · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1122"
+  },
+  {
+    "title": "TK-1123 · Workspace is very slow this morning",
+    "group": "Tickets",
+    "detail": "On hold · Polaris Cloud · Mei Novak",
+    "href": "/helpdesk/TK-1123"
+  },
+  {
+    "title": "TK-1124 · Exporting customers to a spreadsheet",
+    "group": "Tickets",
+    "detail": "Pending · Harbor Logistics · Jonas Tanaka",
+    "href": "/helpdesk/TK-1124"
+  },
+  {
+    "title": "TK-1125 · Webhook signature doesn't match",
+    "group": "Tickets",
+    "detail": "Pending · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1125"
+  },
+  {
+    "title": "TK-1126 · Question about our latest invoice",
+    "group": "Tickets",
+    "detail": "Pending · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1126"
+  },
+  {
+    "title": "TK-1127 · Can't sign in after the password reset",
+    "group": "Tickets",
+    "detail": "Pending · Bosphorus Systems · Priya Lindqvist",
+    "href": "/helpdesk/TK-1127"
+  },
+  {
+    "title": "TK-1128 · Slack integration stopped posting",
+    "group": "Tickets",
+    "detail": "Pending · Cortex Technologies · Lucas Lindqvist",
+    "href": "/helpdesk/TK-1128"
+  },
+  {
+    "title": "TK-1129 · Can't sign in after the password reset",
+    "group": "Tickets",
+    "detail": "Pending · Vistula Software · Mei Lindqvist",
+    "href": "/helpdesk/TK-1129"
+  },
+  {
+    "title": "TK-1130 · Webhook signature doesn't match",
+    "group": "Tickets",
+    "detail": "Pending · Global Dynamics Corp · James Karen Baker",
+    "href": "/helpdesk/TK-1130"
+  },
+  {
+    "title": "TK-1131 · Workspace is very slow this morning",
+    "group": "Tickets",
+    "detail": "Open · Apex Dynamics · Tomás Lindqvist",
+    "href": "/helpdesk/TK-1131"
+  },
+  {
+    "title": "TK-1132 · Webhook signature doesn't match",
+    "group": "Tickets",
+    "detail": "Pending · Bosphorus Systems · Priya Lindqvist",
+    "href": "/helpdesk/TK-1132"
+  },
+  {
+    "title": "TK-1133 · Can we pay this invoice in two parts?",
+    "group": "Tickets",
+    "detail": "Pending · Quantum Innovations · Sarah Silva",
+    "href": "/helpdesk/TK-1133"
+  },
+  {
+    "title": "TK-1134 · Dashboard cards disappeared",
+    "group": "Tickets",
+    "detail": "Pending · Harbor Logistics · Jonas Tanaka",
+    "href": "/helpdesk/TK-1134"
+  },
+  {
+    "title": "TK-1135 · Can't sign in after the password reset",
+    "group": "Tickets",
+    "detail": "Open · Straits Digital Labs · Lucas Haddad",
+    "href": "/helpdesk/TK-1135"
+  },
+  {
+    "title": "TK-1136 · CSV import fails at row 214",
+    "group": "Tickets",
+    "detail": "Open · Dynamo Systems · Oliver Whitfield",
+    "href": "/helpdesk/TK-1136"
+  },
+  {
+    "title": "TK-1137 · Can we pay this invoice in two parts?",
+    "group": "Tickets",
+    "detail": "Open · Hyperion Labs · Mei Lindqvist",
+    "href": "/helpdesk/TK-1137"
+  },
+  {
+    "title": "TK-1138 · Can we pay this invoice in two parts?",
+    "group": "Tickets",
+    "detail": "Open · Atomium Software · Jonas Silva",
+    "href": "/helpdesk/TK-1138"
+  },
+  {
+    "title": "TK-1139 · API returns 429 too many requests",
+    "group": "Tickets",
+    "detail": "Open · NexGen Solutions · Oliver Okafor",
+    "href": "/helpdesk/TK-1139"
+  },
+  {
+    "title": "TK-1140 · Card was declined on renewal",
+    "group": "Tickets",
+    "detail": "Open · Quantum Innovations · Sarah Silva",
+    "href": "/helpdesk/TK-1140"
+  },
+  {
+    "title": "TK-1141 · Need a W-9 and a vendor form",
+    "group": "Tickets",
+    "detail": "Open · Dynamo Systems · Oliver Whitfield",
+    "href": "/helpdesk/TK-1141"
+  },
+  {
+    "title": "TK-1142 · Question about our latest invoice",
+    "group": "Tickets",
+    "detail": "Open · Polaris Cloud · Mei Novak",
+    "href": "/helpdesk/TK-1142"
+  },
+  {
+    "title": "TK-1143 · Please update our billing address",
+    "group": "Tickets",
+    "detail": "Open · Quantum Innovations · Sarah Silva",
+    "href": "/helpdesk/TK-1143"
+  },
+  {
+    "title": "TK-1144 · Two-factor codes not arriving",
+    "group": "Tickets",
+    "detail": "Open · Hyperion Labs · Mei Lindqvist",
+    "href": "/helpdesk/TK-1144"
+  },
+  {
+    "title": "TK-1145 · Can't sign in after the password reset",
+    "group": "Tickets",
+    "detail": "Open · Negev AI · Oliver Lindqvist",
+    "href": "/helpdesk/TK-1145"
+  },
+  {
+    "title": "TK-1146 · Dashboard cards disappeared",
+    "group": "Tickets",
+    "detail": "Open · Harbor Logistics · Jonas Tanaka",
+    "href": "/helpdesk/TK-1146"
+  },
+  {
+    "title": "TK-1147 · Calendar sync shows meetings twice",
+    "group": "Tickets",
+    "detail": "Open · Apex Dynamics · Tomás Lindqvist",
+    "href": "/helpdesk/TK-1147"
+  },
+  {
+    "title": "TK-1148 · Need a W-9 and a vendor form",
+    "group": "Tickets",
+    "detail": "Open · Vertex Systems · Jonas Novak",
+    "href": "/helpdesk/TK-1148"
+  },
+  {
+    "title": "TK-1149 · Please update our billing address",
+    "group": "Tickets",
+    "detail": "Open · Vistula Software · Mei Lindqvist",
+    "href": "/helpdesk/TK-1149"
+  },
+  {
+    "title": "TK-1150 · Webhook signature doesn't match",
+    "group": "Tickets",
+    "detail": "Open · Quantum Innovations · Sarah Silva",
+    "href": "/helpdesk/TK-1150"
+  },
+  {
+    "title": "TK-1151 · API returns 429 too many requests",
+    "group": "Tickets",
+    "detail": "Open · Bosphorus Systems · Priya Lindqvist",
+    "href": "/helpdesk/TK-1151"
+  },
+  {
+    "title": "TK-1152 · Can we pay this invoice in two parts?",
+    "group": "Tickets",
+    "detail": "Open · Apex Dynamics · Tomás Lindqvist",
+    "href": "/helpdesk/TK-1152"
+  },
+  {
+    "title": "TK-1153 · Slack integration stopped posting",
+    "group": "Tickets",
+    "detail": "Open · Andes Fintech · Mei Novak",
+    "href": "/helpdesk/TK-1153"
+  },
+  {
+    "title": "TK-1154 · Please update our billing address",
+    "group": "Tickets",
+    "detail": "Open · Global Dynamics Corp · James Karen Baker",
+    "href": "/helpdesk/TK-1154"
+  },
+  {
+    "title": "TK-1155 · Two-factor codes not arriving",
+    "group": "Tickets",
+    "detail": "New · Straits Digital Labs · Lucas Haddad",
+    "href": "/helpdesk/TK-1155"
+  },
+  {
+    "title": "TK-1156 · Calendar sync shows meetings twice",
+    "group": "Tickets",
+    "detail": "New · Polaris Cloud · Mei Novak",
+    "href": "/helpdesk/TK-1156"
+  },
+  {
+    "title": "TK-1157 · How do we add a new teammate?",
+    "group": "Tickets",
+    "detail": "New · Cortex Technologies · Lucas Lindqvist",
+    "href": "/helpdesk/TK-1157"
+  },
+  {
+    "title": "TK-1158 · Two-factor codes not arriving",
+    "group": "Tickets",
+    "detail": "New · Celestial Technologies · Tomás Whitfield",
+    "href": "/helpdesk/TK-1158"
+  },
+  {
+    "title": "TK-1159 · How do we add a new teammate?",
+    "group": "Tickets",
+    "detail": "New · Dynamo Systems · Oliver Whitfield",
+    "href": "/helpdesk/TK-1159"
+  },
+  {
+    "title": "TK-1160 · Can we pay this invoice in two parts?",
+    "group": "Tickets",
+    "detail": "Open · Luminary Systems · Priya Silva",
+    "href": "/helpdesk/TK-1160"
+  },
+  {
+    "title": "Tomás Lindqvist",
+    "group": "People",
+    "detail": "Procurement Lead · Apex Dynamics · Strong",
+    "href": "/network/ct-6-2"
+  },
+  {
+    "title": "Tomás Whitfield",
+    "group": "People",
+    "detail": "VP of Sales · Celestial Technologies · Strong",
+    "href": "/network/ct-22-2"
+  },
+  {
+    "title": "Track email opens",
+    "group": "Settings",
+    "detail": "Email",
+    "href": "/settings/email#track-opens"
+  },
+  {
+    "title": "Transactions",
+    "group": "Page",
+    "detail": "",
+    "href": "/transactions"
+  },
+  {
+    "title": "Trello integration",
+    "group": "App Library",
+    "detail": "trello.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Two-factor authentication",
+    "group": "Settings",
+    "detail": "Security & Permissions",
+    "href": "/settings/security#two-factor"
+  },
+  {
+    "title": "Uma Becker",
+    "group": "People",
+    "detail": "COO · Sparrow Logistics · Weak",
+    "href": "/network/LD-1019-c1"
+  },
+  {
+    "title": "Umbra Security",
+    "group": "Leads",
+    "detail": "Negotiation · $9,000 · John Harry",
+    "href": "/leads/LD-1021"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Pinnacle Software · Today",
+    "href": "/documents",
+    "localHref": "/documents?doc=Usage%20export.csv&id=library-2"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Straits Digital Labs · August 25, 2026",
+    "href": "/documents",
+    "localHref": "/documents?doc=Usage%20export.csv&id=library-14"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Global Dynamics Corp · 48 KB",
+    "href": "/customers/0#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Heritage Manufacturing · 48 KB",
+    "href": "/customers/1#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Summit Software Systems · 48 KB",
+    "href": "/customers/2#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Quantum Innovations · 48 KB",
+    "href": "/customers/3#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "NexGen Solutions · 48 KB",
+    "href": "/customers/4#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Synergy Tech · 48 KB",
+    "href": "/customers/5#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Apex Dynamics · 48 KB",
+    "href": "/customers/6#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Fusion Networks · 48 KB",
+    "href": "/customers/7#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Vertex Systems · 48 KB",
+    "href": "/customers/8#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Cortex Technologies · 48 KB",
+    "href": "/customers/9#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Pinnacle Software · 48 KB",
+    "href": "/customers/10#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Elevate Digital · 48 KB",
+    "href": "/customers/11#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Hyperion Labs · 48 KB",
+    "href": "/customers/12#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Nimbus Data Solutions · 48 KB",
+    "href": "/customers/13#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Catalyst Cybernetics · 48 KB",
+    "href": "/customers/14#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "InnovaTech Corp · 48 KB",
+    "href": "/customers/15#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Stratosphere Innovations · 48 KB",
+    "href": "/customers/16#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "ByteWave Technologies · 48 KB",
+    "href": "/customers/17#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Luminary Systems · 48 KB",
+    "href": "/customers/18#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "EchoWare Solutions · 48 KB",
+    "href": "/customers/19#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "TerraTech Innovations · 48 KB",
+    "href": "/customers/20#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Vanguard Digital · 48 KB",
+    "href": "/customers/21#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Celestial Technologies · 48 KB",
+    "href": "/customers/22#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Matrix Networks · 48 KB",
+    "href": "/customers/23#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Dynamo Systems · 48 KB",
+    "href": "/customers/24#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Northwind Analytics · 48 KB",
+    "href": "/customers/25#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Polaris Cloud · 48 KB",
+    "href": "/customers/26#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Fjord Robotics · 48 KB",
+    "href": "/customers/27#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Harbor Logistics · 48 KB",
+    "href": "/customers/28#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Emerald Health Tech · 48 KB",
+    "href": "/customers/29#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Alpine Secure · 48 KB",
+    "href": "/customers/30#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Vistula Software · 48 KB",
+    "href": "/customers/31#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Savanna Payments · 48 KB",
+    "href": "/customers/32#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Lotus Commerce · 48 KB",
+    "href": "/customers/33#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Archipelago Labs · 48 KB",
+    "href": "/customers/34#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Kiwi Data Works · 48 KB",
+    "href": "/customers/35#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Andes Fintech · 48 KB",
+    "href": "/customers/36#documents"
+  },
+  {
+    "title": "Usage export.csv",
+    "group": "Documents",
+    "detail": "Cumbre Digital · 48 KB",
+    "href": "/customers/37#documents"
+  },
+  {
+    "title": "Vanguard Digital",
+    "group": "Customers",
+    "detail": "Cairo, Egypt",
+    "href": "/customers/21"
+  },
+  {
+    "title": "Vantage Clinics",
+    "group": "Leads",
+    "detail": "Negotiation · $25,560 · Jane Moore",
+    "href": "/leads/LD-1022"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · NexGen Solutions · Strong",
+    "href": "/network/ct-4-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Heritage Manufacturing · Strong",
+    "href": "/network/ct-1-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Matrix Networks · Good",
+    "href": "/network/ct-23-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Formosa Semiconductors · Good",
+    "href": "/network/ct-49-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · TerraTech Innovations · Good",
+    "href": "/network/ct-20-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Cumbre Digital · Good",
+    "href": "/network/ct-37-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Northwind Analytics · Good",
+    "href": "/network/ct-25-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Archipelago Labs · Good",
+    "href": "/network/ct-34-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Vistula Software · Good",
+    "href": "/network/ct-31-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Atlas Commerce · Good",
+    "href": "/network/ct-46-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Stratosphere Innovations · Weak",
+    "href": "/network/ct-16-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Oasis Ventures · Weak",
+    "href": "/network/ct-40-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Atomium Software · Weak",
+    "href": "/network/ct-43-1"
+  },
+  {
+    "title": "Veronica Han",
+    "group": "People",
+    "detail": "Founder & CEO · Harbor Logistics · Weak",
+    "href": "/network/ct-28-1"
+  },
+  {
+    "title": "Vertex Systems",
+    "group": "Customers",
+    "detail": "Cape Town, South Africa",
+    "href": "/customers/8"
+  },
+  {
+    "title": "Vertex Systems",
+    "group": "Leads",
+    "detail": "Won · $155,400 · Lily Sinh Katty",
+    "href": "/leads/LD-1036"
+  },
+  {
+    "title": "Vertex Systems expansion map",
+    "group": "Board",
+    "detail": "Vertex Systems · 23 items",
+    "href": "/whiteboards/WB-1009"
+  },
+  {
+    "title": "Vistula Software",
+    "group": "Customers",
+    "detail": "Warsaw, Poland",
+    "href": "/customers/31"
+  },
+  {
+    "title": "Vltava Interactive",
+    "group": "Customers",
+    "detail": "Prague, Czechia",
+    "href": "/customers/48"
+  },
+  {
+    "title": "Warm up cold relationships",
+    "group": "Workflow",
+    "detail": "On · No contact for 14 days",
+    "href": "/workflows/WF-relationship-cold"
+  },
+  {
+    "title": "Webhooks integration",
+    "group": "App Library",
+    "detail": "Built in · HTTPS",
+    "href": "/apps"
+  },
+  {
+    "title": "Weekly cash summary",
+    "group": "Workflow",
+    "detail": "On · Every week",
+    "href": "/workflows/WF-digest-finance"
+  },
+  {
+    "title": "Weekly pipeline digest",
+    "group": "Workflow",
+    "detail": "Paused · Every week",
+    "href": "/workflows/WF-digest"
+  },
+  {
+    "title": "Weekly pipeline: renewals at risk",
+    "group": "Emails",
+    "detail": "Veronica Han · Fri",
+    "href": "/emails#EM-025"
+  },
+  {
+    "title": "Welcome new customers",
+    "group": "Workflow",
+    "detail": "On · Contract is signed",
+    "href": "/workflows/WF-welcome"
+  },
+  {
+    "title": "Wen Chen",
+    "group": "People",
+    "detail": "VP Sales · Quarry Construction · Weak",
+    "href": "/network/LD-1017-c1"
+  },
+  {
+    "title": "Whiteboards",
+    "group": "Page",
+    "detail": "",
+    "href": "/whiteboards"
+  },
+  {
+    "title": "Who can see your synced emails",
+    "group": "Settings",
+    "detail": "Email",
+    "href": "/settings/email#email-visibility"
+  },
+  {
+    "title": "Wildflower Bakery",
+    "group": "Leads",
+    "detail": "Negotiation · $960 · Lily Sinh Katty",
+    "href": "/leads/LD-1023"
+  },
+  {
+    "title": "Workflow automation add-on – ready to sign",
+    "group": "Messages",
+    "detail": "Northwind Analytics · Wed",
+    "href": "/messages#TH-0036"
+  },
+  {
+    "title": "Workflow automation add-on – ready to sign",
+    "group": "Messages",
+    "detail": "ByteWave Technologies · Oct 18",
+    "href": "/messages#TH-0025"
+  },
+  {
+    "title": "Workflow automation add-on – ready to sign",
+    "group": "Messages",
+    "detail": "Danube Cloudworks · Oct 12",
+    "href": "/messages#TH-0057"
+  },
+  {
+    "title": "Workflow automation add-on – ready to sign",
+    "group": "Messages",
+    "detail": "Straits Digital Labs · Oct 7",
+    "href": "/messages#TH-0060"
+  },
+  {
+    "title": "Workflows",
+    "group": "Page",
+    "detail": "",
+    "href": "/workflows"
+  },
+  {
+    "title": "Working days",
+    "group": "Settings",
+    "detail": "Profile",
+    "href": "/settings/profile#working-days"
+  },
+  {
+    "title": "Working hours",
+    "group": "Settings",
+    "detail": "Profile",
+    "href": "/settings/profile#working-hours"
+  },
+  {
+    "title": "Workspace logo",
+    "group": "Settings",
+    "detail": "General",
+    "href": "/settings/general#logo"
+  },
+  {
+    "title": "Workspace name",
+    "group": "Settings",
+    "detail": "General",
+    "href": "/settings/general#workspace-name"
+  },
+  {
+    "title": "Workspace handle",
+    "group": "Settings",
+    "detail": "General",
+    "href": "/settings/general#workspace-url"
+  },
+  {
+    "title": "Yara Nielsen",
+    "group": "People",
+    "detail": "COO · Tidal Apparel · Weak",
+    "href": "/network/LD-1020-c1"
+  },
+  {
+    "title": "Your account review",
+    "group": "Emails",
+    "detail": "James Karen Baker · Oct 6",
+    "href": "/emails#EM-020"
+  },
+  {
+    "title": "Zendesk integration",
+    "group": "App Library",
+    "detail": "zendesk.com",
+    "href": "/apps"
+  },
+  {
+    "title": "Zoom integration",
+    "group": "App Library",
+    "detail": "zoom.us",
+    "href": "/apps"
+  }
+]

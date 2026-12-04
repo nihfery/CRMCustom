@@ -1,0 +1,165 @@
+[
+  {
+    "title": "Generate a quarterly sales report for Acme Corp",
+    "preview": "I found 2 companies named Acme. Which one do you prefer?",
+    "agents": [
+      "rune"
+    ],
+    "count": 6,
+    "date": "9:12 AM",
+    "group": "Today"
+  },
+  {
+    "title": "Analyze customer feedback trends for Q2",
+    "preview": "Onboarding speed came up in 38% of comments, up from 22% in Q1.",
+    "agents": [
+      "rune",
+      "theo"
+    ],
+    "count": 9,
+    "date": "7:40 AM",
+    "group": "Today"
+  },
+  {
+    "title": "Create follow up reminders for overdue invoices",
+    "preview": "Created 8 reminder tasks, one per overdue invoice, owned by each account owner.",
+    "agents": [
+      "rune",
+      "aether",
+      "syntax",
+      "theo",
+      "clara"
+    ],
+    "count": 12,
+    "date": "4:05 PM",
+    "group": "Yesterday"
+  },
+  {
+    "title": "Identify top 5 leads from last month’s campaign",
+    "preview": "Top lead is Hyperion Labs: 4 visits to pricing and a demo request.",
+    "agents": [
+      "rune",
+      "aether",
+      "clara"
+    ],
+    "count": 7,
+    "date": "11:20 AM",
+    "group": "Yesterday"
+  },
+  {
+    "title": "Prepare weekly sync agenda for the Design team",
+    "preview": "Agenda drafted: launch review, icon set handoff, Q4 hiring.",
+    "agents": [
+      "rune",
+      "clara"
+    ],
+    "count": 4,
+    "date": "Oct 24",
+    "group": "Previous 7 days"
+  },
+  {
+    "title": "Summarise the CT-1021 renewal terms",
+    "preview": "Renews Nov 1 at $70,560 a year, auto-renew off, 5% escalation clause.",
+    "agents": [
+      "rune"
+    ],
+    "count": 3,
+    "date": "Oct 23",
+    "group": "Previous 7 days"
+  },
+  {
+    "title": "Draft a payment reminder for INV-00006",
+    "preview": "Here’s a friendly reminder you can send to Summit Software Systems.",
+    "agents": [
+      "rune"
+    ],
+    "count": 5,
+    "date": "Oct 22",
+    "group": "Previous 7 days"
+  },
+  {
+    "title": "Which customers are most at risk of churning?",
+    "preview": "Three accounts stand out: low usage, overdue invoices and no renewal reply.",
+    "agents": [
+      "rune",
+      "theo"
+    ],
+    "count": 8,
+    "date": "Oct 21",
+    "group": "Previous 7 days"
+  },
+  {
+    "title": "Write release notes for the October update",
+    "preview": "Release notes ready: workflows, App Library and a faster ⌘K.",
+    "agents": [
+      "clara"
+    ],
+    "count": 6,
+    "date": "Oct 14",
+    "group": "Earlier this month"
+  },
+  {
+    "title": "Compare Stripe payouts with September invoices",
+    "preview": "All 31 payouts match an invoice except two partial ACH transfers.",
+    "agents": [
+      "rune",
+      "syntax"
+    ],
+    "count": 10,
+    "date": "Oct 9",
+    "group": "Earlier this month"
+  },
+  {
+    "title": "Plan the kick-off call with Vanguard Digital",
+    "preview": "Proposed agenda, attendees and three questions to ask on the call.",
+    "agents": [
+      "rune",
+      "aether"
+    ],
+    "count": 5,
+    "date": "Oct 3",
+    "group": "Earlier this month"
+  },
+  {
+    "title": "Forecast Q4 collections",
+    "preview": "Expect about $940K in Q4 if overdue invoices are collected by mid-November.",
+    "agents": [
+      "rune",
+      "syntax"
+    ],
+    "count": 11,
+    "date": "Sep 28",
+    "group": "September 2026"
+  },
+  {
+    "title": "Clean up duplicate contacts at Fjord Robotics",
+    "preview": "Merged 4 duplicates and kept the most recent email for each person.",
+    "agents": [
+      "aether"
+    ],
+    "count": 4,
+    "date": "Sep 19",
+    "group": "September 2026"
+  },
+  {
+    "title": "Draft onboarding email sequence for new customers",
+    "preview": "Three emails over two weeks: welcome, first workflow, check-in.",
+    "agents": [
+      "clara",
+      "rune"
+    ],
+    "count": 7,
+    "date": "Sep 8",
+    "group": "September 2026"
+  },
+  {
+    "title": "Why did August collections spike?",
+    "preview": "Five annual renewals were paid upfront in the same week.",
+    "agents": [
+      "rune"
+    ],
+    "count": 3,
+    "date": "Aug 29",
+    "group": "August 2026"
+  }
+]

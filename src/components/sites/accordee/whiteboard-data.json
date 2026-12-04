@@ -1,0 +1,3766 @@
+[
+  {
+    "id": "WB-1006",
+    "name": "Quantum Innovations QBR",
+    "company": "Quantum Innovations",
+    "mesh": "g1",
+    "owner": "Jane Moore",
+    "avatar": "a03",
+    "date": "3 h ago",
+    "preview": "/sites/accordee/whiteboards/WB-1006.svg",
+    "nodes": [
+      {
+        "id": "wb-1006-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Last quarter"
+      },
+      {
+        "id": "wb-1006-f5",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Results"
+      },
+      {
+        "id": "wb-1006-f8",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Their feedback"
+      },
+      {
+        "id": "wb-1006-fb",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Next quarter"
+      },
+      {
+        "id": "wb-1006-fe",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Commercial"
+      },
+      {
+        "id": "wb-1006-fh",
+        "kind": "Section",
+        "x": 1380,
+        "y": 0,
+        "w": 308,
+        "h": 748,
+        "text": "From the CRM"
+      },
+      {
+        "id": "wb-1006-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Quantum Innovations · Quarterly business review",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1006-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Lead with their results, not your features\n2. Bring two numbers they care about\n3. Agree the next quarter's goals before you leave",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Goals we set",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-s4",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "What we delivered",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-s6",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Renewals tracked: 100%",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-s7",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Hours saved a week: 6",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-s9",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Love the AI summaries",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-sa",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Want better reports",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-sc",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Roll out to support",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-sd",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Monthly usage report",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-sf",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Growth plan subscription · CT-1004",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-sg",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Renews Jul 1, 2027",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1006-ri",
+        "kind": "Customer",
+        "x": 1404,
+        "y": 56,
+        "w": 260,
+        "h": 124,
+        "text": "Customer\nQuantum Innovations\nParis, France · 100-199 people",
+        "href": "/customers/3",
+        "fields": [
+          "Customer",
+          "Quantum Innovations",
+          "Paris, France · 100-199 people"
+        ],
+        "mesh": "g1"
+      },
+      {
+        "id": "wb-1006-rj",
+        "kind": "Contact",
+        "x": 1404,
+        "y": 192,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nLily Sinh Katty\nFounder & CEO · Quantum Innovations",
+        "href": "/customers/3#members",
+        "fields": [
+          "Contact",
+          "Lily Sinh Katty",
+          "Founder & CEO · Quantum Innovations"
+        ],
+        "avatar": "a19"
+      },
+      {
+        "id": "wb-1006-rk",
+        "kind": "Contact",
+        "x": 1404,
+        "y": 328,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nSarah Silva\nProcurement Lead · Quantum Innovations",
+        "href": "/customers/3#members",
+        "fields": [
+          "Contact",
+          "Sarah Silva",
+          "Procurement Lead · Quantum Innovations"
+        ],
+        "avatar": "a08"
+      },
+      {
+        "id": "wb-1006-rl",
+        "kind": "Contract",
+        "x": 1404,
+        "y": 464,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nActive\nGrowth plan subscription\nCT-1004 · $25,560 a year",
+        "href": "/contracts/CT-1004",
+        "fields": [
+          "Contract",
+          "Active",
+          "Growth plan subscription",
+          "CT-1004 · $25,560 a year"
+        ]
+      },
+      {
+        "id": "wb-1006-rm",
+        "kind": "Contract",
+        "x": 1404,
+        "y": 600,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nAwaiting signature\nPremium support add-on\nCT-1005 · $2,160 a year",
+        "href": "/contracts/CT-1005",
+        "fields": [
+          "Contract",
+          "Awaiting signature",
+          "Premium support add-on",
+          "CT-1005 · $2,160 a year"
+        ]
+      }
+    ],
+    "lines": [],
+    "viewBox": "-400 -170 2148 978",
+    "initial": [
+      0.525641,
+      258.718,
+      193.321
+    ]
+  },
+  {
+    "id": "WB-1001",
+    "name": "Pinnacle Software account plan",
+    "company": "Pinnacle Software",
+    "mesh": "g6",
+    "owner": "Jane Moore",
+    "avatar": "a03",
+    "date": "8 h ago",
+    "preview": "/sites/accordee/whiteboards/WB-1001.svg",
+    "nodes": [
+      {
+        "id": "f1",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 360,
+        "text": "Company overview"
+      },
+      {
+        "id": "f2",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 360,
+        "text": "Goals"
+      },
+      {
+        "id": "f3",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 360,
+        "text": "Risks"
+      },
+      {
+        "id": "f4",
+        "kind": "Section",
+        "x": 0,
+        "y": 400,
+        "w": 1340,
+        "h": 220,
+        "text": "Next steps"
+      },
+      {
+        "id": "t1",
+        "kind": "Text",
+        "x": 0,
+        "y": -90,
+        "w": 600,
+        "h": 44.8,
+        "text": "Pinnacle Software · account plan",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "s1",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Workflow software for mid-size teams. 8 seats today on Starter.",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "s2",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Legal (Marta) reviewing the 2027 extension terms",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Champion: John Harry, buyer and day-to-day contact",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "s4",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Move to Growth before the January renewal",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "s5",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Roll out to the support team (+14 seats)",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "s6",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Budget freeze until Q1 board meeting",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "s7",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Competitor trial running in the support team",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "s8",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 456,
+        "w": 180,
+        "h": 140,
+        "text": "Send option 2 order form · Jane · Oct 30",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "s9",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 456,
+        "w": 180,
+        "h": 140,
+        "text": "Book QBR with John and Marta",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "sh1",
+        "kind": "Rounded rectangle",
+        "x": 520,
+        "y": 470,
+        "w": 220,
+        "h": 110,
+        "text": "Renewal · Jan 1, 2027",
+        "color": "#ddd6fe",
+        "size": 18
+      },
+      {
+        "id": "r1",
+        "kind": "Contract",
+        "x": 790,
+        "y": 463,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nActive\nStarter plan subscription\nCT-1013 · $1,680 a year",
+        "href": "/contracts/CT-1013",
+        "fields": [
+          "Contract",
+          "Active",
+          "Starter plan subscription",
+          "CT-1013 · $1,680 a year"
+        ]
+      },
+      {
+        "id": "r2",
+        "kind": "Contact",
+        "x": 1070,
+        "y": 463,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nJohn Harry\nFounder & CEO · Pinnacle Software",
+        "href": "/customers/10#members",
+        "fields": [
+          "Contact",
+          "John Harry",
+          "Founder & CEO · Pinnacle Software"
+        ],
+        "avatar": "a12"
+      }
+    ],
+    "lines": [
+      {
+        "id": "conn-0",
+        "d": "M396 526 C445.6016128770023 526 470.3983871229977 525 520 525",
+        "arrow": "M520 525 L508 531 L508 519 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-1",
+        "d": "M740 525 L790 525",
+        "arrow": "M790 525 L778 531 L778 519 Z",
+        "dashed": true
+      }
+    ],
+    "viewBox": "-60 -150 1460 830",
+    "initial": [
+      0.791549,
+      82.662,
+      151.239
+    ]
+  },
+  {
+    "id": "WB-1004",
+    "name": "Aurora Networks renewal plan",
+    "company": "Aurora Networks",
+    "mesh": "g4",
+    "owner": "Veronica Han",
+    "avatar": "a08",
+    "date": "Yesterday",
+    "preview": "/sites/accordee/whiteboards/WB-1004.svg",
+    "nodes": [
+      {
+        "id": "wb-1004-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "90 days out"
+      },
+      {
+        "id": "wb-1004-f5",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "60 days out"
+      },
+      {
+        "id": "wb-1004-f8",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "30 days out"
+      },
+      {
+        "id": "wb-1004-fb",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Renewed"
+      },
+      {
+        "id": "wb-1004-fh",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 612,
+        "h": 220,
+        "text": "Today"
+      },
+      {
+        "id": "wb-1004-fl",
+        "kind": "Section",
+        "x": 652,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Risks"
+      },
+      {
+        "id": "wb-1004-fo",
+        "kind": "Section",
+        "x": 1112,
+        "y": 0,
+        "w": 308,
+        "h": 748,
+        "text": "From the CRM"
+      },
+      {
+        "id": "wb-1004-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Aurora Networks · Renewal plan",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1004-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Start 90 days out\n2. Check health and usage before you talk price\n3. Every risk gets an action and a date",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Health check",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-s4",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Usage report",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-s6",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Value review call",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-s7",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Proposal drafted",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-s9",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Send renewal order",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-sa",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Legal and finance",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-sc",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Signed",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-sd",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Plan for next year",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-si",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Growth plan subscription · CT-1052",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-sj",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "$39,360 a year today",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-sk",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Renews Nov 1, 2026",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-sm",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Budget review",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-sn",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "New decision maker",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1004-rp",
+        "kind": "Customer",
+        "x": 1136,
+        "y": 56,
+        "w": 260,
+        "h": 124,
+        "text": "Customer\nAurora Networks\nHelsinki, Finland · 100-199 people",
+        "href": "/customers/41",
+        "fields": [
+          "Customer",
+          "Aurora Networks",
+          "Helsinki, Finland · 100-199 people"
+        ],
+        "mesh": "g4"
+      },
+      {
+        "id": "wb-1004-rq",
+        "kind": "Contact",
+        "x": 1136,
+        "y": 192,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nJohn Harry\nFounder & CEO · Aurora Networks",
+        "href": "/customers/41#members",
+        "fields": [
+          "Contact",
+          "John Harry",
+          "Founder & CEO · Aurora Networks"
+        ],
+        "avatar": "a12"
+      },
+      {
+        "id": "wb-1004-rr",
+        "kind": "Contact",
+        "x": 1136,
+        "y": 328,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nPriya Brennan\nProcurement Lead · Aurora Networks",
+        "href": "/customers/41#members",
+        "fields": [
+          "Contact",
+          "Priya Brennan",
+          "Procurement Lead · Aurora Networks"
+        ],
+        "avatar": "a25"
+      },
+      {
+        "id": "wb-1004-rs",
+        "kind": "Contract",
+        "x": 1136,
+        "y": 464,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nExpiring\nGrowth plan subscription\nCT-1052 · $36,360 a year",
+        "href": "/contracts/CT-1052",
+        "fields": [
+          "Contract",
+          "Expiring",
+          "Growth plan subscription",
+          "CT-1052 · $36,360 a year"
+        ]
+      },
+      {
+        "id": "wb-1004-rt",
+        "kind": "Contract",
+        "x": 1136,
+        "y": 600,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nAwaiting signature\nPremium support add-on\nCT-1053 · $3,000 a year",
+        "href": "/contracts/CT-1053",
+        "fields": [
+          "Contract",
+          "Awaiting signature",
+          "Premium support add-on",
+          "CT-1053 · $3,000 a year"
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "id": "conn-0",
+        "d": "M228 186 L268 186",
+        "arrow": "M268 186 L256 192 L256 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-1",
+        "d": "M496 186 L536 186",
+        "arrow": "M536 186 L524 192 L524 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-2",
+        "d": "M764 186 L804 186",
+        "arrow": "M804 186 L792 192 L792 180 Z",
+        "dashed": false
+      }
+    ],
+    "viewBox": "-400 -170 1880 978",
+    "initial": [
+      0.605682,
+      285.932,
+      167.788
+    ]
+  },
+  {
+    "id": "WB-1008",
+    "name": "Hyperion Labs mutual action plan",
+    "company": "Hyperion Labs",
+    "mesh": "g5",
+    "owner": "Veronica Han",
+    "avatar": "a08",
+    "date": "Yesterday",
+    "preview": "/sites/accordee/whiteboards/WB-1008.svg",
+    "nodes": [
+      {
+        "id": "wb-1008-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Evaluate"
+      },
+      {
+        "id": "wb-1008-f5",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Validate"
+      },
+      {
+        "id": "wb-1008-f8",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Agree"
+      },
+      {
+        "id": "wb-1008-fb",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Sign"
+      },
+      {
+        "id": "wb-1008-fh",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Owners"
+      },
+      {
+        "id": "wb-1008-fk",
+        "kind": "Section",
+        "x": 460,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Open questions"
+      },
+      {
+        "id": "wb-1008-fn",
+        "kind": "Section",
+        "x": 1072,
+        "y": 0,
+        "w": 308,
+        "h": 748,
+        "text": "From the CRM"
+      },
+      {
+        "id": "wb-1008-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Hyperion Labs · Mutual action plan",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1008-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Build it with the buyer, not for them\n2. Every step gets an owner and a date\n3. Share the board link after each call",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Demo for the team",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-s4",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Trial with 5 users",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-s6",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Security review",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-s7",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Reference call",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-s9",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Pricing and terms",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-sa",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Legal review",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-sc",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Signature: Mei Lindqvist",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-sd",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Kickoff booked",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-si",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Our side: Veronica Han",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-sj",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Their side: John Harry",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-sl",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "SSO on day one?",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-sm",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Invoice in EUR?",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "wb-1008-ro",
+        "kind": "Customer",
+        "x": 1096,
+        "y": 56,
+        "w": 260,
+        "h": 124,
+        "text": "Customer\nHyperion Labs\nDubai, UAE · 200-500 people",
+        "href": "/customers/12",
+        "fields": [
+          "Customer",
+          "Hyperion Labs",
+          "Dubai, UAE · 200-500 people"
+        ],
+        "mesh": "g5"
+      },
+      {
+        "id": "wb-1008-rp",
+        "kind": "Contact",
+        "x": 1096,
+        "y": 192,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nJohn Harry\nFounder & CEO · Hyperion Labs",
+        "href": "/customers/12#members",
+        "fields": [
+          "Contact",
+          "John Harry",
+          "Founder & CEO · Hyperion Labs"
+        ],
+        "avatar": "a12"
+      },
+      {
+        "id": "wb-1008-rq",
+        "kind": "Contact",
+        "x": 1096,
+        "y": 328,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nMei Lindqvist\nHead of Operations · Hyperion Labs",
+        "href": "/customers/12#members",
+        "fields": [
+          "Contact",
+          "Mei Lindqvist",
+          "Head of Operations · Hyperion Labs"
+        ],
+        "avatar": "a11"
+      },
+      {
+        "id": "wb-1008-rr",
+        "kind": "Contract",
+        "x": 1096,
+        "y": 464,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nActive\nScale plan subscription\nCT-1015 · $45,120 a year",
+        "href": "/contracts/CT-1015",
+        "fields": [
+          "Contract",
+          "Active",
+          "Scale plan subscription",
+          "CT-1015 · $45,120 a year"
+        ]
+      },
+      {
+        "id": "wb-1008-rs",
+        "kind": "Contract",
+        "x": 1096,
+        "y": 600,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nAwaiting signature\nWorkflow automation add-on\nCT-1016 · $2,880 a year",
+        "href": "/contracts/CT-1016",
+        "fields": [
+          "Contract",
+          "Awaiting signature",
+          "Workflow automation add-on",
+          "CT-1016 · $2,880 a year"
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "id": "conn-0",
+        "d": "M228 186 L268 186",
+        "arrow": "M268 186 L256 192 L256 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-1",
+        "d": "M496 186 L536 186",
+        "arrow": "M536 186 L524 192 L524 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-2",
+        "d": "M764 186 L804 186",
+        "arrow": "M804 186 L792 192 L792 180 Z",
+        "dashed": false
+      }
+    ],
+    "viewBox": "-400 -170 1840 978",
+    "initial": [
+      0.619767,
+      290.721,
+      163.294
+    ]
+  },
+  {
+    "id": "WB-1007",
+    "name": "Q4 pipeline review",
+    "company": "No customer",
+    "mesh": "",
+    "owner": "John Harry",
+    "avatar": "a12",
+    "date": "Yesterday",
+    "preview": "/sites/accordee/whiteboards/WB-1007.svg",
+    "nodes": [
+      {
+        "id": "wb-1007-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "New"
+      },
+      {
+        "id": "wb-1007-f5",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 220,
+        "text": "Qualified"
+      },
+      {
+        "id": "wb-1007-f7",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 220,
+        "text": "Proposal"
+      },
+      {
+        "id": "wb-1007-f9",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 220,
+        "text": "Closing"
+      },
+      {
+        "id": "wb-1007-fe",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Stalled"
+      },
+      {
+        "id": "wb-1007-fg",
+        "kind": "Section",
+        "x": 460,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "This week"
+      },
+      {
+        "id": "wb-1007-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Pipeline review",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1007-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. One sticky per deal: company, value, close date\n2. Move stickies as deals change stage\n3. Mark stalled deals red and agree an action",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1007-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Vertex Systems · $12k · Dec",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1007-s4",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Apex Dynamics · $8k · Jan",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1007-s6",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Fusion Networks · $24k · Dec",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1007-s8",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Hyperion Labs · $40k · Nov",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1007-sa",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Catalyst · $18k · this week",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1007-sf",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Nimbus · no reply in 3 weeks",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1007-sh",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Push Hyperion to legal",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1007-si",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Drop or revive Nimbus",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      }
+    ],
+    "lines": [
+      {
+        "id": "conn-0",
+        "d": "M228 186 L268 110",
+        "arrow": "M268 110 L267.7205521403004 123.41349726557952 L257.10153347171666 117.82454007158806 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-1",
+        "d": "M496 110 L536 110",
+        "arrow": "M536 110 L524 116 L524 104 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-2",
+        "d": "M764 110 L804 110",
+        "arrow": "M804 110 L792 116 L792 104 Z",
+        "dashed": false
+      }
+    ],
+    "viewBox": "-400 -170 1492 894",
+    "initial": [
+      0.726098,
+      361.77,
+      159.871
+    ]
+  },
+  {
+    "id": "WB-1005",
+    "name": "Synergy Tech stakeholder map",
+    "company": "Synergy Tech",
+    "mesh": "g4",
+    "owner": "Jane Moore",
+    "avatar": "a03",
+    "date": "2 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1005.svg",
+    "nodes": [
+      {
+        "id": "wb-1005-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "High influence · supports us"
+      },
+      {
+        "id": "wb-1005-f4",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "High influence · unsure or against"
+      },
+      {
+        "id": "wb-1005-f7",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Lower influence · supports us"
+      },
+      {
+        "id": "wb-1005-f9",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Lower influence · unsure"
+      },
+      {
+        "id": "wb-1005-fb",
+        "kind": "Section",
+        "x": 0,
+        "y": 584,
+        "w": 804,
+        "h": 220,
+        "text": "Actions"
+      },
+      {
+        "id": "wb-1005-fe",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 308,
+        "h": 612,
+        "text": "From the CRM"
+      },
+      {
+        "id": "wb-1005-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Synergy Tech · Stakeholder map",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1005-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Put each person in a box by influence and support\n2. Green = for us, yellow = unsure, red = against\n3. Plan one action for everyone in the top row",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1005-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "John Harry (Founder & CEO)",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1005-s5",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Priya Silva (Finance Manager)",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1005-s6",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Head of IT: security review",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1005-s8",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Team lead using it daily",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1005-sa",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Finance: wants yearly billing",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1005-sc",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 640,
+        "w": 180,
+        "h": 140,
+        "text": "Meet Priya Silva with John Harry",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1005-sd",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 640,
+        "w": 180,
+        "h": 140,
+        "text": "Send the security pack",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1005-rf",
+        "kind": "Customer",
+        "x": 944,
+        "y": 56,
+        "w": 260,
+        "h": 124,
+        "text": "Customer\nSynergy Tech\nNew York, USA · 200-500 people",
+        "href": "/customers/5",
+        "fields": [
+          "Customer",
+          "Synergy Tech",
+          "New York, USA · 200-500 people"
+        ],
+        "mesh": "g4"
+      },
+      {
+        "id": "wb-1005-rg",
+        "kind": "Contact",
+        "x": 944,
+        "y": 192,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nJohn Harry\nFounder & CEO · Synergy Tech",
+        "href": "/customers/5#members",
+        "fields": [
+          "Contact",
+          "John Harry",
+          "Founder & CEO · Synergy Tech"
+        ],
+        "avatar": "a12"
+      },
+      {
+        "id": "wb-1005-rh",
+        "kind": "Contact",
+        "x": 944,
+        "y": 328,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nPriya Silva\nFinance Manager · Synergy Tech",
+        "href": "/customers/5#members",
+        "fields": [
+          "Contact",
+          "Priya Silva",
+          "Finance Manager · Synergy Tech"
+        ],
+        "avatar": "a11"
+      },
+      {
+        "id": "wb-1005-ri",
+        "kind": "Contract",
+        "x": 944,
+        "y": 464,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nActive\nScale plan subscription\nCT-1007 · $60,480 a year",
+        "href": "/contracts/CT-1007",
+        "fields": [
+          "Contract",
+          "Active",
+          "Scale plan subscription",
+          "CT-1007 · $60,480 a year"
+        ]
+      }
+    ],
+    "lines": [],
+    "viewBox": "-400 -170 1688 1034",
+    "initial": [
+      0.61488,
+      339.993,
+      147.637
+    ]
+  },
+  {
+    "id": "WB-1009",
+    "name": "Vertex Systems expansion map",
+    "company": "Vertex Systems",
+    "mesh": "g3",
+    "owner": "Lily Sinh Katty",
+    "avatar": "a17",
+    "date": "2 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1009.svg",
+    "nodes": [
+      {
+        "id": "wb-1009-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Using it today"
+      },
+      {
+        "id": "wb-1009-f5",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Could use it"
+      },
+      {
+        "id": "wb-1009-f8",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Upsell"
+      },
+      {
+        "id": "wb-1009-fb",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Size"
+      },
+      {
+        "id": "wb-1009-fe",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Sponsors"
+      },
+      {
+        "id": "wb-1009-fh",
+        "kind": "Section",
+        "x": 1380,
+        "y": 0,
+        "w": 308,
+        "h": 748,
+        "text": "From the CRM"
+      },
+      {
+        "id": "wb-1009-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Vertex Systems · Expansion and upsell map",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1009-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Map teams that use it today and teams that could\n2. Size each opportunity\n3. Find a sponsor in each new team",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Sales · 12 seats",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-s4",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Customer success · 6 seats",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-s6",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Support · 14 seats",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-s7",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Finance · 4 seats",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-s9",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Move to the next plan",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-sa",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "AI add-on",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-sc",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "$163,200 a year today",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-sd",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "+$18k a year if support joins",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-sf",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Lily Sinh Katty (Founder & CEO)",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-sg",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Head of support: to find",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1009-ri",
+        "kind": "Customer",
+        "x": 1404,
+        "y": 56,
+        "w": 260,
+        "h": 124,
+        "text": "Customer\nVertex Systems\nCape Town, South Africa · 500-1000 people",
+        "href": "/customers/8",
+        "fields": [
+          "Customer",
+          "Vertex Systems",
+          "Cape Town, South Africa · 500-1000 people"
+        ],
+        "mesh": "g3"
+      },
+      {
+        "id": "wb-1009-rj",
+        "kind": "Contact",
+        "x": 1404,
+        "y": 192,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nLily Sinh Katty\nFounder & CEO · Vertex Systems",
+        "href": "/customers/8#members",
+        "fields": [
+          "Contact",
+          "Lily Sinh Katty",
+          "Founder & CEO · Vertex Systems"
+        ],
+        "avatar": "a19"
+      },
+      {
+        "id": "wb-1009-rk",
+        "kind": "Contact",
+        "x": 1404,
+        "y": 328,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nJonas Novak\nIT Lead · Vertex Systems",
+        "href": "/customers/8#members",
+        "fields": [
+          "Contact",
+          "Jonas Novak",
+          "IT Lead · Vertex Systems"
+        ],
+        "avatar": "a23"
+      },
+      {
+        "id": "wb-1009-rl",
+        "kind": "Contract",
+        "x": 1404,
+        "y": 464,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nActive\nEnterprise plan subscription\nCT-1010 · $155,400 a year",
+        "href": "/contracts/CT-1010",
+        "fields": [
+          "Contract",
+          "Active",
+          "Enterprise plan subscription",
+          "CT-1010 · $155,400 a year"
+        ]
+      },
+      {
+        "id": "wb-1009-rm",
+        "kind": "Contract",
+        "x": 1404,
+        "y": 600,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nDraft\nWorkflow automation add-on\nCT-1011 · $7,800 a year",
+        "href": "/contracts/CT-1011",
+        "fields": [
+          "Contract",
+          "Draft",
+          "Workflow automation add-on",
+          "CT-1011 · $7,800 a year"
+        ]
+      }
+    ],
+    "lines": [],
+    "viewBox": "-400 -170 2148 978",
+    "initial": [
+      0.525641,
+      258.718,
+      193.321
+    ]
+  },
+  {
+    "id": "WB-1002",
+    "name": "Onboarding check-in",
+    "company": "Summit Software Systems",
+    "mesh": "g3",
+    "owner": "Veronica Han",
+    "avatar": "a08",
+    "date": "3 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1002.svg",
+    "nodes": [
+      {
+        "id": "f0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 420,
+        "text": "Went well"
+      },
+      {
+        "id": "f1",
+        "kind": "Section",
+        "x": 340,
+        "y": 0,
+        "w": 320,
+        "h": 420,
+        "text": "To improve"
+      },
+      {
+        "id": "f2",
+        "kind": "Section",
+        "x": 680,
+        "y": 0,
+        "w": 320,
+        "h": 420,
+        "text": "Actions"
+      },
+      {
+        "id": "t1",
+        "kind": "Text",
+        "x": 0,
+        "y": -80,
+        "w": 600,
+        "h": 42,
+        "text": "Summit onboarding · week 4 check-in",
+        "size": 30,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "s0-0",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 272,
+        "h": 150,
+        "text": "Kickoff happened in week 1",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "s0-1",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 226,
+        "w": 272,
+        "h": 150,
+        "text": "SSO set up before go-live",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "s1-0",
+        "kind": "Sticky note",
+        "x": 364,
+        "y": 56,
+        "w": 272,
+        "h": 150,
+        "text": "Data import took 3 tries",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "s1-1",
+        "kind": "Sticky note",
+        "x": 364,
+        "y": 226,
+        "w": 272,
+        "h": 150,
+        "text": "Admins missed the first training",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "s2-0",
+        "kind": "Sticky note",
+        "x": 704,
+        "y": 56,
+        "w": 272,
+        "h": 150,
+        "text": "Record a 10-minute admin video",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "s2-1",
+        "kind": "Sticky note",
+        "x": 704,
+        "y": 226,
+        "w": 272,
+        "h": 150,
+        "text": "Check in weekly until day 60",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      }
+    ],
+    "lines": [],
+    "viewBox": "-60 -140 1120 620",
+    "initial": [
+      1,
+      113,
+      191
+    ]
+  },
+  {
+    "id": "WB-1010",
+    "name": "NexGen Solutions deal review",
+    "company": "NexGen Solutions",
+    "mesh": "g6",
+    "owner": "John Harry",
+    "avatar": "a12",
+    "date": "3 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1010.svg",
+    "nodes": [
+      {
+        "id": "wb-1010-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Why they buy"
+      },
+      {
+        "id": "wb-1010-f5",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Decision"
+      },
+      {
+        "id": "wb-1010-f8",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Competition"
+      },
+      {
+        "id": "wb-1010-fb",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Risks"
+      },
+      {
+        "id": "wb-1010-fe",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 228,
+        "h": 220,
+        "text": "Next step"
+      },
+      {
+        "id": "wb-1010-fg",
+        "kind": "Section",
+        "x": 1380,
+        "y": 0,
+        "w": 308,
+        "h": 612,
+        "text": "From the CRM"
+      },
+      {
+        "id": "wb-1010-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "NexGen Solutions · Deal review",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1010-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. One sticky per fact, not opinions\n2. Red stickies are what could lose the deal\n3. Finish with the one next step that moves it",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Manual renewals cost 2 days a month",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-s4",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "New VP wants one CRM",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-s6",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Oliver Okafor (IT Lead)",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-s7",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Decides by end of month",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-s9",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Trialling one other tool",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-sa",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Spreadsheets today",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-sc",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "No budget signed off",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-sd",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Champion on leave in two weeks",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-sf",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Call with Veronica Han to agree the plan",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1010-rh",
+        "kind": "Customer",
+        "x": 1404,
+        "y": 56,
+        "w": 260,
+        "h": 124,
+        "text": "Customer\nNexGen Solutions\nTokyo, Japan · 500-1000 people",
+        "href": "/customers/4",
+        "fields": [
+          "Customer",
+          "NexGen Solutions",
+          "Tokyo, Japan · 500-1000 people"
+        ],
+        "mesh": "g6"
+      },
+      {
+        "id": "wb-1010-ri",
+        "kind": "Contact",
+        "x": 1404,
+        "y": 192,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nVeronica Han\nFounder & CEO · NexGen Solutions",
+        "href": "/customers/4#members",
+        "fields": [
+          "Contact",
+          "Veronica Han",
+          "Founder & CEO · NexGen Solutions"
+        ],
+        "avatar": "a17"
+      },
+      {
+        "id": "wb-1010-rj",
+        "kind": "Contact",
+        "x": 1404,
+        "y": 328,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nOliver Okafor\nIT Lead · NexGen Solutions",
+        "href": "/customers/4#members",
+        "fields": [
+          "Contact",
+          "Oliver Okafor",
+          "IT Lead · NexGen Solutions"
+        ],
+        "avatar": "a06"
+      },
+      {
+        "id": "wb-1010-rk",
+        "kind": "Contract",
+        "x": 1404,
+        "y": 464,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nActive\nEnterprise plan subscription\nCT-1006 · $217,800 a year",
+        "href": "/contracts/CT-1006",
+        "fields": [
+          "Contract",
+          "Active",
+          "Enterprise plan subscription",
+          "CT-1006 · $217,800 a year"
+        ]
+      }
+    ],
+    "lines": [],
+    "viewBox": "-400 -170 2148 842",
+    "initial": [
+      0.525641,
+      258.718,
+      229.064
+    ]
+  },
+  {
+    "id": "WB-1011",
+    "name": "Ideal customer profile",
+    "company": "No customer",
+    "mesh": "",
+    "owner": "Jane Moore",
+    "avatar": "a03",
+    "date": "4 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1011.svg",
+    "nodes": [
+      {
+        "id": "wb-1011-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Company"
+      },
+      {
+        "id": "wb-1011-f5",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Problems"
+      },
+      {
+        "id": "wb-1011-f8",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Buying signals"
+      },
+      {
+        "id": "wb-1011-fb",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Who buys"
+      },
+      {
+        "id": "wb-1011-fe",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Not a fit"
+      },
+      {
+        "id": "wb-1011-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Ideal customer profile",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1011-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Start from your 10 best customers\n2. Write what they have in common\n3. Add the signals that show a company is a fit",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Software, 50–500 people",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-s4",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Sells to other businesses",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-s6",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Renewals in spreadsheets",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-s7",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "No view of account health",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-s9",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Hiring a RevOps lead",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-sa",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Just raised a round",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-sc",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "VP Sales or Head of CS",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-sd",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Finance signs off",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-sf",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Under 10 people",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1011-sg",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Selling to consumers",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      }
+    ],
+    "lines": [],
+    "viewBox": "-400 -170 1800 742",
+    "initial": [
+      0.634524,
+      295.738,
+      233.461
+    ]
+  },
+  {
+    "id": "WB-1012",
+    "name": "Catalyst Cybernetics churn risk",
+    "company": "Catalyst Cybernetics",
+    "mesh": "g3",
+    "owner": "Veronica Han",
+    "avatar": "a08",
+    "date": "5 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1012.svg",
+    "nodes": [
+      {
+        "id": "wb-1012-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 612,
+        "h": 220,
+        "text": "Warning signs"
+      },
+      {
+        "id": "wb-1012-f6",
+        "kind": "Section",
+        "x": 652,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Causes"
+      },
+      {
+        "id": "wb-1012-f9",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 612,
+        "h": 220,
+        "text": "Save plan"
+      },
+      {
+        "id": "wb-1012-fd",
+        "kind": "Section",
+        "x": 652,
+        "y": 292,
+        "w": 228,
+        "h": 220,
+        "text": "Owner and date"
+      },
+      {
+        "id": "wb-1012-ff",
+        "kind": "Section",
+        "x": 1112,
+        "y": 0,
+        "w": 308,
+        "h": 612,
+        "text": "From the CRM"
+      },
+      {
+        "id": "wb-1012-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Catalyst Cybernetics · Churn risk review",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1012-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. List the signs, then the causes behind them\n2. Pick the one cause you can fix fastest\n3. Agree who calls the customer, and when",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Logins down 40%",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-s4",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Invoice 30 days late",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-s5",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Champion left",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-s7",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Never finished onboarding",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-s8",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Budget moved",
+        "color": "rgb(254, 215, 170)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-sa",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Call John Harry this week",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-sb",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Free admin session",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-sc",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Offer a smaller plan",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-se",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Veronica Han · by Friday",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1012-rg",
+        "kind": "Customer",
+        "x": 1136,
+        "y": 56,
+        "w": 260,
+        "h": 124,
+        "text": "Customer\nCatalyst Cybernetics\nSingapore · 200-500 people",
+        "href": "/customers/14",
+        "fields": [
+          "Customer",
+          "Catalyst Cybernetics",
+          "Singapore · 200-500 people"
+        ],
+        "mesh": "g3"
+      },
+      {
+        "id": "wb-1012-rh",
+        "kind": "Contact",
+        "x": 1136,
+        "y": 192,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nJohn Harry\nFounder & CEO · Catalyst Cybernetics",
+        "href": "/customers/14#members",
+        "fields": [
+          "Contact",
+          "John Harry",
+          "Founder & CEO · Catalyst Cybernetics"
+        ],
+        "avatar": "a12"
+      },
+      {
+        "id": "wb-1012-ri",
+        "kind": "Contract",
+        "x": 1136,
+        "y": 328,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nActive\nScale plan subscription\nCT-1018 · $93,600 a year",
+        "href": "/contracts/CT-1018",
+        "fields": [
+          "Contract",
+          "Active",
+          "Scale plan subscription",
+          "CT-1018 · $93,600 a year"
+        ]
+      },
+      {
+        "id": "wb-1012-rj",
+        "kind": "Contract",
+        "x": 1136,
+        "y": 464,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nAwaiting signature\nPremium support add-on\nCT-1019 · $5,880 a year",
+        "href": "/contracts/CT-1019",
+        "fields": [
+          "Contract",
+          "Awaiting signature",
+          "Premium support add-on",
+          "CT-1019 · $5,880 a year"
+        ]
+      }
+    ],
+    "lines": [],
+    "viewBox": "-400 -170 1880 842",
+    "initial": [
+      0.605682,
+      285.932,
+      208.974
+    ]
+  },
+  {
+    "id": "WB-1013",
+    "name": "Northwind Analytics onboarding plan",
+    "company": "Northwind Analytics",
+    "mesh": "g2",
+    "owner": "Lily Sinh Katty",
+    "avatar": "a17",
+    "date": "6 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1013.svg",
+    "nodes": [
+      {
+        "id": "wb-1013-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Week 1 · Set up"
+      },
+      {
+        "id": "wb-1013-f5",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Week 2 · Data"
+      },
+      {
+        "id": "wb-1013-f8",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Week 3 · Train"
+      },
+      {
+        "id": "wb-1013-fb",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Week 4 · Live"
+      },
+      {
+        "id": "wb-1013-fh",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Owners"
+      },
+      {
+        "id": "wb-1013-fk",
+        "kind": "Section",
+        "x": 460,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Success looks like"
+      },
+      {
+        "id": "wb-1013-fn",
+        "kind": "Section",
+        "x": 1072,
+        "y": 0,
+        "w": 308,
+        "h": 612,
+        "text": "From the CRM"
+      },
+      {
+        "id": "wb-1013-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Northwind Analytics · Onboarding plan",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1013-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Agree the go-live date first\n2. Each week ends with one clear result\n3. Tick off stickies as you go, or turn them into tasks",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Kickoff call",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-s4",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "SSO and users",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-s6",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Import customers",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-s7",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Connect email",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-s9",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Admin training",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-sa",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Team session",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-sc",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Go live",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-sd",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "First check-in",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-si",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Us: Lily Sinh Katty",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-sj",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Northwind Analytics: Veronica Han",
+        "color": "rgb(229, 229, 229)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-sl",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "80% of the team active by day 30",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-sm",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Renewals tracked in the CRM",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1013-ro",
+        "kind": "Customer",
+        "x": 1096,
+        "y": 56,
+        "w": 260,
+        "h": 124,
+        "text": "Customer\nNorthwind Analytics\nAmsterdam, Netherlands · 100-199 people",
+        "href": "/customers/25",
+        "fields": [
+          "Customer",
+          "Northwind Analytics",
+          "Amsterdam, Netherlands · 100-199 people"
+        ],
+        "mesh": "g2"
+      },
+      {
+        "id": "wb-1013-rp",
+        "kind": "Contact",
+        "x": 1096,
+        "y": 192,
+        "w": 260,
+        "h": 124,
+        "text": "Contact\nVeronica Han\nFounder & CEO · Northwind Analytics",
+        "href": "/customers/25#members",
+        "fields": [
+          "Contact",
+          "Veronica Han",
+          "Founder & CEO · Northwind Analytics"
+        ],
+        "avatar": "a17"
+      },
+      {
+        "id": "wb-1013-rq",
+        "kind": "Contract",
+        "x": 1096,
+        "y": 328,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nActive\nGrowth plan subscription\nCT-1034 · $20,160 a year",
+        "href": "/contracts/CT-1034",
+        "fields": [
+          "Contract",
+          "Active",
+          "Growth plan subscription",
+          "CT-1034 · $20,160 a year"
+        ]
+      },
+      {
+        "id": "wb-1013-rr",
+        "kind": "Contract",
+        "x": 1096,
+        "y": 464,
+        "w": 260,
+        "h": 124,
+        "text": "Contract\nAwaiting signature\nWorkflow automation add-on\nCT-1035 · $1,680 a year",
+        "href": "/contracts/CT-1035",
+        "fields": [
+          "Contract",
+          "Awaiting signature",
+          "Workflow automation add-on",
+          "CT-1035 · $1,680 a year"
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "id": "conn-0",
+        "d": "M228 186 L268 186",
+        "arrow": "M268 186 L256 192 L256 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-1",
+        "d": "M496 186 L536 186",
+        "arrow": "M536 186 L524 192 L524 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-2",
+        "d": "M764 186 L804 186",
+        "arrow": "M804 186 L792 192 L792 180 Z",
+        "dashed": false
+      }
+    ],
+    "viewBox": "-400 -170 1840 894",
+    "initial": [
+      0.619767,
+      290.721,
+      189.324
+    ]
+  },
+  {
+    "id": "WB-1014",
+    "name": "Competitive battlecard",
+    "company": "No customer",
+    "mesh": "",
+    "owner": "John Harry",
+    "avatar": "a12",
+    "date": "7 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1014.svg",
+    "nodes": [
+      {
+        "id": "wb-1014-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Where we win"
+      },
+      {
+        "id": "wb-1014-f5",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Where they win"
+      },
+      {
+        "id": "wb-1014-f8",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "What buyers say"
+      },
+      {
+        "id": "wb-1014-fb",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "How we answer"
+      },
+      {
+        "id": "wb-1014-fe",
+        "kind": "Section",
+        "x": 920,
+        "y": 292,
+        "w": 228,
+        "h": 220,
+        "text": "Proof"
+      },
+      {
+        "id": "wb-1014-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Competitive battlecard",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1014-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Name the competitor in the title\n2. Write what buyers say, in their words\n3. Keep answers short enough to say on a call",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Faster setup: days, not months",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-s4",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "AI that works on your records",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-s6",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Bigger app marketplace",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-s7",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Known brand",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-s9",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "“They're the safe choice”",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-sa",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "“Their price is lower”",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-sc",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Show the 2-week rollout",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-sd",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Compare total cost over 3 years",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1014-sf",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Case study: switched in 10 days",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      }
+    ],
+    "lines": [],
+    "viewBox": "-400 -170 1608 742",
+    "initial": [
+      0.716398,
+      323.575,
+      217.004
+    ]
+  },
+  {
+    "id": "WB-1003",
+    "name": "Q3 feature requests",
+    "company": "No customer",
+    "mesh": "",
+    "owner": "John Harry",
+    "avatar": "a12",
+    "date": "9 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1003.svg",
+    "nodes": [
+      {
+        "id": "t1",
+        "kind": "Text",
+        "x": 0,
+        "y": -80,
+        "w": 600,
+        "h": 42,
+        "text": "Feature requests from Q3 calls",
+        "size": 30,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "s0",
+        "kind": "Sticky note",
+        "x": 0,
+        "y": 0,
+        "w": 180,
+        "h": 140,
+        "text": "Bulk edit for renewals",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "s1",
+        "kind": "Sticky note",
+        "x": 210,
+        "y": 0,
+        "w": 180,
+        "h": 140,
+        "text": "Slack alerts for overdue invoices",
+        "color": "rgb(251, 207, 232)",
+        "size": 16
+      },
+      {
+        "id": "s2",
+        "kind": "Sticky note",
+        "x": 420,
+        "y": 0,
+        "w": 180,
+        "h": 140,
+        "text": "Usage report per seat",
+        "color": "rgb(186, 230, 253)",
+        "size": 16
+      },
+      {
+        "id": "s3",
+        "kind": "Sticky note",
+        "x": 0,
+        "y": 190,
+        "w": 180,
+        "h": 140,
+        "text": "SAML for the Starter plan",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "s4",
+        "kind": "Sticky note",
+        "x": 210,
+        "y": 190,
+        "w": 180,
+        "h": 140,
+        "text": "CSV export of contacts",
+        "color": "rgb(217, 249, 157)",
+        "size": 16
+      },
+      {
+        "id": "s5",
+        "kind": "Sticky note",
+        "x": 420,
+        "y": 190,
+        "w": 180,
+        "h": 140,
+        "text": "Two-step approvals",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      }
+    ],
+    "lines": [],
+    "viewBox": "-60 -140 720 530",
+    "initial": [
+      1,
+      313,
+      236
+    ]
+  },
+  {
+    "id": "WB-1015",
+    "name": "Matrix Networks customer journey",
+    "company": "Matrix Networks",
+    "mesh": "g4",
+    "owner": "Jane Moore",
+    "avatar": "a03",
+    "date": "10 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1015.svg",
+    "nodes": [
+      {
+        "id": "wb-1015-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Discover"
+      },
+      {
+        "id": "wb-1015-f5",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Buy"
+      },
+      {
+        "id": "wb-1015-f8",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Start"
+      },
+      {
+        "id": "wb-1015-fb",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Use"
+      },
+      {
+        "id": "wb-1015-fe",
+        "kind": "Section",
+        "x": 1072,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Renew"
+      },
+      {
+        "id": "wb-1015-fl",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Fix first"
+      },
+      {
+        "id": "wb-1015-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Matrix Networks · Customer journey map",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1015-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. Walk the stages left to right\n2. Add what the customer does, feels and needs\n3. Red stickies are pain points to fix",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Finds us through a referral",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-s4",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Needs: proof it works",
+        "color": "rgb(191, 219, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-s6",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Trial and pricing call",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-s7",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Pain: slow legal review",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-s9",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Kickoff and import",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-sa",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Pain: data import retries",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-sc",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Daily use by the team",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-sd",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Needs: admin training",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-sf",
+        "kind": "Sticky note",
+        "x": 1096,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Matrix Networks reviews value",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-sg",
+        "kind": "Sticky note",
+        "x": 1096,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Needs: usage report",
+        "color": "rgb(167, 243, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-sm",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Make import one step",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1015-sn",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Send usage reports monthly",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      }
+    ],
+    "lines": [
+      {
+        "id": "conn-0",
+        "d": "M228 186 L268 186",
+        "arrow": "M268 186 L256 192 L256 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-1",
+        "d": "M496 186 L536 186",
+        "arrow": "M536 186 L524 192 L524 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-2",
+        "d": "M764 186 L804 186",
+        "arrow": "M804 186 L792 192 L792 180 Z",
+        "dashed": false
+      },
+      {
+        "id": "conn-3",
+        "d": "M1032 186 L1072 186",
+        "arrow": "M1072 186 L1060 192 L1060 180 Z",
+        "dashed": false
+      }
+    ],
+    "viewBox": "-400 -170 1760 894",
+    "initial": [
+      0.65,
+      301,
+      180.95
+    ]
+  },
+  {
+    "id": "WB-1016",
+    "name": "Q3 win/loss review",
+    "company": "No customer",
+    "mesh": "",
+    "owner": "Veronica Han",
+    "avatar": "a08",
+    "date": "14 days ago",
+    "preview": "/sites/accordee/whiteboards/WB-1016.svg",
+    "nodes": [
+      {
+        "id": "wb-1016-f2",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 612,
+        "h": 220,
+        "text": "Why we won"
+      },
+      {
+        "id": "wb-1016-f6",
+        "kind": "Section",
+        "x": 652,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Why we lost"
+      },
+      {
+        "id": "wb-1016-f9",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Patterns"
+      },
+      {
+        "id": "wb-1016-fc",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Changes to make"
+      },
+      {
+        "id": "wb-1016-t0",
+        "kind": "Text",
+        "x": 0,
+        "y": -110,
+        "w": 900,
+        "h": 45,
+        "text": "Win/loss analysis",
+        "size": 32,
+        "ink": "rgb(9, 9, 11)"
+      },
+      {
+        "id": "wb-1016-s1",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board\n1. One sticky per reason, from the buyer's words\n2. Group the same reasons together\n3. Pick two things to change next quarter",
+        "color": "rgb(255, 255, 255)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-s3",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Fast rollout",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-s4",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "AI summaries",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-s5",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Responsive team",
+        "color": "rgb(187, 247, 208)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-s7",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Price for small teams",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-s8",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Missing an integration",
+        "color": "rgb(254, 202, 202)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-sa",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "We win when IT joins early",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-sb",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "We lose without a champion",
+        "color": "rgb(221, 214, 254)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-sd",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Starter price for 5 seats",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      },
+      {
+        "id": "wb-1016-se",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Bring IT into call two",
+        "color": "rgb(253, 240, 166)",
+        "size": 16
+      }
+    ],
+    "lines": [],
+    "viewBox": "-400 -170 1532 742",
+    "initial": [
+      0.754957,
+      336.686,
+      209.254
+    ]
+  }
+]

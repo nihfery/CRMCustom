@@ -1,0 +1,3709 @@
+[
+  {
+    "id": "account-plan",
+    "title": "Account plan",
+    "description": "Goals, people, risks and next steps for one account.",
+    "category": "Sales",
+    "preview": "/sites/accordee/whiteboards/template-account-plan.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 372,
+        "text": "Overview"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Goals"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Risks"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 612,
+        "h": 220,
+        "text": "People"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 652,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Next steps"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Account plan",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 240,
+        "text": "How to use this board 1. Fill in the overview from the CRM 2. Agree 2 or 3 goals with the account team 3. Name every risk with an owner 4. Turn next steps into tasks (select a sticky, then Task)",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Current plan and seats",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Annual value today",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Renewal date",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Grow the customer to the next plan",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Roll out to a second team",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Budget review next quarter",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Low use in one team",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Champion: name and role",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Economic buyer: name and role",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Who else signs off?",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-17",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Book a review with the champion",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-18",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Send the expansion proposal",
+        "size": 16,
+        "color": "#fdf0a6"
+      }
+    ],
+    "viewBox": "-400 -170 1800 894"
+  },
+  {
+    "id": "stakeholder-map",
+    "title": "Stakeholder map",
+    "description": "Who decides, who influences and where each person stands.",
+    "category": "Sales",
+    "preview": "/sites/accordee/whiteboards/template-stakeholder-map.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Sticky note",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "High influence · supports us",
+        "size": 15,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-1",
+        "kind": "Sticky note",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "High influence · unsure or against",
+        "size": 15,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-2",
+        "kind": "Sticky note",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Lower influence · supports us",
+        "size": 15,
+        "color": "#a7f3d0"
+      },
+      {
+        "id": "item-3",
+        "kind": "Sticky note",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Lower influence · unsure",
+        "size": 15,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 0,
+        "y": 584,
+        "w": 804,
+        "h": 220,
+        "text": "Actions"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Stakeholder map",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Put each person in a box by influence and support 2. Green = for us, yellow = unsure, red = against 3. Plan one action for everyone in the top row",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Champion: name and role",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Economic buyer: name and role",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Head of IT: security review",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Team lead using it daily",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Finance: wants yearly billing",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 640,
+        "w": 180,
+        "h": 140,
+        "text": "Meet Economic buyer: name and role with the champion",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 640,
+        "w": 180,
+        "h": 140,
+        "text": "Send the security pack",
+        "size": 16,
+        "color": "#bfdbfe"
+      }
+    ],
+    "viewBox": "-400 -170 1360 1034"
+  },
+  {
+    "id": "mutual-action-plan",
+    "title": "Mutual action plan",
+    "description": "The steps both sides agree on, from first call to signature.",
+    "category": "Sales",
+    "preview": "/sites/accordee/whiteboards/template-mutual-action-plan.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Evaluate"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Validate"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Agree"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Sign"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Owners"
+      },
+      {
+        "id": "item-5",
+        "kind": "Section",
+        "x": 460,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Open questions"
+      },
+      {
+        "id": "item-6",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Mutual action plan",
+        "size": 32
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Build it with the buyer, not for them 2. Every step gets an owner and a date 3. Share the board link after each call",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Demo for the team",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Trial with 5 users",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Security review",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Reference call",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Pricing and terms",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Legal review",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Signature: Economic buyer: name and role",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Kickoff booked",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Our side: You",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-17",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Their side: the champion",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-18",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "SSO on day one?",
+        "size": 16,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-19",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Invoice in EUR?",
+        "size": 16,
+        "color": "#fed7aa"
+      }
+    ],
+    "viewBox": "-400 -170 1492 894"
+  },
+  {
+    "id": "deal-review",
+    "title": "Deal review",
+    "description": "A clear look at one deal: why they buy, who decides, what blocks it.",
+    "category": "Sales",
+    "preview": "/sites/accordee/whiteboards/template-deal-review.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Why they buy"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Decision"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Competition"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Risks"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 228,
+        "h": 220,
+        "text": "Next step"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Deal review",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. One sticky per fact, not opinions 2. Red stickies are what could lose the deal 3. Finish with the one next step that moves it",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Manual renewals cost 2 days a month",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "New VP wants one CRM",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Economic buyer: name and role",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Decides by end of month",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Trialling one other tool",
+        "size": 16,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Spreadsheets today",
+        "size": 16,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "No budget signed off",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Champion on leave in two weeks",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Call with the champion to agree the plan",
+        "size": 16,
+        "color": "#fdf0a6"
+      }
+    ],
+    "viewBox": "-400 -170 1800 742"
+  },
+  {
+    "id": "pipeline-review",
+    "title": "Pipeline review",
+    "description": "Deals by stage for a weekly team review.",
+    "category": "Sales",
+    "preview": "/sites/accordee/whiteboards/template-pipeline-review.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "New"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 220,
+        "text": "Qualified"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 220,
+        "text": "Proposal"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 220,
+        "text": "Closing"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Stalled"
+      },
+      {
+        "id": "item-5",
+        "kind": "Section",
+        "x": 460,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "This week"
+      },
+      {
+        "id": "item-6",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Pipeline review",
+        "size": 32
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. One sticky per deal: company, value, close date 2. Move stickies as deals change stage 3. Mark stalled deals red and agree an action",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Vertex Systems · $12k · Dec",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Apex Dynamics · $8k · Jan",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Fusion Networks · $24k · Dec",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Hyperion Labs · $40k · Nov",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Catalyst · $18k · this week",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Nimbus · no reply in 3 weeks",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Push Hyperion to legal",
+        "size": 16,
+        "color": "#a7f3d0"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Drop or revive Nimbus",
+        "size": 16,
+        "color": "#a7f3d0"
+      }
+    ],
+    "viewBox": "-400 -170 1492 894"
+  },
+  {
+    "id": "territory-plan",
+    "title": "Territory plan",
+    "description": "Where to focus: segments, top accounts and the plan for each.",
+    "category": "Sales",
+    "preview": "/sites/accordee/whiteboards/template-territory-plan.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Segments"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 612,
+        "h": 220,
+        "text": "Top accounts"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Plays"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Targets"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 920,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Help needed"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Territory plan",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. List your segments by size and fit 2. Pick 5 to 10 accounts to go after first 3. Give each one a play and a date",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Mid-size software, 50–500 people",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Agencies with client billing",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Synergy Tech",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Cortex Technologies",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Elevate Digital",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Event invite in March",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Partner intro via the agency",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "$250k new business",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "12 new logos",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Case study in software",
+        "size": 16,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-17",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Budget for one event",
+        "size": 16,
+        "color": "#fed7aa"
+      }
+    ],
+    "viewBox": "-400 -170 1800 742"
+  },
+  {
+    "id": "competitive-battlecard",
+    "title": "Competitive battlecard",
+    "description": "How you win against one competitor, on one page.",
+    "category": "Sales",
+    "preview": "/sites/accordee/whiteboards/template-competitive-battlecard.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Where we win"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Where they win"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "What buyers say"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "How we answer"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 920,
+        "y": 292,
+        "w": 228,
+        "h": 220,
+        "text": "Proof"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Competitive battlecard",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Name the competitor in the title 2. Write what buyers say, in their words 3. Keep answers short enough to say on a call",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Faster setup: days, not months",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "AI that works on your records",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Bigger app marketplace",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Known brand",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "“They're the safe choice”",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "“Their price is lower”",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Show the 2-week rollout",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Compare total cost over 3 years",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Case study: switched in 10 days",
+        "size": 16,
+        "color": "#ddd6fe"
+      }
+    ],
+    "viewBox": "-400 -170 1608 742"
+  },
+  {
+    "id": "win-loss-analysis",
+    "title": "Win/loss analysis",
+    "description": "What the last quarter's won and lost deals have in common.",
+    "category": "Sales",
+    "preview": "/sites/accordee/whiteboards/template-win-loss-analysis.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 612,
+        "h": 220,
+        "text": "Why we won"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 652,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Why we lost"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Patterns"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Changes to make"
+      },
+      {
+        "id": "item-4",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Win/loss analysis",
+        "size": 32
+      },
+      {
+        "id": "item-5",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. One sticky per reason, from the buyer's words 2. Group the same reasons together 3. Pick two things to change next quarter",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Fast rollout",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "AI summaries",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Responsive team",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Price for small teams",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Missing an integration",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "We win when IT joins early",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "We lose without a champion",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Starter price for 5 seats",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Bring IT into call two",
+        "size": 16,
+        "color": "#fdf0a6"
+      }
+    ],
+    "viewBox": "-400 -170 1532 742"
+  },
+  {
+    "id": "customer-journey-map",
+    "title": "Customer journey map",
+    "description": "Every stage from first contact to renewal, with what goes wrong.",
+    "category": "Customers and success",
+    "preview": "/sites/accordee/whiteboards/template-customer-journey-map.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Discover"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Buy"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Start"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Use"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 1072,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Renew"
+      },
+      {
+        "id": "item-5",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Fix first"
+      },
+      {
+        "id": "item-6",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Customer journey map",
+        "size": 32
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Walk the stages left to right 2. Add what the customer does, feels and needs 3. Red stickies are pain points to fix",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Finds us through a referral",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Needs: proof it works",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Trial and pricing call",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Pain: slow legal review",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Kickoff and import",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Pain: data import retries",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Daily use by the team",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Needs: admin training",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 1096,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "The customer reviews value",
+        "size": 16,
+        "color": "#a7f3d0"
+      },
+      {
+        "id": "item-17",
+        "kind": "Sticky note",
+        "x": 1096,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Needs: usage report",
+        "size": 16,
+        "color": "#a7f3d0"
+      },
+      {
+        "id": "item-18",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Make import one step",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-19",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Send usage reports monthly",
+        "size": 16,
+        "color": "#fecaca"
+      }
+    ],
+    "viewBox": "-400 -170 1760 894"
+  },
+  {
+    "id": "onboarding-plan",
+    "title": "Onboarding plan",
+    "description": "Week-by-week plan to get a new customer live and using it.",
+    "category": "Customers and success",
+    "preview": "/sites/accordee/whiteboards/template-onboarding-plan.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Week 1 · Set up"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Week 2 · Data"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Week 3 · Train"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Week 4 · Live"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Owners"
+      },
+      {
+        "id": "item-5",
+        "kind": "Section",
+        "x": 460,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Success looks like"
+      },
+      {
+        "id": "item-6",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Onboarding plan",
+        "size": 32
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Agree the go-live date first 2. Each week ends with one clear result 3. Tick off stickies as you go, or turn them into tasks",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Kickoff call",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "SSO and users",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Import customers",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Connect email",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Admin training",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Team session",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Go live",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "First check-in",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Us: You",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-17",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "The customer: the champion",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-18",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "80% of the team active by day 30",
+        "size": 16,
+        "color": "#a7f3d0"
+      },
+      {
+        "id": "item-19",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Renewals tracked in the CRM",
+        "size": 16,
+        "color": "#a7f3d0"
+      }
+    ],
+    "viewBox": "-400 -170 1492 894"
+  },
+  {
+    "id": "kickoff-meeting-board",
+    "title": "Kickoff meeting board",
+    "description": "Agenda, goals, team and next steps for the first meeting.",
+    "category": "Customers and success",
+    "preview": "/sites/accordee/whiteboards/template-kickoff-meeting-board.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 372,
+        "text": "Agenda"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "The customer goals"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 612,
+        "h": 220,
+        "text": "Team"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 652,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Next steps"
+      },
+      {
+        "id": "item-4",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Kickoff meeting board",
+        "size": 32
+      },
+      {
+        "id": "item-5",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Share your screen and fill it in on the call 2. Write the customer's goals in their words 3. End with dates for every next step",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Introductions · 5 min",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Goals · 15 min",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Plan · 20 min",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Next steps · 5 min",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Renewals in one place",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Less time on reports",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Champion: name and role",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Economic buyer: name and role",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Us: You",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Send the onboarding plan",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Book admin training",
+        "size": 16,
+        "color": "#fdf0a6"
+      }
+    ],
+    "viewBox": "-400 -170 1532 894"
+  },
+  {
+    "id": "quarterly-business-review",
+    "title": "Quarterly business review",
+    "description": "Results, value, feedback and the plan for next quarter.",
+    "category": "Customers and success",
+    "preview": "/sites/accordee/whiteboards/template-quarterly-business-review.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Last quarter"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Results"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Their feedback"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Next quarter"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Commercial"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Quarterly business review",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Lead with their results, not your features 2. Bring two numbers they care about 3. Agree the next quarter's goals before you leave",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Goals we set",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "What we delivered",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Renewals tracked: 100%",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Hours saved a week: 6",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Love the AI summaries",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Want better reports",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Roll out to support",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Monthly usage report",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Current plan and seats",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Renewal date",
+        "size": 16,
+        "color": "#e5e5e5"
+      }
+    ],
+    "viewBox": "-400 -170 1800 742"
+  },
+  {
+    "id": "renewal-plan",
+    "title": "Renewal plan",
+    "description": "Everything you need to renew on time, and grow if you can.",
+    "category": "Customers and success",
+    "preview": "/sites/accordee/whiteboards/template-renewal-plan.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "90 days out"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "60 days out"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "30 days out"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 804,
+        "y": 0,
+        "w": 228,
+        "h": 372,
+        "text": "Renewed"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 0,
+        "y": 444,
+        "w": 612,
+        "h": 220,
+        "text": "Today"
+      },
+      {
+        "id": "item-5",
+        "kind": "Section",
+        "x": 652,
+        "y": 444,
+        "w": 420,
+        "h": 220,
+        "text": "Risks"
+      },
+      {
+        "id": "item-6",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Renewal plan",
+        "size": 32
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Start 90 days out 2. Check health and usage before you talk price 3. Every risk gets an action and a date",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Health check",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Usage report",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Value review call",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Proposal drafted",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Send renewal order",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Legal and finance",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Signed",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 828,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Plan for next year",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Current plan and seats",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-17",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Annual value today",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-18",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Renewal date",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-19",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "Budget review",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-20",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 500,
+        "w": 180,
+        "h": 140,
+        "text": "New decision maker",
+        "size": 16,
+        "color": "#fecaca"
+      }
+    ],
+    "viewBox": "-400 -170 1532 894"
+  },
+  {
+    "id": "churn-risk-review",
+    "title": "Churn risk review",
+    "description": "Warning signs, causes and a save plan for an at-risk customer.",
+    "category": "Customers and success",
+    "preview": "/sites/accordee/whiteboards/template-churn-risk-review.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 612,
+        "h": 220,
+        "text": "Warning signs"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 652,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Causes"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 612,
+        "h": 220,
+        "text": "Save plan"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 652,
+        "y": 292,
+        "w": 228,
+        "h": 220,
+        "text": "Owner and date"
+      },
+      {
+        "id": "item-4",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Churn risk review",
+        "size": 32
+      },
+      {
+        "id": "item-5",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. List the signs, then the causes behind them 2. Pick the one cause you can fix fastest 3. Agree who calls the customer, and when",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Logins down 40%",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Invoice 30 days late",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Champion left",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Never finished onboarding",
+        "size": 16,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 868,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Budget moved",
+        "size": 16,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Call the champion this week",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Free admin session",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Offer a smaller plan",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "You · by Friday",
+        "size": 16,
+        "color": "#e5e5e5"
+      }
+    ],
+    "viewBox": "-400 -170 1532 742"
+  },
+  {
+    "id": "expansion-and-upsell-map",
+    "title": "Expansion and upsell map",
+    "description": "Where else a customer could use you, and how to get there.",
+    "category": "Customers and success",
+    "preview": "/sites/accordee/whiteboards/template-expansion-and-upsell-map.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Using it today"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Could use it"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Upsell"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Size"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Sponsors"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Expansion and upsell map",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Map teams that use it today and teams that could 2. Size each opportunity 3. Find a sponsor in each new team",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Sales · 12 seats",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Customer success · 6 seats",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Support · 14 seats",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Finance · 4 seats",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Move to the next plan",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "AI add-on",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Annual value today",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "+$18k a year if support joins",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Champion: name and role",
+        "size": 16,
+        "color": "#a7f3d0"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Head of support: to find",
+        "size": 16,
+        "color": "#a7f3d0"
+      }
+    ],
+    "viewBox": "-400 -170 1800 742"
+  },
+  {
+    "id": "sales-to-success-handoff",
+    "title": "Sales-to-success handoff",
+    "description": "What sales promised and what success needs to know.",
+    "category": "Customers and success",
+    "preview": "/sites/accordee/whiteboards/template-sales-to-success-handoff.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Why they bought"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "What we promised"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Questions from success"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "People"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Deal"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Sales-to-success handoff",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Sales fills in the left, success asks questions on the right 2. Write down every promise made in the deal 3. Agree the kickoff date",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "One place for renewals",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "AI summaries for the team",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Live in 4 weeks",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Help with the import",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Who is the admin?",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Any custom fields?",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Champion: name and role",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Economic buyer: name and role",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Current plan and seats",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Annual value today",
+        "size": 16,
+        "color": "#e5e5e5"
+      }
+    ],
+    "viewBox": "-400 -170 1800 742"
+  },
+  {
+    "id": "ideal-customer-profile",
+    "title": "Ideal customer profile",
+    "description": "Who your best customers are and how to spot more of them.",
+    "category": "Strategy",
+    "preview": "/sites/accordee/whiteboards/template-ideal-customer-profile.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Company"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Problems"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 920,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Buying signals"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Who buys"
+      },
+      {
+        "id": "item-4",
+        "kind": "Section",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Not a fit"
+      },
+      {
+        "id": "item-5",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Ideal customer profile",
+        "size": 32
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Start from your 10 best customers 2. Write what they have in common 3. Add the signals that show a company is a fit",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Software, 50–500 people",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Sells to other businesses",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Renewals in spreadsheets",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "No view of account health",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 944,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Hiring a RevOps lead",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 1136,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Just raised a round",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "VP Sales or Head of CS",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-14",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Finance signs off",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-15",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Under 10 people",
+        "size": 16,
+        "color": "#e5e5e5"
+      },
+      {
+        "id": "item-16",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Selling to consumers",
+        "size": 16,
+        "color": "#e5e5e5"
+      }
+    ],
+    "viewBox": "-400 -170 1800 742"
+  },
+  {
+    "id": "buyer-personas",
+    "title": "Buyer personas",
+    "description": "The people you sell to: goals, worries and what they need to hear.",
+    "category": "Strategy",
+    "preview": "/sites/accordee/whiteboards/template-buyer-personas.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 228,
+        "h": 524,
+        "text": "VP Sales"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 268,
+        "y": 0,
+        "w": 228,
+        "h": 524,
+        "text": "Head of customer success"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 536,
+        "y": 0,
+        "w": 228,
+        "h": 524,
+        "text": "Finance lead"
+      },
+      {
+        "id": "item-3",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Buyer personas",
+        "size": 32
+      },
+      {
+        "id": "item-4",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. One section per persona 2. Use quotes from real calls 3. End each with the message that works for them",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-5",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Goal: hit the number",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Worry: forecast surprises",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 360,
+        "w": 180,
+        "h": 140,
+        "text": "Hear: “See every deal in one place”",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Goal: renew and grow",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Worry: silent churn",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 292,
+        "y": 360,
+        "w": 180,
+        "h": 140,
+        "text": "Hear: “Know who's at risk early”",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Goal: predictable revenue",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 208,
+        "w": 180,
+        "h": 140,
+        "text": "Worry: messy invoices",
+        "size": 16,
+        "color": "#ddd6fe"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 560,
+        "y": 360,
+        "w": 180,
+        "h": 140,
+        "text": "Hear: “Billing and contracts that match”",
+        "size": 16,
+        "color": "#ddd6fe"
+      }
+    ],
+    "viewBox": "-400 -170 1360 754"
+  },
+  {
+    "id": "swot-analysis",
+    "title": "SWOT analysis",
+    "description": "Strengths, weaknesses, opportunities and threats.",
+    "category": "Strategy",
+    "preview": "/sites/accordee/whiteboards/template-swot-analysis.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Sticky note",
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Strengths",
+        "size": 15,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-1",
+        "kind": "Sticky note",
+        "x": 460,
+        "y": 0,
+        "w": 420,
+        "h": 220,
+        "text": "Weaknesses",
+        "size": 15,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-2",
+        "kind": "Sticky note",
+        "x": 0,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Opportunities",
+        "size": 15,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-3",
+        "kind": "Sticky note",
+        "x": 460,
+        "y": 292,
+        "w": 420,
+        "h": 220,
+        "text": "Threats",
+        "size": 15,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-4",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "SWOT analysis",
+        "size": 32
+      },
+      {
+        "id": "item-5",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. Inside: strengths and weaknesses 2. Outside: opportunities and threats 3. Finish with two actions",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Fast to set up",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Loved by users",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Few integrations",
+        "size": 16,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Small team",
+        "size": 16,
+        "color": "#fed7aa"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "New market: agencies",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "AI features",
+        "size": 16,
+        "color": "#bfdbfe"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 484,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Bigger competitors",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Budget cuts",
+        "size": 16,
+        "color": "#fecaca"
+      }
+    ],
+    "viewBox": "-400 -170 1360 742"
+  },
+  {
+    "id": "product-feedback-board",
+    "title": "Product feedback board",
+    "description": "Customer requests, grouped and ranked for the product team.",
+    "category": "Strategy",
+    "preview": "/sites/accordee/whiteboards/template-product-feedback-board.svg",
+    "nodes": [
+      {
+        "id": "item-0",
+        "kind": "Section",
+        "x": 0,
+        "y": 0,
+        "w": 612,
+        "h": 220,
+        "text": "Requests"
+      },
+      {
+        "id": "item-1",
+        "kind": "Section",
+        "x": 652,
+        "y": 0,
+        "w": 228,
+        "h": 220,
+        "text": "Bugs"
+      },
+      {
+        "id": "item-2",
+        "kind": "Section",
+        "x": 0,
+        "y": 292,
+        "w": 612,
+        "h": 220,
+        "text": "Top three"
+      },
+      {
+        "id": "item-3",
+        "kind": "Section",
+        "x": 652,
+        "y": 292,
+        "w": 228,
+        "h": 220,
+        "text": "Not now"
+      },
+      {
+        "id": "item-4",
+        "kind": "Text",
+        "x": 0,
+        "y": -108.304,
+        "w": 750,
+        "h": 44.8,
+        "text": "Product feedback board",
+        "size": 32
+      },
+      {
+        "id": "item-5",
+        "kind": "Sticky note",
+        "x": -340,
+        "y": 0,
+        "w": 300,
+        "h": 196,
+        "text": "How to use this board 1. One request per sticky, with the customer's name 2. Group the same request together 3. Vote with dots, then pick the top three",
+        "size": 16,
+        "color": "#fff"
+      },
+      {
+        "id": "item-6",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "The customer: bulk edit renewals",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-7",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Slack alerts for overdue invoices",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-8",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "CSV export of contacts",
+        "size": 16,
+        "color": "#fdf0a6"
+      },
+      {
+        "id": "item-9",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 56,
+        "w": 180,
+        "h": 140,
+        "text": "Import fails on large files",
+        "size": 16,
+        "color": "#fecaca"
+      },
+      {
+        "id": "item-10",
+        "kind": "Sticky note",
+        "x": 24,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Bulk edit",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-11",
+        "kind": "Sticky note",
+        "x": 216,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Slack alerts",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-12",
+        "kind": "Sticky note",
+        "x": 408,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Faster import",
+        "size": 16,
+        "color": "#bbf7d0"
+      },
+      {
+        "id": "item-13",
+        "kind": "Sticky note",
+        "x": 676,
+        "y": 348,
+        "w": 180,
+        "h": 140,
+        "text": "Custom themes",
+        "size": 16,
+        "color": "#e5e5e5"
+      }
+    ],
+    "viewBox": "-400 -170 1360 742"
+  }
+]

@@ -1,0 +1,4841 @@
+{
+  "folders": {
+    "All": [
+      "TH-0002",
+      "TH-0067",
+      "TH-0042",
+      "TH-0051",
+      "TH-0004",
+      "TH-0050",
+      "TH-0007",
+      "TH-0044",
+      "TH-0030",
+      "TH-0015",
+      "TH-0062",
+      "TH-0033",
+      "TH-0014",
+      "TH-0016",
+      "TH-0040",
+      "TH-0005",
+      "TH-0011",
+      "TH-0048",
+      "TH-0029",
+      "TH-0036",
+      "TH-0017",
+      "TH-0026",
+      "TH-0035",
+      "TH-0009",
+      "TH-0063",
+      "TH-0039",
+      "TH-0025",
+      "TH-0056",
+      "TH-0031",
+      "TH-0018",
+      "TH-0003",
+      "TH-0023",
+      "TH-0037",
+      "TH-0059",
+      "TH-0020",
+      "TH-0061",
+      "TH-0027",
+      "TH-0013",
+      "TH-0041",
+      "TH-0024",
+      "TH-0065",
+      "TH-0028",
+      "TH-0034",
+      "TH-0008",
+      "TH-0053",
+      "TH-0068",
+      "TH-0057",
+      "TH-0022",
+      "TH-0001",
+      "TH-0043",
+      "TH-0019",
+      "TH-0047",
+      "TH-0021",
+      "TH-0032",
+      "TH-0038",
+      "TH-0058",
+      "TH-0066",
+      "TH-0052",
+      "TH-0006",
+      "TH-0054",
+      "TH-0010",
+      "TH-0045",
+      "TH-0064",
+      "TH-0055",
+      "TH-0046",
+      "TH-0049",
+      "TH-0012",
+      "TH-0060"
+    ]
+  },
+  "rows": [
+    {
+      "id": "TH-0002",
+      "group": "Today",
+      "sender": "Veronica Han",
+      "time": "5:00 AM",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Heritage Manufacturing",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Heritage Manufacturing",
+          "url": "/customers/1",
+          "title": "Customer · Heritage Manufacturing"
+        },
+        {
+          "text": "CT-1002",
+          "url": "/contracts/CT-1002",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Heritage Manufacturing",
+          "url": "/customers/1",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "8:41 AM",
+          "group": "Yesterday",
+          "avatar": "avatar-17",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "1:18 PM",
+          "group": "Yesterday",
+          "avatar": "avatar-03",
+          "body": "Of course, Veronica. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "5:00 AM",
+          "group": "Today",
+          "avatar": "avatar-17",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Veronica (Founder & CEO at Heritage Manufacturing) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@heritage.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0067",
+      "group": "Yesterday",
+      "sender": "Veronica Han",
+      "time": "Yesterday",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Formosa Semiconductors",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Formosa Semiconductors",
+          "url": "/customers/49",
+          "title": "Customer · Formosa Semiconductors"
+        },
+        {
+          "text": "CT-1064",
+          "url": "/contracts/CT-1064",
+          "title": "Enterprise plan subscription · active"
+        },
+        {
+          "text": "Open Formosa Semiconductors",
+          "url": "/customers/49",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "11:09 PM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-17",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "3:38 AM",
+          "group": "Yesterday",
+          "avatar": "avatar-03",
+          "body": "Of course, Veronica. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "9:11 PM",
+          "group": "Yesterday",
+          "avatar": "avatar-17",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Veronica (Founder & CEO at Formosa Semiconductors) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@heritage.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0042",
+      "group": "Yesterday",
+      "sender": "Sarah Silva",
+      "time": "Yesterday",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Alpine Secure",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-08",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Alpine Secure",
+          "url": "/customers/30",
+          "title": "Customer · Alpine Secure"
+        },
+        {
+          "text": "CT-1040",
+          "url": "/contracts/CT-1040",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Alpine Secure",
+          "url": "/customers/30",
+          "title": ""
+        },
+        {
+          "text": "Email Sarah directly",
+          "url": "mailto:sarah.silva@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Sarah Silva",
+          "addr": "",
+          "to": "",
+          "date": "7:42 PM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-08",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "12:37 AM",
+          "group": "Yesterday",
+          "avatar": "avatar-08",
+          "body": "Of course, Sarah. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": [
+            "Data-export-Oct.zip"
+          ]
+        },
+        {
+          "sender": "Sarah Silva",
+          "addr": "",
+          "to": "",
+          "date": "6:26 PM",
+          "group": "Yesterday",
+          "avatar": "avatar-08",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Sarah (Procurement Lead at Alpine Secure) by email, and stay on the customer's timeline.",
+      "address": "mailto:sarah.silva@summit.com",
+      "detailTitle": "Chat with Sarah Silva"
+    },
+    {
+      "id": "TH-0051",
+      "group": "Yesterday",
+      "sender": "Priya Lindqvist",
+      "time": "Yesterday",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Bosphorus Systems",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Bosphorus Systems",
+          "url": "/customers/38",
+          "title": "Customer · Bosphorus Systems"
+        },
+        {
+          "text": "CT-1048",
+          "url": "/contracts/CT-1048",
+          "title": "Enterprise plan subscription · active"
+        },
+        {
+          "text": "Open Bosphorus Systems",
+          "url": "/customers/38",
+          "title": ""
+        },
+        {
+          "text": "Email Priya directly",
+          "url": "mailto:priya.lindqvist@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Priya Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "9:36 PM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-12",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "12:42 AM",
+          "group": "Yesterday",
+          "avatar": "avatar-08",
+          "body": "Of course, Priya. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Priya Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "11:20 AM",
+          "group": "Yesterday",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Priya (VP of Sales at Bosphorus Systems) by email, and stay on the customer's timeline.",
+      "address": "mailto:priya.lindqvist@summit.com",
+      "detailTitle": "Chat with Priya Lindqvist"
+    },
+    {
+      "id": "TH-0004",
+      "group": "Yesterday",
+      "sender": "John Harry",
+      "time": "Yesterday",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Summit Software Systems",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Summit Software Systems",
+          "url": "/customers/2",
+          "title": "Customer · Summit Software Systems"
+        },
+        {
+          "text": "CT-1003",
+          "url": "/contracts/CT-1003",
+          "title": "Starter plan subscription · active"
+        },
+        {
+          "text": "Open Summit Software Systems",
+          "url": "/customers/2",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "12:30 AM",
+          "group": "Sun, Oct 25",
+          "avatar": "avatar-12",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "9:49 AM",
+          "group": "Sun, Oct 25",
+          "avatar": "avatar-08",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:02 AM",
+          "group": "Yesterday",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at Summit Software Systems) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@summit.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0050",
+      "group": "Yesterday",
+      "sender": "Veronica Han",
+      "time": "Yesterday",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Cumbre Digital",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Cumbre Digital",
+          "url": "/customers/37",
+          "title": "Customer · Cumbre Digital"
+        },
+        {
+          "text": "CT-1047",
+          "url": "/contracts/CT-1047",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Cumbre Digital",
+          "url": "/customers/37",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "6:01 PM",
+          "group": "Sun, Oct 25",
+          "avatar": "avatar-17",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "3:55 AM",
+          "group": "Yesterday",
+          "avatar": "avatar-03",
+          "body": "Of course, Veronica. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "5:58 AM",
+          "group": "Yesterday",
+          "avatar": "avatar-17",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Veronica (Founder & CEO at Cumbre Digital) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@heritage.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0007",
+      "group": "This week",
+      "sender": "Oliver Okafor",
+      "time": "Sun",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "NexGen Solutions",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-06",
+      "mesh": "mesh-g6",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "NexGen Solutions",
+          "url": "/customers/4",
+          "title": "Customer · NexGen Solutions"
+        },
+        {
+          "text": "CT-1006",
+          "url": "/contracts/CT-1006",
+          "title": "Enterprise plan subscription · active"
+        },
+        {
+          "text": "Open NexGen Solutions",
+          "url": "/customers/4",
+          "title": ""
+        },
+        {
+          "text": "Email Oliver directly",
+          "url": "mailto:oliver.okafor@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Oliver Okafor",
+          "addr": "",
+          "to": "",
+          "date": "3:27 AM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-06",
+          "body": "Hi Lily, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "11:50 PM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-17",
+          "body": "Of course, Oliver. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Oliver Okafor",
+          "addr": "",
+          "to": "",
+          "date": "9:54 AM",
+          "group": "Sun, Oct 25",
+          "avatar": "avatar-06",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Oliver (IT Lead at NexGen Solutions) by email, and stay on the customer's timeline.",
+      "address": "mailto:oliver.okafor@summit.com",
+      "detailTitle": "Chat with Oliver Okafor"
+    },
+    {
+      "id": "TH-0044",
+      "group": "This week",
+      "sender": "John Harry",
+      "time": "Sun",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Savanna Payments",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Savanna Payments",
+          "url": "/customers/32",
+          "title": "Customer · Savanna Payments"
+        },
+        {
+          "text": "CT-1042",
+          "url": "/contracts/CT-1042",
+          "title": "Starter plan subscription · active"
+        },
+        {
+          "text": "Open Savanna Payments",
+          "url": "/customers/32",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "2:46 AM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-12",
+          "body": "Hi Lily, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "11:10 AM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-17",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "9:19 AM",
+          "group": "Sun, Oct 25",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at Savanna Payments) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@summit.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0030",
+      "group": "This week",
+      "sender": "Veronica Han",
+      "time": "Sun",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "TerraTech Innovations",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "TerraTech Innovations",
+          "url": "/customers/20",
+          "title": "Customer · TerraTech Innovations"
+        },
+        {
+          "text": "CT-1028",
+          "url": "/contracts/CT-1028",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open TerraTech Innovations",
+          "url": "/customers/20",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "12:01 AM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-17",
+          "body": "Hi Lily, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "1:16 AM",
+          "group": "Sun, Oct 25",
+          "avatar": "avatar-17",
+          "body": "Of course, Veronica. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "8:48 AM",
+          "group": "Sun, Oct 25",
+          "avatar": "avatar-17",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Veronica (Founder & CEO at TerraTech Innovations) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@summit.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0015",
+      "group": "This week",
+      "sender": "John Harry",
+      "time": "Sat",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Pinnacle Software",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g6",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Pinnacle Software",
+          "url": "/customers/10",
+          "title": "Customer · Pinnacle Software"
+        },
+        {
+          "text": "CT-1013",
+          "url": "/contracts/CT-1013",
+          "title": "Starter plan subscription · active"
+        },
+        {
+          "text": "Open Pinnacle Software",
+          "url": "/customers/10",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "7:58 PM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-12",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": [
+            "Data-export-Oct.zip"
+          ]
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "1:12 AM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-08",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "1:13 PM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at Pinnacle Software) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@summit.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0062",
+      "group": "This week",
+      "sender": "Lily Sinh Katty",
+      "time": "Sat",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Inca Data Systems",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-19",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Inca Data Systems",
+          "url": "/customers/45",
+          "title": "Customer · Inca Data Systems"
+        },
+        {
+          "text": "CT-1059",
+          "url": "/contracts/CT-1059",
+          "title": "Starter plan subscription · active"
+        },
+        {
+          "text": "Open Inca Data Systems",
+          "url": "/customers/45",
+          "title": ""
+        },
+        {
+          "text": "Email Lily directly",
+          "url": "mailto:lily.katty@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "6:15 PM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-19",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "12:33 PM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-03",
+          "body": "Of course, Lily. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "4:55 AM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-19",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Lily (Founder & CEO at Inca Data Systems) by email, and stay on the customer's timeline.",
+      "address": "mailto:lily.katty@heritage.com",
+      "detailTitle": "Chat with Lily Sinh Katty"
+    },
+    {
+      "id": "TH-0033",
+      "group": "This week",
+      "sender": "Tomás Whitfield",
+      "time": "Sat",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Celestial Technologies",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-04",
+      "mesh": "mesh-g6",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Celestial Technologies",
+          "url": "/customers/22",
+          "title": "Customer · Celestial Technologies"
+        },
+        {
+          "text": "CT-1030",
+          "url": "/contracts/CT-1030",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Celestial Technologies",
+          "url": "/customers/22",
+          "title": ""
+        },
+        {
+          "text": "Email Tomás directly",
+          "url": "mailto:tomas.whitfield@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Tomás Whitfield",
+          "addr": "",
+          "to": "",
+          "date": "3:39 PM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-04",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "9:06 PM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-08",
+          "body": "Of course, Tomás. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Tomás Whitfield",
+          "addr": "",
+          "to": "",
+          "date": "2:19 AM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-04",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": [
+            "Integration-config.json"
+          ]
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Tomás (VP of Sales at Celestial Technologies) by email, and stay on the customer's timeline.",
+      "address": "mailto:tomas.whitfield@summit.com",
+      "detailTitle": "Chat with Tomás Whitfield"
+    },
+    {
+      "id": "TH-0014",
+      "group": "This week",
+      "sender": "Amara Brennan",
+      "time": "Sat",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Cortex Technologies",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-15",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Cortex Technologies",
+          "url": "/customers/9",
+          "title": "Customer · Cortex Technologies"
+        },
+        {
+          "text": "CT-1012",
+          "url": "/contracts/CT-1012",
+          "title": "Growth plan subscription · expiring"
+        },
+        {
+          "text": "Open Cortex Technologies",
+          "url": "/customers/9",
+          "title": ""
+        },
+        {
+          "text": "Email Amara directly",
+          "url": "mailto:amara.brennan@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Amara Brennan",
+          "addr": "",
+          "to": "",
+          "date": "9:35 PM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-15",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "7:16 PM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-03",
+          "body": "Of course, Amara. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": [
+            "Integration-config.json",
+            "Data-export-Oct.zip"
+          ]
+        },
+        {
+          "sender": "Amara Brennan",
+          "addr": "",
+          "to": "",
+          "date": "1:39 AM",
+          "group": "Sat, Oct 24",
+          "avatar": "avatar-15",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Amara (Finance Manager at Cortex Technologies) by email, and stay on the customer's timeline.",
+      "address": "mailto:amara.brennan@heritage.com",
+      "detailTitle": "Chat with Amara Brennan"
+    },
+    {
+      "id": "TH-0016",
+      "group": "This week",
+      "sender": "Oliver Tanaka",
+      "time": "Fri",
+      "subject": "Invoice INV-00029",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Elevate Digital",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-07",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Elevate Digital",
+          "url": "/customers/11",
+          "title": "Customer · Elevate Digital"
+        },
+        {
+          "text": "INV-00029",
+          "url": "/invoices?open=INV-00029",
+          "title": "Invoice INV-00029 · overdue"
+        },
+        {
+          "text": "Open Elevate Digital",
+          "url": "/customers/11",
+          "title": ""
+        },
+        {
+          "text": "Email Oliver directly",
+          "url": "mailto:oliver.tanaka@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "2:53 AM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-12",
+          "body": "Hi Oliver, a quick reminder that invoice INV-00029 for $3,240 was due on Aug 31, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Oliver Tanaka",
+          "addr": "",
+          "to": "",
+          "date": "7:03 AM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-07",
+          "body": "Thanks John, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:55 PM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-12",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00029. Replies here go to Oliver (IT Lead at Elevate Digital) by email, and stay on the customer's timeline.",
+      "address": "mailto:oliver.tanaka@heritage.com",
+      "detailTitle": "Chat with Oliver Tanaka"
+    },
+    {
+      "id": "TH-0040",
+      "group": "This week",
+      "sender": "Jonas Tanaka",
+      "time": "Fri",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Harbor Logistics",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-21",
+      "mesh": "mesh-g6",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Harbor Logistics",
+          "url": "/customers/28",
+          "title": "Customer · Harbor Logistics"
+        },
+        {
+          "text": "CT-1038",
+          "url": "/contracts/CT-1038",
+          "title": "Enterprise plan subscription · active"
+        },
+        {
+          "text": "Open Harbor Logistics",
+          "url": "/customers/28",
+          "title": ""
+        },
+        {
+          "text": "Email Jonas directly",
+          "url": "mailto:jonas.tanaka@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jonas Tanaka",
+          "addr": "",
+          "to": "",
+          "date": "10:13 AM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-21",
+          "body": "Hi Lily, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "5:41 AM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-17",
+          "body": "Of course, Jonas. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Jonas Tanaka",
+          "addr": "",
+          "to": "",
+          "date": "12:43 PM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-21",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Jonas (Procurement Lead at Harbor Logistics) by email, and stay on the customer's timeline.",
+      "address": "mailto:jonas.tanaka@summit.com",
+      "detailTitle": "Chat with Jonas Tanaka"
+    },
+    {
+      "id": "TH-0005",
+      "group": "This week",
+      "sender": "Sarah Silva",
+      "time": "Fri",
+      "subject": "Invoice INV-00008",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Quantum Innovations",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-08",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Quantum Innovations",
+          "url": "/customers/3",
+          "title": "Customer · Quantum Innovations"
+        },
+        {
+          "text": "INV-00008",
+          "url": "/invoices?open=INV-00008",
+          "title": "Invoice INV-00008 · overdue"
+        },
+        {
+          "text": "Open Quantum Innovations",
+          "url": "/customers/3",
+          "title": ""
+        },
+        {
+          "text": "Email Sarah directly",
+          "url": "mailto:sarah.silva@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "10:47 PM",
+          "group": "Wed, Oct 21",
+          "avatar": "avatar-12",
+          "body": "Hi Sarah, a quick reminder that invoice INV-00008 for $2,130 was due on Jul 31, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Sarah Silva",
+          "addr": "",
+          "to": "",
+          "date": "8:47 PM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-08",
+          "body": "Thanks John, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:02 AM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-12",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00008. Replies here go to Sarah (Procurement Lead at Quantum Innovations) by email, and stay on the customer's timeline.",
+      "address": "mailto:sarah.silva@heritage.com",
+      "detailTitle": "Chat with Sarah Silva"
+    },
+    {
+      "id": "TH-0011",
+      "group": "This week",
+      "sender": "John Harry",
+      "time": "Fri",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Fusion Networks",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Fusion Networks",
+          "url": "/customers/7",
+          "title": "Customer · Fusion Networks"
+        },
+        {
+          "text": "CT-1009",
+          "url": "/contracts/CT-1009",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Fusion Networks",
+          "url": "/customers/7",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "11:40 PM",
+          "group": "Wed, Oct 21",
+          "avatar": "avatar-12",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "3:10 AM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-12",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "1:00 AM",
+          "group": "Fri, Oct 23",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at Fusion Networks) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@heritage.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0048",
+      "group": "This week",
+      "sender": "Daniel Novak",
+      "time": "Thu",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Kiwi Data Works",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-20",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Kiwi Data Works",
+          "url": "/customers/35",
+          "title": "Customer · Kiwi Data Works"
+        },
+        {
+          "text": "CT-1045",
+          "url": "/contracts/CT-1045",
+          "title": "Starter plan subscription · active"
+        },
+        {
+          "text": "Open Kiwi Data Works",
+          "url": "/customers/35",
+          "title": ""
+        },
+        {
+          "text": "Email Daniel directly",
+          "url": "mailto:daniel.novak@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Daniel Novak",
+          "addr": "",
+          "to": "",
+          "date": "12:16 PM",
+          "group": "Wed, Oct 21",
+          "avatar": "avatar-20",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:36 AM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-12",
+          "body": "Of course, Daniel. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Daniel Novak",
+          "addr": "",
+          "to": "",
+          "date": "12:57 PM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-20",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Daniel (IT Lead at Kiwi Data Works) by email, and stay on the customer's timeline.",
+      "address": "mailto:daniel.novak@heritage.com",
+      "detailTitle": "Chat with Daniel Novak"
+    },
+    {
+      "id": "TH-0029",
+      "group": "This week",
+      "sender": "John Harry",
+      "time": "Thu",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "EchoWare Solutions",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "EchoWare Solutions",
+          "url": "/customers/19",
+          "title": "Customer · EchoWare Solutions"
+        },
+        {
+          "text": "CT-1027",
+          "url": "/contracts/CT-1027",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open EchoWare Solutions",
+          "url": "/customers/19",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "12:27 AM",
+          "group": "Wed, Oct 21",
+          "avatar": "avatar-12",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:57 AM",
+          "group": "Wed, Oct 21",
+          "avatar": "avatar-12",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:13 AM",
+          "group": "Thu, Oct 22",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at EchoWare Solutions) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@heritage.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0036",
+      "group": "This week",
+      "sender": "Veronica Han",
+      "time": "Wed",
+      "subject": "Workflow automation add-on – ready to sign",
+      "preview": "You: Hi Veronica, I've sent workflow automation add-on (CT-1035) for signature. Shout if anything in the order form needs changing.",
+      "company": "Northwind Analytics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Northwind Analytics",
+          "url": "/customers/25",
+          "title": "Customer · Northwind Analytics"
+        },
+        {
+          "text": "CT-1035",
+          "url": "/contracts/CT-1035",
+          "title": "Workflow automation add-on · sent"
+        },
+        {
+          "text": "Open Northwind Analytics",
+          "url": "/customers/25",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "9:06 AM",
+          "group": "Wed, Oct 21",
+          "avatar": "avatar-03",
+          "body": "Hi Veronica, I've sent workflow automation add-on (CT-1035) for signature. Shout if anything in the order form needs changing.",
+          "files": []
+        }
+      ],
+      "people": "Workflow automation add-on – ready to sign. Replies here go to Veronica (Founder & CEO at Northwind Analytics) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@heritage.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0017",
+      "group": "October",
+      "sender": "Oliver Tanaka",
+      "time": "Tue",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Elevate Digital",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-07",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Elevate Digital",
+          "url": "/customers/11",
+          "title": "Customer · Elevate Digital"
+        },
+        {
+          "text": "CT-1014",
+          "url": "/contracts/CT-1014",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Elevate Digital",
+          "url": "/customers/11",
+          "title": ""
+        },
+        {
+          "text": "Email Oliver directly",
+          "url": "mailto:oliver.tanaka@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Oliver Tanaka",
+          "addr": "",
+          "to": "",
+          "date": "6:54 AM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-07",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "10:22 PM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-12",
+          "body": "Of course, Oliver. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Oliver Tanaka",
+          "addr": "",
+          "to": "",
+          "date": "5:53 PM",
+          "group": "Tue, Oct 20",
+          "avatar": "avatar-07",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Oliver (IT Lead at Elevate Digital) by email, and stay on the customer's timeline.",
+      "address": "mailto:oliver.tanaka@heritage.com",
+      "detailTitle": "Chat with Oliver Tanaka"
+    },
+    {
+      "id": "TH-0026",
+      "group": "October",
+      "sender": "Tomás Okafor",
+      "time": "Oct 20",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "ByteWave Technologies",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-02",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "ByteWave Technologies",
+          "url": "/customers/17",
+          "title": "Customer · ByteWave Technologies"
+        },
+        {
+          "text": "CT-1023",
+          "url": "/contracts/CT-1023",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open ByteWave Technologies",
+          "url": "/customers/17",
+          "title": ""
+        },
+        {
+          "text": "Email Tomás directly",
+          "url": "mailto:tomas.okafor@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Tomás Okafor",
+          "addr": "",
+          "to": "",
+          "date": "10:24 AM",
+          "group": "Sun, Oct 18",
+          "avatar": "avatar-02",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": [
+            "Logo-pack.zip"
+          ]
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "3:32 PM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-03",
+          "body": "Of course, Tomás. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Tomás Okafor",
+          "addr": "",
+          "to": "",
+          "date": "2:09 PM",
+          "group": "Tue, Oct 20",
+          "avatar": "avatar-02",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Tomás (IT Lead at ByteWave Technologies) by email, and stay on the customer's timeline.",
+      "address": "mailto:tomas.okafor@heritage.com",
+      "detailTitle": "Chat with Tomás Okafor"
+    },
+    {
+      "id": "TH-0035",
+      "group": "October",
+      "sender": "Oliver Whitfield",
+      "time": "Oct 20",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Dynamo Systems",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-25",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Dynamo Systems",
+          "url": "/customers/24",
+          "title": "Customer · Dynamo Systems"
+        },
+        {
+          "text": "CT-1033",
+          "url": "/contracts/CT-1033",
+          "title": "Enterprise plan subscription · active"
+        },
+        {
+          "text": "Open Dynamo Systems",
+          "url": "/customers/24",
+          "title": ""
+        },
+        {
+          "text": "Email Oliver directly",
+          "url": "mailto:oliver.whitfield@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Oliver Whitfield",
+          "addr": "",
+          "to": "",
+          "date": "6:43 AM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-25",
+          "body": "Hi Lily, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": [
+            "Data-export-Oct.zip"
+          ]
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "4:34 PM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-17",
+          "body": "Of course, Oliver. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Oliver Whitfield",
+          "addr": "",
+          "to": "",
+          "date": "7:43 AM",
+          "group": "Tue, Oct 20",
+          "avatar": "avatar-25",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Oliver (IT Lead at Dynamo Systems) by email, and stay on the customer's timeline.",
+      "address": "mailto:oliver.whitfield@summit.com",
+      "detailTitle": "Chat with Oliver Whitfield"
+    },
+    {
+      "id": "TH-0009",
+      "group": "October",
+      "sender": "Tomás Lindqvist",
+      "time": "Oct 20",
+      "subject": "Invoice INV-00016",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Apex Dynamics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-05",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Apex Dynamics",
+          "url": "/customers/6",
+          "title": "Customer · Apex Dynamics"
+        },
+        {
+          "text": "INV-00016",
+          "url": "/invoices?open=INV-00016",
+          "title": "Invoice INV-00016 · overdue"
+        },
+        {
+          "text": "Open Apex Dynamics",
+          "url": "/customers/6",
+          "title": ""
+        },
+        {
+          "text": "Email Tomás directly",
+          "url": "mailto:tomas.lindqvist@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "5:51 AM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-08",
+          "body": "Hi Tomás, a quick reminder that invoice INV-00016 for $3,420 was due on Jul 31, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Tomás Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "5:23 PM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-05",
+          "body": "Thanks Veronica, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "6:56 AM",
+          "group": "Tue, Oct 20",
+          "avatar": "avatar-08",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00016. Replies here go to Tomás (Procurement Lead at Apex Dynamics) by email, and stay on the customer's timeline.",
+      "address": "mailto:tomas.lindqvist@summit.com",
+      "detailTitle": "Chat with Tomás Lindqvist"
+    },
+    {
+      "id": "TH-0063",
+      "group": "October",
+      "sender": "Veronica Han",
+      "time": "Oct 19",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Atlas Commerce",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g6",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Atlas Commerce",
+          "url": "/customers/46",
+          "title": "Customer · Atlas Commerce"
+        },
+        {
+          "text": "CT-1061",
+          "url": "/contracts/CT-1061",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Atlas Commerce",
+          "url": "/customers/46",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "3:43 AM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-17",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": [
+            "Brand-assets.zip"
+          ]
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "7:59 AM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-08",
+          "body": "Of course, Veronica. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "10:37 AM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-17",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Veronica (Founder & CEO at Atlas Commerce) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@summit.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0039",
+      "group": "October",
+      "sender": "Lily Sinh Katty",
+      "time": "Oct 19",
+      "subject": "Invoice INV-00126",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Fjord Robotics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-19",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Fjord Robotics",
+          "url": "/customers/27",
+          "title": "Customer · Fjord Robotics"
+        },
+        {
+          "text": "INV-00126",
+          "url": "/invoices?open=INV-00126",
+          "title": "Invoice INV-00126 · overdue"
+        },
+        {
+          "text": "Open Fjord Robotics",
+          "url": "/customers/27",
+          "title": ""
+        },
+        {
+          "text": "Email Lily directly",
+          "url": "mailto:lily.katty@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "2:22 AM",
+          "group": "Sun, Oct 18",
+          "avatar": "avatar-12",
+          "body": "Hi Lily, a quick reminder that invoice INV-00126 for $1,560 was due on Aug 31, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "2:28 PM",
+          "group": "Sun, Oct 18",
+          "avatar": "avatar-19",
+          "body": "Thanks John, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "8:24 AM",
+          "group": "Mon, Oct 19",
+          "avatar": "avatar-12",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00126. Replies here go to Lily (Founder & CEO at Fjord Robotics) by email, and stay on the customer's timeline.",
+      "address": "mailto:lily.katty@heritage.com",
+      "detailTitle": "Chat with Lily Sinh Katty"
+    },
+    {
+      "id": "TH-0025",
+      "group": "October",
+      "sender": "Oliver Tanaka",
+      "time": "Oct 18",
+      "subject": "Workflow automation add-on – ready to sign",
+      "preview": "You: Hi Oliver, I've sent workflow automation add-on (CT-1024) for signature. Shout if anything in the order form needs changing.",
+      "company": "ByteWave Technologies",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-07",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "ByteWave Technologies",
+          "url": "/customers/17",
+          "title": "Customer · ByteWave Technologies"
+        },
+        {
+          "text": "CT-1024",
+          "url": "/contracts/CT-1024",
+          "title": "Workflow automation add-on · sent"
+        },
+        {
+          "text": "Open ByteWave Technologies",
+          "url": "/customers/17",
+          "title": ""
+        },
+        {
+          "text": "Email Oliver directly",
+          "url": "mailto:oliver.tanaka@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "7:33 PM",
+          "group": "Sun, Oct 18",
+          "avatar": "avatar-03",
+          "body": "Hi Oliver, I've sent workflow automation add-on (CT-1024) for signature. Shout if anything in the order form needs changing.",
+          "files": []
+        }
+      ],
+      "people": "Workflow automation add-on – ready to sign. Replies here go to Oliver (IT Lead at ByteWave Technologies) by email, and stay on the customer's timeline.",
+      "address": "mailto:oliver.tanaka@heritage.com",
+      "detailTitle": "Chat with Oliver Tanaka"
+    },
+    {
+      "id": "TH-0056",
+      "group": "October",
+      "sender": "Priya Haddad",
+      "time": "Oct 18",
+      "subject": "Renewal of growth plan subscription",
+      "preview": "We're growing the team next quarter, so probably more seats. Can you send pricing for 58 and 73?",
+      "company": "Danube Cloudworks",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-10",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Danube Cloudworks",
+          "url": "/customers/42",
+          "title": "Customer · Danube Cloudworks"
+        },
+        {
+          "text": "CT-1054",
+          "url": "/contracts/CT-1054",
+          "title": "Growth plan subscription · expiring"
+        },
+        {
+          "text": "Open Danube Cloudworks",
+          "url": "/customers/42",
+          "title": ""
+        },
+        {
+          "text": "Email Priya directly",
+          "url": "mailto:priya.haddad@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "3:47 PM",
+          "group": "Sat, Oct 17",
+          "avatar": "avatar-08",
+          "body": "Hi Priya, your Growth subscription (CT-1054) renews on Nov 1, 2026. Want to keep the same 48 seats, or adjust before we send the paperwork?",
+          "files": []
+        },
+        {
+          "sender": "Priya Haddad",
+          "addr": "",
+          "to": "",
+          "date": "12:36 AM",
+          "group": "Sun, Oct 18",
+          "avatar": "avatar-10",
+          "body": "We're growing the team next quarter, so probably more seats. Can you send pricing for 58 and 73?",
+          "files": []
+        }
+      ],
+      "people": "Renewal of growth plan subscription. Replies here go to Priya (IT Lead at Danube Cloudworks) by email, and stay on the customer's timeline.",
+      "address": "mailto:priya.haddad@summit.com",
+      "detailTitle": "Chat with Priya Haddad"
+    },
+    {
+      "id": "TH-0031",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 17",
+      "subject": "Renewal of scale plan subscription",
+      "preview": "We're growing the team next quarter, so probably more seats. Can you send pricing for 117 and 132?",
+      "company": "Vanguard Digital",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Vanguard Digital",
+          "url": "/customers/21",
+          "title": "Customer · Vanguard Digital"
+        },
+        {
+          "text": "CT-1029",
+          "url": "/contracts/CT-1029",
+          "title": "Scale plan subscription · expiring"
+        },
+        {
+          "text": "Open Vanguard Digital",
+          "url": "/customers/21",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "7:53 PM",
+          "group": "Fri, Oct 16",
+          "avatar": "avatar-03",
+          "body": "Hi John, your Scale subscription (CT-1029) renews on Nov 1, 2026. Want to keep the same 107 seats, or adjust before we send the paperwork?",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:56 AM",
+          "group": "Sat, Oct 17",
+          "avatar": "avatar-12",
+          "body": "We're growing the team next quarter, so probably more seats. Can you send pricing for 117 and 132?",
+          "files": []
+        }
+      ],
+      "people": "Renewal of scale plan subscription. Replies here go to John (Founder & CEO at Vanguard Digital) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@heritage.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0018",
+      "group": "October",
+      "sender": "Mei Lindqvist",
+      "time": "Oct 17",
+      "subject": "Invoice INV-00038",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Hyperion Labs",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-11",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Hyperion Labs",
+          "url": "/customers/12",
+          "title": "Customer · Hyperion Labs"
+        },
+        {
+          "text": "INV-00038",
+          "url": "/invoices?open=INV-00038",
+          "title": "Invoice INV-00038 · overdue"
+        },
+        {
+          "text": "Open Hyperion Labs",
+          "url": "/customers/12",
+          "title": ""
+        },
+        {
+          "text": "Email Mei directly",
+          "url": "mailto:mei.lindqvist@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "10:23 AM",
+          "group": "Fri, Oct 16",
+          "avatar": "avatar-17",
+          "body": "Hi Mei, a quick reminder that invoice INV-00038 for $3,760 was due on Oct 1, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Mei Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "3:27 PM",
+          "group": "Fri, Oct 16",
+          "avatar": "avatar-11",
+          "body": "Thanks Lily, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "12:40 AM",
+          "group": "Sat, Oct 17",
+          "avatar": "avatar-17",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00038. Replies here go to Mei (Head of Operations at Hyperion Labs) by email, and stay on the customer's timeline.",
+      "address": "mailto:mei.lindqvist@summit.com",
+      "detailTitle": "Chat with Mei Lindqvist"
+    },
+    {
+      "id": "TH-0003",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 16",
+      "subject": "Invoice INV-00006",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Summit Software Systems",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Summit Software Systems",
+          "url": "/customers/2",
+          "title": "Customer · Summit Software Systems"
+        },
+        {
+          "text": "INV-00006",
+          "url": "/invoices?open=INV-00006",
+          "title": "Invoice INV-00006 · overdue"
+        },
+        {
+          "text": "Open Summit Software Systems",
+          "url": "/customers/2",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "11:50 AM",
+          "group": "Wed, Oct 14",
+          "avatar": "avatar-08",
+          "body": "Hi John, a quick reminder that invoice INV-00006 for $420 was due on Jul 1, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "5:05 PM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-12",
+          "body": "Thanks Veronica, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "7:28 PM",
+          "group": "Fri, Oct 16",
+          "avatar": "avatar-08",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00006. Replies here go to John (Founder & CEO at Summit Software Systems) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@summit.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0023",
+      "group": "October",
+      "sender": "Lily Sinh Katty",
+      "time": "Oct 16",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "InnovaTech Corp",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-19",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "InnovaTech Corp",
+          "url": "/customers/15",
+          "title": "Customer · InnovaTech Corp"
+        },
+        {
+          "text": "CT-1020",
+          "url": "/contracts/CT-1020",
+          "title": "Starter plan subscription · active"
+        },
+        {
+          "text": "Open InnovaTech Corp",
+          "url": "/customers/15",
+          "title": ""
+        },
+        {
+          "text": "Email Lily directly",
+          "url": "mailto:lily.katty@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "11:33 AM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-19",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "10:01 PM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-12",
+          "body": "Of course, Lily. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "5:37 AM",
+          "group": "Fri, Oct 16",
+          "avatar": "avatar-19",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Lily (Founder & CEO at InnovaTech Corp) by email, and stay on the customer's timeline.",
+      "address": "mailto:lily.katty@heritage.com",
+      "detailTitle": "Chat with Lily Sinh Katty"
+    },
+    {
+      "id": "TH-0037",
+      "group": "October",
+      "sender": "Veronica Han",
+      "time": "Oct 16",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Northwind Analytics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Northwind Analytics",
+          "url": "/customers/25",
+          "title": "Customer · Northwind Analytics"
+        },
+        {
+          "text": "CT-1034",
+          "url": "/contracts/CT-1034",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Northwind Analytics",
+          "url": "/customers/25",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "7:37 PM",
+          "group": "Wed, Oct 14",
+          "avatar": "avatar-17",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "8:37 PM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-03",
+          "body": "Of course, Veronica. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "5:32 AM",
+          "group": "Fri, Oct 16",
+          "avatar": "avatar-17",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": [
+            "Logo-pack.zip"
+          ]
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Veronica (Founder & CEO at Northwind Analytics) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@heritage.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0059",
+      "group": "October",
+      "sender": "Jonas Silva",
+      "time": "Oct 16",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Atomium Software",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-18",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Atomium Software",
+          "url": "/customers/43",
+          "title": "Customer · Atomium Software"
+        },
+        {
+          "text": "CT-1056",
+          "url": "/contracts/CT-1056",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Atomium Software",
+          "url": "/customers/43",
+          "title": ""
+        },
+        {
+          "text": "Email Jonas directly",
+          "url": "mailto:jonas.silva@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jonas Silva",
+          "addr": "",
+          "to": "",
+          "date": "11:23 AM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-18",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "2:26 PM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-12",
+          "body": "Of course, Jonas. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Jonas Silva",
+          "addr": "",
+          "to": "",
+          "date": "1:49 AM",
+          "group": "Fri, Oct 16",
+          "avatar": "avatar-18",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Jonas (Head of Operations at Atomium Software) by email, and stay on the customer's timeline.",
+      "address": "mailto:jonas.silva@heritage.com",
+      "detailTitle": "Chat with Jonas Silva"
+    },
+    {
+      "id": "TH-0020",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 16",
+      "subject": "Premium support add-on – ready to sign",
+      "preview": "You: Hi John, I've sent premium support add-on (CT-1019) for signature. Shout if anything in the order form needs changing.",
+      "company": "Catalyst Cybernetics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Catalyst Cybernetics",
+          "url": "/customers/14",
+          "title": "Customer · Catalyst Cybernetics"
+        },
+        {
+          "text": "CT-1019",
+          "url": "/contracts/CT-1019",
+          "title": "Premium support add-on · sent"
+        },
+        {
+          "text": "Open Catalyst Cybernetics",
+          "url": "/customers/14",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "12:01 AM",
+          "group": "Fri, Oct 16",
+          "avatar": "avatar-08",
+          "body": "Hi John, I've sent premium support add-on (CT-1019) for signature. Shout if anything in the order form needs changing.",
+          "files": []
+        }
+      ],
+      "people": "Premium support add-on – ready to sign. Replies here go to John (Founder & CEO at Catalyst Cybernetics) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@summit.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0061",
+      "group": "October",
+      "sender": "Lily Sinh Katty",
+      "time": "Oct 15",
+      "subject": "Premium support add-on – ready to sign",
+      "preview": "You: Hi Lily, I've sent premium support add-on (CT-1060) for signature. Shout if anything in the order form needs changing.",
+      "company": "Inca Data Systems",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-19",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Inca Data Systems",
+          "url": "/customers/45",
+          "title": "Customer · Inca Data Systems"
+        },
+        {
+          "text": "CT-1060",
+          "url": "/contracts/CT-1060",
+          "title": "Premium support add-on · sent"
+        },
+        {
+          "text": "Open Inca Data Systems",
+          "url": "/customers/45",
+          "title": ""
+        },
+        {
+          "text": "Email Lily directly",
+          "url": "mailto:lily.katty@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "8:16 PM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-03",
+          "body": "Hi Lily, I've sent premium support add-on (CT-1060) for signature. Shout if anything in the order form needs changing.",
+          "files": []
+        }
+      ],
+      "people": "Premium support add-on – ready to sign. Replies here go to Lily (Founder & CEO at Inca Data Systems) by email, and stay on the customer's timeline.",
+      "address": "mailto:lily.katty@heritage.com",
+      "detailTitle": "Chat with Lily Sinh Katty"
+    },
+    {
+      "id": "TH-0027",
+      "group": "October",
+      "sender": "Priya Silva",
+      "time": "Oct 15",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Luminary Systems",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-11",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Luminary Systems",
+          "url": "/customers/18",
+          "title": "Customer · Luminary Systems"
+        },
+        {
+          "text": "CT-1025",
+          "url": "/contracts/CT-1025",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Luminary Systems",
+          "url": "/customers/18",
+          "title": ""
+        },
+        {
+          "text": "Email Priya directly",
+          "url": "mailto:priya.silva@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Priya Silva",
+          "addr": "",
+          "to": "",
+          "date": "9:10 PM",
+          "group": "Tue, Oct 13",
+          "avatar": "avatar-11",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "11:30 AM",
+          "group": "Wed, Oct 14",
+          "avatar": "avatar-08",
+          "body": "Of course, Priya. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Priya Silva",
+          "addr": "",
+          "to": "",
+          "date": "6:19 PM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-11",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": [
+            "Homepage-redesign.fig",
+            "Integration-config.json"
+          ]
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Priya (IT Lead at Luminary Systems) by email, and stay on the customer's timeline.",
+      "address": "mailto:priya.silva@summit.com",
+      "detailTitle": "Chat with Priya Silva"
+    },
+    {
+      "id": "TH-0013",
+      "group": "October",
+      "sender": "Lucas Lindqvist",
+      "time": "Oct 15",
+      "subject": "Renewal of growth plan subscription",
+      "preview": "We're growing the team next quarter, so probably more seats. Can you send pricing for 59 and 74?",
+      "company": "Cortex Technologies",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-15",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Cortex Technologies",
+          "url": "/customers/9",
+          "title": "Customer · Cortex Technologies"
+        },
+        {
+          "text": "CT-1012",
+          "url": "/contracts/CT-1012",
+          "title": "Growth plan subscription · expiring"
+        },
+        {
+          "text": "Open Cortex Technologies",
+          "url": "/customers/9",
+          "title": ""
+        },
+        {
+          "text": "Email Lucas directly",
+          "url": "mailto:lucas.lindqvist@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "7:03 PM",
+          "group": "Wed, Oct 14",
+          "avatar": "avatar-03",
+          "body": "Hi Lucas, your Growth subscription (CT-1012) renews on Dec 1, 2026. Want to keep the same 49 seats, or adjust before we send the paperwork?",
+          "files": []
+        },
+        {
+          "sender": "Lucas Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "10:15 AM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-15",
+          "body": "We're growing the team next quarter, so probably more seats. Can you send pricing for 59 and 74?",
+          "files": []
+        }
+      ],
+      "people": "Renewal of growth plan subscription. Replies here go to Lucas (Finance Manager at Cortex Technologies) by email, and stay on the customer's timeline.",
+      "address": "mailto:lucas.lindqvist@heritage.com",
+      "detailTitle": "Chat with Lucas Lindqvist"
+    },
+    {
+      "id": "TH-0041",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 15",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Emerald Health Tech",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Emerald Health Tech",
+          "url": "/customers/29",
+          "title": "Customer · Emerald Health Tech"
+        },
+        {
+          "text": "CT-1039",
+          "url": "/contracts/CT-1039",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Emerald Health Tech",
+          "url": "/customers/29",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "5:00 PM",
+          "group": "Tue, Oct 13",
+          "avatar": "avatar-12",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "8:35 PM",
+          "group": "Wed, Oct 14",
+          "avatar": "avatar-03",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "5:40 AM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at Emerald Health Tech) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@heritage.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0024",
+      "group": "October",
+      "sender": "Hana Haddad",
+      "time": "Oct 15",
+      "subject": "Renewal of scale plan subscription",
+      "preview": "We're growing the team next quarter, so probably more seats. Can you send pricing for 157 and 172?",
+      "company": "Stratosphere Innovations",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-25",
+      "mesh": "mesh-g6",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Stratosphere Innovations",
+          "url": "/customers/16",
+          "title": "Customer · Stratosphere Innovations"
+        },
+        {
+          "text": "CT-1021",
+          "url": "/contracts/CT-1021",
+          "title": "Scale plan subscription · expiring"
+        },
+        {
+          "text": "Open Stratosphere Innovations",
+          "url": "/customers/16",
+          "title": ""
+        },
+        {
+          "text": "Email Hana directly",
+          "url": "mailto:hana.haddad@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "7:48 PM",
+          "group": "Wed, Oct 14",
+          "avatar": "avatar-17",
+          "body": "Hi Hana, your Scale subscription (CT-1021) renews on Nov 1, 2026. Want to keep the same 147 seats, or adjust before we send the paperwork?",
+          "files": []
+        },
+        {
+          "sender": "Hana Haddad",
+          "addr": "",
+          "to": "",
+          "date": "5:27 AM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-25",
+          "body": "We're growing the team next quarter, so probably more seats. Can you send pricing for 157 and 172?",
+          "files": []
+        }
+      ],
+      "people": "Renewal of scale plan subscription. Replies here go to Hana (Procurement Lead at Stratosphere Innovations) by email, and stay on the customer's timeline.",
+      "address": "mailto:hana.haddad@summit.com",
+      "detailTitle": "Chat with Hana Haddad"
+    },
+    {
+      "id": "TH-0065",
+      "group": "October",
+      "sender": "Sarah Novak",
+      "time": "Oct 15",
+      "subject": "Renewal of scale plan subscription",
+      "preview": "We're growing the team next quarter, so probably more seats. Can you send pricing for 256 and 271?",
+      "company": "Vltava Interactive",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-13",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Vltava Interactive",
+          "url": "/customers/48",
+          "title": "Customer · Vltava Interactive"
+        },
+        {
+          "text": "CT-1063",
+          "url": "/contracts/CT-1063",
+          "title": "Scale plan subscription · expiring"
+        },
+        {
+          "text": "Open Vltava Interactive",
+          "url": "/customers/48",
+          "title": ""
+        },
+        {
+          "text": "Email Sarah directly",
+          "url": "mailto:sarah.novak@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "9:58 PM",
+          "group": "Tue, Oct 13",
+          "avatar": "avatar-17",
+          "body": "Hi Sarah, your Scale subscription (CT-1063) renews on Nov 1, 2026. Want to keep the same 246 seats, or adjust before we send the paperwork?",
+          "files": []
+        },
+        {
+          "sender": "Sarah Novak",
+          "addr": "",
+          "to": "",
+          "date": "12:28 AM",
+          "group": "Thu, Oct 15",
+          "avatar": "avatar-13",
+          "body": "We're growing the team next quarter, so probably more seats. Can you send pricing for 256 and 271?",
+          "files": []
+        }
+      ],
+      "people": "Renewal of scale plan subscription. Replies here go to Sarah (VP of Sales at Vltava Interactive) by email, and stay on the customer's timeline.",
+      "address": "mailto:sarah.novak@summit.com",
+      "detailTitle": "Chat with Sarah Novak"
+    },
+    {
+      "id": "TH-0028",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 14",
+      "subject": "Invoice INV-00084",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "EchoWare Solutions",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "EchoWare Solutions",
+          "url": "/customers/19",
+          "title": "Customer · EchoWare Solutions"
+        },
+        {
+          "text": "INV-00084",
+          "url": "/invoices?open=INV-00084",
+          "title": "Invoice INV-00084 · overdue"
+        },
+        {
+          "text": "Open EchoWare Solutions",
+          "url": "/customers/19",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "1:33 PM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-12",
+          "body": "Hi John, a quick reminder that invoice INV-00084 for $7,840 was due on Jul 1, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "11:07 AM",
+          "group": "Tue, Oct 13",
+          "avatar": "avatar-12",
+          "body": "Thanks John, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:44 AM",
+          "group": "Wed, Oct 14",
+          "avatar": "avatar-12",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00084. Replies here go to John (Founder & CEO at EchoWare Solutions) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@heritage.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0034",
+      "group": "October",
+      "sender": "Veronica Han",
+      "time": "Oct 13",
+      "subject": "Invoice INV-00112",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Matrix Networks",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Matrix Networks",
+          "url": "/customers/23",
+          "title": "Customer · Matrix Networks"
+        },
+        {
+          "text": "INV-00112",
+          "url": "/invoices?open=INV-00112",
+          "title": "Invoice INV-00112 · overdue"
+        },
+        {
+          "text": "Open Matrix Networks",
+          "url": "/customers/23",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "10:08 PM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-12",
+          "body": "Hi Veronica, a quick reminder that invoice INV-00112 for $24,480 was due on Aug 31, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "4:40 PM",
+          "group": "Tue, Oct 13",
+          "avatar": "avatar-17",
+          "body": "Thanks John, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "7:53 PM",
+          "group": "Tue, Oct 13",
+          "avatar": "avatar-12",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00112. Replies here go to Veronica (Founder & CEO at Matrix Networks) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@heritage.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0008",
+      "group": "October",
+      "sender": "Priya Silva",
+      "time": "Oct 13",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Synergy Tech",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-11",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Synergy Tech",
+          "url": "/customers/5",
+          "title": "Customer · Synergy Tech"
+        },
+        {
+          "text": "CT-1007",
+          "url": "/contracts/CT-1007",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Synergy Tech",
+          "url": "/customers/5",
+          "title": ""
+        },
+        {
+          "text": "Email Priya directly",
+          "url": "mailto:priya.silva@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Priya Silva",
+          "addr": "",
+          "to": "",
+          "date": "5:30 AM",
+          "group": "Sun, Oct 11",
+          "avatar": "avatar-11",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "2:32 AM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-03",
+          "body": "Of course, Priya. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Priya Silva",
+          "addr": "",
+          "to": "",
+          "date": "9:40 AM",
+          "group": "Tue, Oct 13",
+          "avatar": "avatar-11",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Priya (Finance Manager at Synergy Tech) by email, and stay on the customer's timeline.",
+      "address": "mailto:priya.silva@heritage.com",
+      "detailTitle": "Chat with Priya Silva"
+    },
+    {
+      "id": "TH-0053",
+      "group": "October",
+      "sender": "Amara Whitfield",
+      "time": "Oct 12",
+      "subject": "Premium support add-on – ready to sign",
+      "preview": "You: Hi Amara, I've sent premium support add-on (CT-1051) for signature. Shout if anything in the order form needs changing.",
+      "company": "Oasis Ventures",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-03",
+      "mesh": "mesh-g6",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Oasis Ventures",
+          "url": "/customers/40",
+          "title": "Customer · Oasis Ventures"
+        },
+        {
+          "text": "CT-1051",
+          "url": "/contracts/CT-1051",
+          "title": "Premium support add-on · sent"
+        },
+        {
+          "text": "Open Oasis Ventures",
+          "url": "/customers/40",
+          "title": ""
+        },
+        {
+          "text": "Email Amara directly",
+          "url": "mailto:amara.whitfield@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "11:59 PM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-17",
+          "body": "Hi Amara, I've sent premium support add-on (CT-1051) for signature. Shout if anything in the order form needs changing.",
+          "files": []
+        }
+      ],
+      "people": "Premium support add-on – ready to sign. Replies here go to Amara (Finance Manager at Oasis Ventures) by email, and stay on the customer's timeline.",
+      "address": "mailto:amara.whitfield@summit.com",
+      "detailTitle": "Chat with Amara Whitfield"
+    },
+    {
+      "id": "TH-0068",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 12",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Thames Creative Studio",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Thames Creative Studio",
+          "url": "/customers/50",
+          "title": "Customer · Thames Creative Studio"
+        },
+        {
+          "text": "CT-1065",
+          "url": "/contracts/CT-1065",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Thames Creative Studio",
+          "url": "/customers/50",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "9:07 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-12",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "3:18 PM",
+          "group": "Sun, Oct 11",
+          "avatar": "avatar-08",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "6:11 PM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at Thames Creative Studio) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@summit.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0057",
+      "group": "October",
+      "sender": "Priya Haddad",
+      "time": "Oct 12",
+      "subject": "Workflow automation add-on – ready to sign",
+      "preview": "You: Hi Priya, I've sent workflow automation add-on (CT-1055) for signature. Shout if anything in the order form needs changing.",
+      "company": "Danube Cloudworks",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-10",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Danube Cloudworks",
+          "url": "/customers/42",
+          "title": "Customer · Danube Cloudworks"
+        },
+        {
+          "text": "CT-1055",
+          "url": "/contracts/CT-1055",
+          "title": "Workflow automation add-on · sent"
+        },
+        {
+          "text": "Open Danube Cloudworks",
+          "url": "/customers/42",
+          "title": ""
+        },
+        {
+          "text": "Email Priya directly",
+          "url": "mailto:priya.haddad@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "2:12 PM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-08",
+          "body": "Hi Priya, I've sent workflow automation add-on (CT-1055) for signature. Shout if anything in the order form needs changing.",
+          "files": []
+        }
+      ],
+      "people": "Workflow automation add-on – ready to sign. Replies here go to Priya (IT Lead at Danube Cloudworks) by email, and stay on the customer's timeline.",
+      "address": "mailto:priya.haddad@summit.com",
+      "detailTitle": "Chat with Priya Haddad"
+    },
+    {
+      "id": "TH-0022",
+      "group": "October",
+      "sender": "Lily Sinh Katty",
+      "time": "Oct 12",
+      "subject": "Invoice INV-00056",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "InnovaTech Corp",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-19",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "InnovaTech Corp",
+          "url": "/customers/15",
+          "title": "Customer · InnovaTech Corp"
+        },
+        {
+          "text": "INV-00056",
+          "url": "/invoices?open=INV-00056",
+          "title": "Invoice INV-00056 · overdue"
+        },
+        {
+          "text": "Open InnovaTech Corp",
+          "url": "/customers/15",
+          "title": ""
+        },
+        {
+          "text": "Email Lily directly",
+          "url": "mailto:lily.katty@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "3:36 AM",
+          "group": "Sun, Oct 11",
+          "avatar": "avatar-12",
+          "body": "Hi Lily, a quick reminder that invoice INV-00056 for $100 was due on Jul 1, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "8:46 AM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-19",
+          "body": "Thanks John, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "11:06 AM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-12",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00056. Replies here go to Lily (Founder & CEO at InnovaTech Corp) by email, and stay on the customer's timeline.",
+      "address": "mailto:lily.katty@heritage.com",
+      "detailTitle": "Chat with Lily Sinh Katty"
+    },
+    {
+      "id": "TH-0001",
+      "group": "October",
+      "sender": "James Karen Baker",
+      "time": "Oct 12",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Global Dynamics Corp",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-22",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Global Dynamics Corp",
+          "url": "/customers/0",
+          "title": "Customer · Global Dynamics Corp"
+        },
+        {
+          "text": "CT-1001",
+          "url": "/contracts/CT-1001",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Global Dynamics Corp",
+          "url": "/customers/0",
+          "title": ""
+        },
+        {
+          "text": "Email James directly",
+          "url": "mailto:james.baker@dynamicscorp.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "James Karen Baker",
+          "addr": "",
+          "to": "",
+          "date": "9:10 PM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-22",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": [
+            "Brand-assets.zip"
+          ]
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "10:23 AM",
+          "group": "Sun, Oct 11",
+          "avatar": "avatar-03",
+          "body": "Of course, James. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": [
+            "Homepage-redesign.fig"
+          ]
+        },
+        {
+          "sender": "James Karen Baker",
+          "addr": "",
+          "to": "",
+          "date": "2:07 AM",
+          "group": "Mon, Oct 12",
+          "avatar": "avatar-22",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to James (Founder & CEO at Global Dynamics Corp) by email, and stay on the customer's timeline.",
+      "address": "mailto:james.baker@dynamicscorp.com",
+      "detailTitle": "Chat with James Karen Baker"
+    },
+    {
+      "id": "TH-0043",
+      "group": "October",
+      "sender": "Mei Lindqvist",
+      "time": "Oct 11",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Vistula Software",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-11",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Vistula Software",
+          "url": "/customers/31",
+          "title": "Customer · Vistula Software"
+        },
+        {
+          "text": "CT-1041",
+          "url": "/contracts/CT-1041",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Vistula Software",
+          "url": "/customers/31",
+          "title": ""
+        },
+        {
+          "text": "Email Mei directly",
+          "url": "mailto:mei.lindqvist@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Mei Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "9:48 PM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-11",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "2:15 AM",
+          "group": "Sun, Oct 11",
+          "avatar": "avatar-12",
+          "body": "Of course, Mei. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Mei Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "7:23 PM",
+          "group": "Sun, Oct 11",
+          "avatar": "avatar-11",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Mei (Head of Operations at Vistula Software) by email, and stay on the customer's timeline.",
+      "address": "mailto:mei.lindqvist@heritage.com",
+      "detailTitle": "Chat with Mei Lindqvist"
+    },
+    {
+      "id": "TH-0019",
+      "group": "October",
+      "sender": "Mei Silva",
+      "time": "Oct 11",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Nimbus Data Solutions",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-13",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Nimbus Data Solutions",
+          "url": "/customers/13",
+          "title": "Customer · Nimbus Data Solutions"
+        },
+        {
+          "text": "CT-1017",
+          "url": "/contracts/CT-1017",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Nimbus Data Solutions",
+          "url": "/customers/13",
+          "title": ""
+        },
+        {
+          "text": "Email Mei directly",
+          "url": "mailto:mei.silva@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Mei Silva",
+          "addr": "",
+          "to": "",
+          "date": "7:44 PM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-13",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": [
+            "Integration-config.json"
+          ]
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "10:46 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-03",
+          "body": "Of course, Mei. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Mei Silva",
+          "addr": "",
+          "to": "",
+          "date": "12:04 AM",
+          "group": "Sun, Oct 11",
+          "avatar": "avatar-13",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Mei (Head of Operations at Nimbus Data Solutions) by email, and stay on the customer's timeline.",
+      "address": "mailto:mei.silva@heritage.com",
+      "detailTitle": "Chat with Mei Silva"
+    },
+    {
+      "id": "TH-0047",
+      "group": "October",
+      "sender": "Veronica Han",
+      "time": "Oct 10",
+      "subject": "Invoice INV-00150",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Archipelago Labs",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g6",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Archipelago Labs",
+          "url": "/customers/34",
+          "title": "Customer · Archipelago Labs"
+        },
+        {
+          "text": "INV-00150",
+          "url": "/invoices?open=INV-00150",
+          "title": "Invoice INV-00150 · overdue"
+        },
+        {
+          "text": "Open Archipelago Labs",
+          "url": "/customers/34",
+          "title": ""
+        },
+        {
+          "text": "Email Veronica directly",
+          "url": "mailto:veronica.han@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "9:25 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-08",
+          "body": "Hi Veronica, a quick reminder that invoice INV-00150 for $2,160 was due on Oct 1, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "3:48 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-17",
+          "body": "Thanks Veronica, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "9:37 PM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-08",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00150. Replies here go to Veronica (Founder & CEO at Archipelago Labs) by email, and stay on the customer's timeline.",
+      "address": "mailto:veronica.han@summit.com",
+      "detailTitle": "Chat with Veronica Han"
+    },
+    {
+      "id": "TH-0021",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 10",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Catalyst Cybernetics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Catalyst Cybernetics",
+          "url": "/customers/14",
+          "title": "Customer · Catalyst Cybernetics"
+        },
+        {
+          "text": "CT-1018",
+          "url": "/contracts/CT-1018",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Catalyst Cybernetics",
+          "url": "/customers/14",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "1:44 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-12",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "2:07 PM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-08",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "5:31 PM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at Catalyst Cybernetics) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@summit.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0032",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 10",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Vanguard Digital",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Vanguard Digital",
+          "url": "/customers/21",
+          "title": "Customer · Vanguard Digital"
+        },
+        {
+          "text": "CT-1029",
+          "url": "/contracts/CT-1029",
+          "title": "Scale plan subscription · expiring"
+        },
+        {
+          "text": "Open Vanguard Digital",
+          "url": "/customers/21",
+          "title": ""
+        },
+        {
+          "text": "Email John directly",
+          "url": "mailto:john.harry@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "9:34 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-12",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": [
+            "Brand-assets.zip"
+          ]
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "1:40 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-03",
+          "body": "Of course, John. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": [
+            "Integration-config.json"
+          ]
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "1:34 PM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-12",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to John (Founder & CEO at Vanguard Digital) by email, and stay on the customer's timeline.",
+      "address": "mailto:john.harry@heritage.com",
+      "detailTitle": "Chat with John Harry"
+    },
+    {
+      "id": "TH-0038",
+      "group": "October",
+      "sender": "Mei Novak",
+      "time": "Oct 10",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Polaris Cloud",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-18",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Polaris Cloud",
+          "url": "/customers/26",
+          "title": "Customer · Polaris Cloud"
+        },
+        {
+          "text": "CT-1036",
+          "url": "/contracts/CT-1036",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Polaris Cloud",
+          "url": "/customers/26",
+          "title": ""
+        },
+        {
+          "text": "Email Mei directly",
+          "url": "mailto:mei.novak@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Mei Novak",
+          "addr": "",
+          "to": "",
+          "date": "8:50 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-18",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "5:48 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-08",
+          "body": "Of course, Mei. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Mei Novak",
+          "addr": "",
+          "to": "",
+          "date": "12:52 PM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-18",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Mei (VP of Sales at Polaris Cloud) by email, and stay on the customer's timeline.",
+      "address": "mailto:mei.novak@summit.com",
+      "detailTitle": "Chat with Mei Novak"
+    },
+    {
+      "id": "TH-0058",
+      "group": "October",
+      "sender": "Jonas Silva",
+      "time": "Oct 10",
+      "subject": "Invoice INV-00176",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Atomium Software",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-18",
+      "mesh": "mesh-g2",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Atomium Software",
+          "url": "/customers/43",
+          "title": "Customer · Atomium Software"
+        },
+        {
+          "text": "INV-00176",
+          "url": "/invoices?open=INV-00176",
+          "title": "Invoice INV-00176 · overdue"
+        },
+        {
+          "text": "Open Atomium Software",
+          "url": "/customers/43",
+          "title": ""
+        },
+        {
+          "text": "Email Jonas directly",
+          "url": "mailto:jonas.silva@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "2:22 PM",
+          "group": "Thu, Oct 8",
+          "avatar": "avatar-12",
+          "body": "Hi Jonas, a quick reminder that invoice INV-00176 for $4,280 was due on Jul 1, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Jonas Silva",
+          "addr": "",
+          "to": "",
+          "date": "1:54 PM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-18",
+          "body": "Thanks John, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "9:13 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-12",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00176. Replies here go to Jonas (Head of Operations at Atomium Software) by email, and stay on the customer's timeline.",
+      "address": "mailto:jonas.silva@heritage.com",
+      "detailTitle": "Chat with Jonas Silva"
+    },
+    {
+      "id": "TH-0066",
+      "group": "October",
+      "sender": "Sarah Kim",
+      "time": "Oct 10",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Vltava Interactive",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-10",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Vltava Interactive",
+          "url": "/customers/48",
+          "title": "Customer · Vltava Interactive"
+        },
+        {
+          "text": "CT-1063",
+          "url": "/contracts/CT-1063",
+          "title": "Scale plan subscription · expiring"
+        },
+        {
+          "text": "Open Vltava Interactive",
+          "url": "/customers/48",
+          "title": ""
+        },
+        {
+          "text": "Email Sarah directly",
+          "url": "mailto:sarah.kim@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Sarah Kim",
+          "addr": "",
+          "to": "",
+          "date": "3:13 PM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-10",
+          "body": "Hi Lily, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "1:51 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-17",
+          "body": "Of course, Sarah. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Sarah Kim",
+          "addr": "",
+          "to": "",
+          "date": "4:49 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-10",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Sarah (VP of Sales at Vltava Interactive) by email, and stay on the customer's timeline.",
+      "address": "mailto:sarah.kim@summit.com",
+      "detailTitle": "Chat with Sarah Kim"
+    },
+    {
+      "id": "TH-0052",
+      "group": "October",
+      "sender": "Oliver Lindqvist",
+      "time": "Oct 10",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Negev AI",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-26",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Negev AI",
+          "url": "/customers/39",
+          "title": "Customer · Negev AI"
+        },
+        {
+          "text": "CT-1049",
+          "url": "/contracts/CT-1049",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Negev AI",
+          "url": "/customers/39",
+          "title": ""
+        },
+        {
+          "text": "Email Oliver directly",
+          "url": "mailto:oliver.lindqvist@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Oliver Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "6:25 PM",
+          "group": "Thu, Oct 8",
+          "avatar": "avatar-26",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "8:06 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-12",
+          "body": "Of course, Oliver. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": [
+            "Voicemail-follow-up.m4a"
+          ]
+        },
+        {
+          "sender": "Oliver Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "4:26 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-26",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Oliver (IT Lead at Negev AI) by email, and stay on the customer's timeline.",
+      "address": "mailto:oliver.lindqvist@heritage.com",
+      "detailTitle": "Chat with Oliver Lindqvist"
+    },
+    {
+      "id": "TH-0006",
+      "group": "October",
+      "sender": "Lucas Kim",
+      "time": "Oct 10",
+      "subject": "Premium support add-on – ready to sign",
+      "preview": "You: Hi Lucas, I've sent premium support add-on (CT-1005) for signature. Shout if anything in the order form needs changing.",
+      "company": "Quantum Innovations",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-21",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Quantum Innovations",
+          "url": "/customers/3",
+          "title": "Customer · Quantum Innovations"
+        },
+        {
+          "text": "CT-1005",
+          "url": "/contracts/CT-1005",
+          "title": "Premium support add-on · sent"
+        },
+        {
+          "text": "Open Quantum Innovations",
+          "url": "/customers/3",
+          "title": ""
+        },
+        {
+          "text": "Email Lucas directly",
+          "url": "mailto:lucas.kim@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "4:00 AM",
+          "group": "Sat, Oct 10",
+          "avatar": "avatar-12",
+          "body": "Hi Lucas, I've sent premium support add-on (CT-1005) for signature. Shout if anything in the order form needs changing.",
+          "files": []
+        }
+      ],
+      "people": "Premium support add-on – ready to sign. Replies here go to Lucas (VP of Sales at Quantum Innovations) by email, and stay on the customer's timeline.",
+      "address": "mailto:lucas.kim@heritage.com",
+      "detailTitle": "Chat with Lucas Kim"
+    },
+    {
+      "id": "TH-0054",
+      "group": "October",
+      "sender": "Priya Brennan",
+      "time": "Oct 9",
+      "subject": "Renewal of growth plan subscription",
+      "preview": "We're growing the team next quarter, so probably more seats. Can you send pricing for 111 and 126?",
+      "company": "Aurora Networks",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-25",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Aurora Networks",
+          "url": "/customers/41",
+          "title": "Customer · Aurora Networks"
+        },
+        {
+          "text": "CT-1052",
+          "url": "/contracts/CT-1052",
+          "title": "Growth plan subscription · expiring"
+        },
+        {
+          "text": "Open Aurora Networks",
+          "url": "/customers/41",
+          "title": ""
+        },
+        {
+          "text": "Email Priya directly",
+          "url": "mailto:priya.brennan@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "1:17 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-03",
+          "body": "Hi Priya, your Growth subscription (CT-1052) renews on Nov 1, 2026. Want to keep the same 101 seats, or adjust before we send the paperwork?",
+          "files": []
+        },
+        {
+          "sender": "Priya Brennan",
+          "addr": "",
+          "to": "",
+          "date": "6:43 PM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-25",
+          "body": "We're growing the team next quarter, so probably more seats. Can you send pricing for 111 and 126?",
+          "files": []
+        }
+      ],
+      "people": "Renewal of growth plan subscription. Replies here go to Priya (Procurement Lead at Aurora Networks) by email, and stay on the customer's timeline.",
+      "address": "mailto:priya.brennan@heritage.com",
+      "detailTitle": "Chat with Priya Brennan"
+    },
+    {
+      "id": "TH-0010",
+      "group": "October",
+      "sender": "Tomás Lindqvist",
+      "time": "Oct 9",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Apex Dynamics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-05",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Apex Dynamics",
+          "url": "/customers/6",
+          "title": "Customer · Apex Dynamics"
+        },
+        {
+          "text": "CT-1008",
+          "url": "/contracts/CT-1008",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Apex Dynamics",
+          "url": "/customers/6",
+          "title": ""
+        },
+        {
+          "text": "Email Tomás directly",
+          "url": "mailto:tomas.lindqvist@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Tomás Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "12:09 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-05",
+          "body": "Hi Veronica, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "",
+          "to": "",
+          "date": "2:23 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-08",
+          "body": "Of course, Tomás. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Tomás Lindqvist",
+          "addr": "",
+          "to": "",
+          "date": "8:24 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-05",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Tomás (Procurement Lead at Apex Dynamics) by email, and stay on the customer's timeline.",
+      "address": "mailto:tomas.lindqvist@summit.com",
+      "detailTitle": "Chat with Tomás Lindqvist"
+    },
+    {
+      "id": "TH-0045",
+      "group": "October",
+      "sender": "Lucas Kim",
+      "time": "Oct 9",
+      "subject": "Invoice INV-00148",
+      "preview": "You: Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+      "company": "Lotus Commerce",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-21",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Lotus Commerce",
+          "url": "/customers/33",
+          "title": "Customer · Lotus Commerce"
+        },
+        {
+          "text": "INV-00148",
+          "url": "/invoices?open=INV-00148",
+          "title": "Invoice INV-00148 · overdue"
+        },
+        {
+          "text": "Open Lotus Commerce",
+          "url": "/customers/33",
+          "title": ""
+        },
+        {
+          "text": "Email Lucas directly",
+          "url": "mailto:lucas.kim@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "1:11 PM",
+          "group": "Wed, Oct 7",
+          "avatar": "avatar-03",
+          "body": "Hi Lucas, a quick reminder that invoice INV-00148 for $12,960 was due on Aug 31, 2026. Could you let me know when we can expect payment?",
+          "files": []
+        },
+        {
+          "sender": "Lucas Kim",
+          "addr": "",
+          "to": "",
+          "date": "3:39 AM",
+          "group": "Thu, Oct 8",
+          "avatar": "avatar-21",
+          "body": "Thanks Jane, it's sitting with our finance team for approval. I've asked them to prioritise it this week.",
+          "files": []
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "1:02 AM",
+          "group": "Fri, Oct 9",
+          "avatar": "avatar-03",
+          "body": "Appreciate it. I'll keep an eye out and resend the PDF if they need it.",
+          "files": []
+        }
+      ],
+      "people": "Invoice INV-00148. Replies here go to Lucas (IT Lead at Lotus Commerce) by email, and stay on the customer's timeline.",
+      "address": "mailto:lucas.kim@heritage.com",
+      "detailTitle": "Chat with Lucas Kim"
+    },
+    {
+      "id": "TH-0064",
+      "group": "October",
+      "sender": "Oliver Haddad",
+      "time": "Oct 8",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Aegean Technologies",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-02",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Aegean Technologies",
+          "url": "/customers/47",
+          "title": "Customer · Aegean Technologies"
+        },
+        {
+          "text": "CT-1062",
+          "url": "/contracts/CT-1062",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Aegean Technologies",
+          "url": "/customers/47",
+          "title": ""
+        },
+        {
+          "text": "Email Oliver directly",
+          "url": "mailto:oliver.haddad@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Oliver Haddad",
+          "addr": "",
+          "to": "",
+          "date": "7:59 AM",
+          "group": "Tue, Oct 6",
+          "avatar": "avatar-02",
+          "body": "Hi John, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "",
+          "to": "",
+          "date": "3:52 PM",
+          "group": "Wed, Oct 7",
+          "avatar": "avatar-12",
+          "body": "Of course, Oliver. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Oliver Haddad",
+          "addr": "",
+          "to": "",
+          "date": "6:29 PM",
+          "group": "Thu, Oct 8",
+          "avatar": "avatar-02",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Oliver (IT Lead at Aegean Technologies) by email, and stay on the customer's timeline.",
+      "address": "mailto:oliver.haddad@heritage.com",
+      "detailTitle": "Chat with Oliver Haddad"
+    },
+    {
+      "id": "TH-0055",
+      "group": "October",
+      "sender": "Oliver Moreau",
+      "time": "Oct 8",
+      "subject": "Premium support add-on – ready to sign",
+      "preview": "You: Hi Oliver, I've sent premium support add-on (CT-1053) for signature. Shout if anything in the order form needs changing.",
+      "company": "Aurora Networks",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-26",
+      "mesh": "mesh-g4",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Aurora Networks",
+          "url": "/customers/41",
+          "title": "Customer · Aurora Networks"
+        },
+        {
+          "text": "CT-1053",
+          "url": "/contracts/CT-1053",
+          "title": "Premium support add-on · sent"
+        },
+        {
+          "text": "Open Aurora Networks",
+          "url": "/customers/41",
+          "title": ""
+        },
+        {
+          "text": "Email Oliver directly",
+          "url": "mailto:oliver.moreau@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "2:15 PM",
+          "group": "Thu, Oct 8",
+          "avatar": "avatar-03",
+          "body": "Hi Oliver, I've sent premium support add-on (CT-1053) for signature. Shout if anything in the order form needs changing.",
+          "files": [
+            "Data-export-Oct.zip",
+            "Logo-pack.zip"
+          ]
+        }
+      ],
+      "people": "Premium support add-on – ready to sign. Replies here go to Oliver (VP of Sales at Aurora Networks) by email, and stay on the customer's timeline.",
+      "address": "mailto:oliver.moreau@heritage.com",
+      "detailTitle": "Chat with Oliver Moreau"
+    },
+    {
+      "id": "TH-0046",
+      "group": "October",
+      "sender": "Lucas Kim",
+      "time": "Oct 7",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Lotus Commerce",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-21",
+      "mesh": "mesh-g1",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Lotus Commerce",
+          "url": "/customers/33",
+          "title": "Customer · Lotus Commerce"
+        },
+        {
+          "text": "CT-1043",
+          "url": "/contracts/CT-1043",
+          "title": "Scale plan subscription · active"
+        },
+        {
+          "text": "Open Lotus Commerce",
+          "url": "/customers/33",
+          "title": ""
+        },
+        {
+          "text": "Email Lucas directly",
+          "url": "mailto:lucas.kim@heritage.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lucas Kim",
+          "addr": "",
+          "to": "",
+          "date": "4:45 AM",
+          "group": "Tue, Oct 6",
+          "avatar": "avatar-21",
+          "body": "Hi Jane, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": [
+            "Logo-pack.zip"
+          ]
+        },
+        {
+          "sender": "Jane Moore",
+          "addr": "",
+          "to": "",
+          "date": "9:30 AM",
+          "group": "Wed, Oct 7",
+          "avatar": "avatar-03",
+          "body": "Of course, Lucas. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Lucas Kim",
+          "addr": "",
+          "to": "",
+          "date": "5:42 PM",
+          "group": "Wed, Oct 7",
+          "avatar": "avatar-21",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": [
+            "Homepage-redesign.fig"
+          ]
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Lucas (IT Lead at Lotus Commerce) by email, and stay on the customer's timeline.",
+      "address": "mailto:lucas.kim@heritage.com",
+      "detailTitle": "Chat with Lucas Kim"
+    },
+    {
+      "id": "TH-0049",
+      "group": "October",
+      "sender": "Mei Novak",
+      "time": "Oct 7",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Andes Fintech",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-18",
+      "mesh": "mesh-g5",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Andes Fintech",
+          "url": "/customers/36",
+          "title": "Customer · Andes Fintech"
+        },
+        {
+          "text": "CT-1046",
+          "url": "/contracts/CT-1046",
+          "title": "Growth plan subscription · active"
+        },
+        {
+          "text": "Open Andes Fintech",
+          "url": "/customers/36",
+          "title": ""
+        },
+        {
+          "text": "Email Mei directly",
+          "url": "mailto:mei.novak@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Mei Novak",
+          "addr": "",
+          "to": "",
+          "date": "11:47 AM",
+          "group": "Tue, Oct 6",
+          "avatar": "avatar-18",
+          "body": "Hi Lily, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "3:51 AM",
+          "group": "Wed, Oct 7",
+          "avatar": "avatar-17",
+          "body": "Of course, Mei. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": []
+        },
+        {
+          "sender": "Mei Novak",
+          "addr": "",
+          "to": "",
+          "date": "4:05 PM",
+          "group": "Wed, Oct 7",
+          "avatar": "avatar-18",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Mei (Finance Manager at Andes Fintech) by email, and stay on the customer's timeline.",
+      "address": "mailto:mei.novak@summit.com",
+      "detailTitle": "Chat with Mei Novak"
+    },
+    {
+      "id": "TH-0012",
+      "group": "October",
+      "sender": "Jonas Novak",
+      "time": "Oct 7",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 2pm is perfect. Thanks!",
+      "company": "Vertex Systems",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-23",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Vertex Systems",
+          "url": "/customers/8",
+          "title": "Customer · Vertex Systems"
+        },
+        {
+          "text": "CT-1010",
+          "url": "/contracts/CT-1010",
+          "title": "Enterprise plan subscription · active"
+        },
+        {
+          "text": "Open Vertex Systems",
+          "url": "/customers/8",
+          "title": ""
+        },
+        {
+          "text": "Email Jonas directly",
+          "url": "mailto:jonas.novak@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Jonas Novak",
+          "addr": "",
+          "to": "",
+          "date": "10:09 AM",
+          "group": "Mon, Oct 5",
+          "avatar": "avatar-23",
+          "body": "Hi Lily, could we find 30 minutes next week to go over adoption? A few teams aren't using the workflows yet.",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "4:41 PM",
+          "group": "Tue, Oct 6",
+          "avatar": "avatar-17",
+          "body": "Of course, Jonas. Tuesday or Thursday afternoon both work on my side. I'll bring usage numbers per team.",
+          "files": [
+            "Homepage-redesign.fig"
+          ]
+        },
+        {
+          "sender": "Jonas Novak",
+          "addr": "",
+          "to": "",
+          "date": "1:51 PM",
+          "group": "Wed, Oct 7",
+          "avatar": "avatar-23",
+          "body": "Thursday at 2pm is perfect. Thanks!",
+          "files": []
+        }
+      ],
+      "people": "Quarterly check-in. Replies here go to Jonas (IT Lead at Vertex Systems) by email, and stay on the customer's timeline.",
+      "address": "mailto:jonas.novak@summit.com",
+      "detailTitle": "Chat with Jonas Novak"
+    },
+    {
+      "id": "TH-0060",
+      "group": "October",
+      "sender": "Lucas Haddad",
+      "time": "Oct 7",
+      "subject": "Workflow automation add-on – ready to sign",
+      "preview": "You: Hi Lucas, I've sent workflow automation add-on (CT-1058) for signature. Shout if anything in the order form needs changing.",
+      "company": "Straits Digital Labs",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-20",
+      "mesh": "mesh-g3",
+      "path": "/messages",
+      "links": [
+        {
+          "text": "Straits Digital Labs",
+          "url": "/customers/44",
+          "title": "Customer · Straits Digital Labs"
+        },
+        {
+          "text": "CT-1058",
+          "url": "/contracts/CT-1058",
+          "title": "Workflow automation add-on · sent"
+        },
+        {
+          "text": "Open Straits Digital Labs",
+          "url": "/customers/44",
+          "title": ""
+        },
+        {
+          "text": "Email Lucas directly",
+          "url": "mailto:lucas.haddad@summit.com",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "",
+          "to": "",
+          "date": "2:48 AM",
+          "group": "Wed, Oct 7",
+          "avatar": "avatar-17",
+          "body": "Hi Lucas, I've sent workflow automation add-on (CT-1058) for signature. Shout if anything in the order form needs changing.",
+          "files": []
+        }
+      ],
+      "people": "Workflow automation add-on – ready to sign. Replies here go to Lucas (IT Lead at Straits Digital Labs) by email, and stay on the customer's timeline.",
+      "address": "mailto:lucas.haddad@summit.com",
+      "detailTitle": "Chat with Lucas Haddad"
+    }
+  ]
+}

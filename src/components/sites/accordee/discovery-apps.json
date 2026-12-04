@@ -1,0 +1,2412 @@
+[
+  {
+    "id": "stripe",
+    "name": "Stripe MCP",
+    "badge": "Essential",
+    "connected": true,
+    "purpose": "Import payments and refunds into Transactions",
+    "description": "Manage your payments seamlessly with Stripe MCP. This platform allows you to handle transactions, track revenue, and analyze financial data all in one place.",
+    "section": "Recommended",
+    "category": "Finance",
+    "asset": "/sites/accordee/apps/stripe.png",
+    "framed": false,
+    "heading": "Stripe MCP on CRM",
+    "website": "stripe.com/apps/mcp",
+    "tags": [
+      "Accounting",
+      "Finance",
+      "Payment",
+      "Payout",
+      "Customer",
+      "Subscription"
+    ],
+    "details": [
+      "Enhance the efficiency of your Stripe integrations with AI-powered support integrated directly into our CRM through Stripe MCP (Model Context Protocol).",
+      "By connecting to the Stripe MCP (Model Context Protocol) server, you will elevate our CRM’s agent functionalities, enabling seamless access to your Stripe data and the ability to execute actions on your Stripe account from within our CRM."
+    ],
+    "features": [
+      [
+        "Read Stripe Data",
+        "Explore your Stripe data thoroughly to uncover vital insights that can shape your business strategies."
+      ],
+      [
+        "Analyze Recent Events",
+        "Regularly reviewing this information allows you to adapt swiftly and maintain your industry edge."
+      ],
+      [
+        "Suggest Possible Actions",
+        "Identify practical steps you can take based on your recent Stripe activities."
+      ],
+      [
+        "Perform Actions On Your Behalf",
+        "Take advantage of automated tasks that can optimize your Stripe operations."
+      ]
+    ],
+    "site": "https://stripe.com/",
+    "docs": "https://docs.accordee.app/apps/stripe",
+    "statusUrl": "https://status.stripe.com/",
+    "support": "support@stripe.com",
+    "order": 0
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "connected": true,
+    "purpose": "Post workflow updates and alerts to channels",
+    "description": "Connect with your team effortlessly using Slack. This messaging app enables real time communication, file sharing, and collaboration across channels.",
+    "section": "Recommended",
+    "category": "Communication",
+    "asset": "/sites/accordee/apps/slack.png",
+    "framed": true,
+    "heading": "Slack Integration",
+    "website": "slack.com/apps/crm",
+    "tags": [
+      "Communication",
+      "Team",
+      "Messaging",
+      "Notifications",
+      "Productivity"
+    ],
+    "details": [
+      "Connect with your team effortlessly using Slack. This messaging app enables real-time communication, file sharing, and collaboration across channels.",
+      "Our AI agent can securely interface with your Slack workspace to read channels, summarize lengthy conversation threads, and send automated notifications on your behalf."
+    ],
+    "features": [
+      [
+        "Read Messages",
+        "Gain instant context by allowing the CRM to surface recent relevant discussions."
+      ],
+      [
+        "Analyze Threads",
+        "Automatically summarize long threads to extract decisions without manually scrolling."
+      ],
+      [
+        "Suggest Replies",
+        "Generate context-aware responses to pending team questions."
+      ],
+      [
+        "Send Notifications",
+        "Automate alerts to specific users or entire channels whenever significant CRM events occur."
+      ]
+    ],
+    "site": "https://slack.com/",
+    "docs": "https://docs.accordee.app/apps/slack",
+    "statusUrl": "https://status.slack.com/",
+    "support": "support@slack.com",
+    "order": 1
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "badge": "Workspace",
+    "connected": false,
+    "purpose": "Publish digests and link pages to records",
+    "description": "Connect Notion to organize your documents, projects, and notes alongside your CRM agents.",
+    "section": "Recommended",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/apps/notion.png",
+    "framed": true,
+    "heading": "Notion Integration",
+    "website": "notion.so",
+    "tags": [
+      "Productivity",
+      "Workspace",
+      "Notes",
+      "Wiki",
+      "Documentation"
+    ],
+    "details": [
+      "Connect Notion to organize documents, projects, and notes.",
+      "Allow the AI agent to retrieve context and synchronize notes directly to Notion."
+    ],
+    "features": [
+      [
+        "Search Knowledge Base",
+        "Instantly surface relevant documentation and company policies."
+      ],
+      [
+        "Draft Documents",
+        "Automatically format and push meeting notes directly to Notion."
+      ],
+      [
+        "Sync Tasks",
+        "Keep task databases aligned with CRM action items."
+      ],
+      [
+        "Analyze Project Status",
+        "Review roadmaps to provide updates directly from the CRM."
+      ]
+    ],
+    "site": "https://notion.so/",
+    "docs": "https://docs.accordee.app/apps/notion",
+    "statusUrl": "https://status.notion.so/",
+    "support": "support@notion.so",
+    "order": 3
+  },
+  {
+    "id": "email",
+    "name": "Email inbox",
+    "connected": true,
+    "purpose": "Thread customer emails into Messages",
+    "description": "Connect a shared mailbox so customer emails thread into Messages automatically and replies go out from your own address.",
+    "section": "Recommended",
+    "category": "Emails",
+    "asset": "/sites/accordee/discovery/email.svg",
+    "framed": true,
+    "heading": "Email inbox",
+    "website": "Built in · IMAP / SMTP",
+    "tags": [
+      "Email",
+      "Messages",
+      "Inbox"
+    ],
+    "details": [
+      "Connect a shared mailbox (Google Workspace, Microsoft 365 or any IMAP/SMTP provider) and every conversation with a customer contact lands in Messages, threaded by contact.",
+      "Replies and workflow emails are sent from your own address, so customers see a normal email."
+    ],
+    "features": [
+      [
+        "Two-way sync",
+        "New emails appear in Messages within a minute."
+      ],
+      [
+        "Send as you",
+        "Replies and workflow emails use your address and signature."
+      ]
+    ],
+    "site": "https://xn--built%20in%20%20imap-n7a/",
+    "docs": "https://docs.accordee.app/apps/email",
+    "statusUrl": "https://status.xn--built%20in%20%20imap-n7a/",
+    "support": "support@Built in %C2%B7 IMAP",
+    "order": 4
+  },
+  {
+    "id": "gcal",
+    "name": "Google Calendar",
+    "connected": true,
+    "purpose": "Book check-ins and see meetings on records",
+    "description": "Organize your schedule efficiently with Google Calendar. Sync your events, set reminders, and share your calendar with others to stay on top of your commitments.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/apps/gcal.png",
+    "framed": false,
+    "heading": "Google Calendar",
+    "website": "calendar.google.com",
+    "tags": [
+      "Scheduling",
+      "Calendar",
+      "Meetings",
+      "Time Management",
+      "Planning"
+    ],
+    "details": [
+      "Organize your schedule efficiently with Google Calendar.",
+      "Allow the AI agent to manage your calendar, find optimal meeting times, and resolve scheduling conflicts."
+    ],
+    "features": [
+      [
+        "Read Schedule",
+        "Seamlessly cross-reference client availability with internal team schedules."
+      ],
+      [
+        "Analyze Conflicts",
+        "Automatically detect double bookings and suggest alternatives."
+      ],
+      [
+        "Suggest Meeting Times",
+        "Draft localized emails suggesting the absolute best availability blocks."
+      ],
+      [
+        "Create Events",
+        "Instantly deploy Google Meet links and calendar invites."
+      ]
+    ],
+    "site": "https://calendar.google.com/",
+    "docs": "https://docs.accordee.app/apps/gcal",
+    "statusUrl": "https://status.calendar.google.com/",
+    "support": "support@calendar.google.com",
+    "order": 2
+  },
+  {
+    "id": "jirawm",
+    "name": "Jira Work Management",
+    "connected": false,
+    "purpose": "Plan onboarding projects for business teams",
+    "description": "Run onboarding and account projects for non-engineering teams in Jira Work Management.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/jirawm.png",
+    "framed": true,
+    "heading": "Jira Work Management Integration",
+    "website": "atlassian.com/jira/work-management",
+    "tags": [
+      "Projects",
+      "Business teams",
+      "Tasks"
+    ],
+    "details": [
+      "Run onboarding and account projects for non-engineering teams in Jira Work Management.",
+      "A signed contract can start a project from a template, and its progress is shown on the contract."
+    ],
+    "features": [
+      [
+        "Projects from contracts",
+        "Kick off work when a deal closes."
+      ],
+      [
+        "Progress on records",
+        "Open and done items on the contract."
+      ]
+    ],
+    "site": "https://atlassian.com/",
+    "docs": "https://docs.accordee.app/apps/jirawm",
+    "statusUrl": "https://status.atlassian.com/",
+    "support": "support@atlassian.com",
+    "order": 14
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "connected": false,
+    "purpose": "Turn customer feedback into Linear issues",
+    "description": "Send customer requests to Linear and know which accounts are waiting on each issue.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/linear.png",
+    "framed": true,
+    "heading": "Linear Integration",
+    "website": "linear.app",
+    "tags": [
+      "Issues",
+      "Product",
+      "Feedback"
+    ],
+    "details": [
+      "Send customer requests to Linear and know which accounts are waiting on each issue.",
+      "Create or link issues from a customer or message, and get an Inbox update when Linear marks them done."
+    ],
+    "features": [
+      [
+        "Feedback to issues",
+        "One click from a message to an issue."
+      ],
+      [
+        "Done alerts",
+        "Tell customers the moment it ships."
+      ]
+    ],
+    "site": "https://linear.app/",
+    "docs": "https://docs.accordee.app/apps/linear",
+    "statusUrl": "https://status.linear.app/",
+    "support": "support@linear.app",
+    "order": 15
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "connected": false,
+    "purpose": "Attach Dropbox files to records",
+    "description": "Store contracts, proposals and onboarding files in Dropbox and attach them to records.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/dropbox.png",
+    "framed": false,
+    "heading": "Dropbox Integration",
+    "website": "dropbox.com",
+    "tags": [
+      "Files",
+      "Storage",
+      "Sharing"
+    ],
+    "details": [
+      "Store contracts, proposals and onboarding files in Dropbox and attach them to records.",
+      "Pick files on any customer or contract, and signed contract PDFs can be saved to a Dropbox folder."
+    ],
+    "features": [
+      [
+        "File picker",
+        "Attach files without downloading them."
+      ],
+      [
+        "Auto-save PDFs",
+        "Signed contracts saved for you."
+      ]
+    ],
+    "site": "https://dropbox.com/",
+    "docs": "https://docs.accordee.app/apps/dropbox",
+    "statusUrl": "https://status.dropbox.com/",
+    "support": "support@dropbox.com",
+    "order": 17
+  },
+  {
+    "id": "onedrive",
+    "name": "OneDrive",
+    "connected": false,
+    "purpose": "Attach OneDrive files to records",
+    "description": "Keep files in OneDrive and link them to the customers and contracts they belong to.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/onedrive.png",
+    "framed": true,
+    "heading": "OneDrive Integration",
+    "website": "onedrive.live.com",
+    "tags": [
+      "Files",
+      "Microsoft 365",
+      "Storage"
+    ],
+    "details": [
+      "Keep files in OneDrive and link them to the customers and contracts they belong to.",
+      "Pick files from OneDrive on any record; previews open inline and stay in sync."
+    ],
+    "features": [
+      [
+        "File picker",
+        "Link files from any folder."
+      ],
+      [
+        "Live previews",
+        "Always the latest version."
+      ]
+    ],
+    "site": "https://onedrive.live.com/",
+    "docs": "https://docs.accordee.app/apps/onedrive",
+    "statusUrl": "https://status.onedrive.live.com/",
+    "support": "support@onedrive.live.com",
+    "order": 18
+  },
+  {
+    "id": "onenote",
+    "name": "OneNote",
+    "connected": false,
+    "purpose": "File meeting notes under customers",
+    "description": "Write meeting notes in OneNote and see them on the customer profile.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/onenote.png",
+    "framed": true,
+    "heading": "OneNote Integration",
+    "website": "onenote.com",
+    "tags": [
+      "Notes",
+      "Meetings",
+      "Microsoft 365"
+    ],
+    "details": [
+      "Write meeting notes in OneNote and see them on the customer profile.",
+      "Tag a page with a customer and it appears in their notes, searchable from ⌘K."
+    ],
+    "features": [
+      [
+        "Note sync",
+        "Tagged pages show on customers."
+      ],
+      [
+        "Searchable",
+        "Find notes from the command palette."
+      ]
+    ],
+    "site": "https://onenote.com/",
+    "docs": "https://docs.accordee.app/apps/onenote",
+    "statusUrl": "https://status.onenote.com/",
+    "support": "support@onenote.com",
+    "order": 19
+  },
+  {
+    "id": "word",
+    "name": "Microsoft Word",
+    "connected": false,
+    "purpose": "Generate contracts and proposals as Word files",
+    "description": "Create proposals and contract documents in Word, filled in from CRM data.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/word.png",
+    "framed": true,
+    "heading": "Microsoft Word Integration",
+    "website": "microsoft.com/word",
+    "tags": [
+      "Documents",
+      "Contracts",
+      "Microsoft 365"
+    ],
+    "details": [
+      "Create proposals and contract documents in Word, filled in from CRM data.",
+      "Templates pull in the customer, plan, seats and terms, and the finished file is attached to the contract."
+    ],
+    "features": [
+      [
+        "Templates",
+        "Merge fields from any contract."
+      ],
+      [
+        "Attach to records",
+        "Documents saved on the contract."
+      ]
+    ],
+    "site": "https://microsoft.com/",
+    "docs": "https://docs.accordee.app/apps/word",
+    "statusUrl": "https://status.microsoft.com/",
+    "support": "support@microsoft.com",
+    "order": 20
+  },
+  {
+    "id": "excel",
+    "name": "Microsoft Excel",
+    "badge": "Essential",
+    "connected": false,
+    "purpose": "Export tables and sync spreadsheets",
+    "description": "Create and analyze spreadsheets with Microsoft Excel. Utilize powerful formulas, pivot tables, and data visualization tools to gain insights.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/apps/excel.png",
+    "framed": true,
+    "heading": "Microsoft Excel Integration",
+    "website": "microsoft.com/excel",
+    "tags": [
+      "Spreadsheets",
+      "Exports",
+      "Microsoft 365"
+    ],
+    "details": [
+      "Create and analyze spreadsheets with Microsoft Excel. Utilize powerful formulas, pivot tables, and data visualization tools to gain insights.",
+      "Export any table to Excel, or keep a workbook in sync so finance always has the latest numbers."
+    ],
+    "features": [
+      [
+        "Table exports",
+        "Any view, with your filters."
+      ],
+      [
+        "Live workbooks",
+        "A sheet that refreshes on its own."
+      ]
+    ],
+    "site": "https://microsoft.com/",
+    "docs": "https://docs.accordee.app/apps/excel",
+    "statusUrl": "https://status.microsoft.com/",
+    "support": "support@microsoft.com",
+    "order": 21
+  },
+  {
+    "id": "powerpoint",
+    "name": "Microsoft PowerPoint",
+    "connected": false,
+    "purpose": "Build QBR decks from account data",
+    "description": "Turn account data into PowerPoint decks for quarterly business reviews.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/powerpoint.png",
+    "framed": true,
+    "heading": "Microsoft PowerPoint Integration",
+    "website": "microsoft.com/powerpoint",
+    "tags": [
+      "Presentations",
+      "QBRs",
+      "Microsoft 365"
+    ],
+    "details": [
+      "Turn account data into PowerPoint decks for quarterly business reviews.",
+      "Rune fills a QBR template with usage, invoices and renewal details, ready for you to edit."
+    ],
+    "features": [
+      [
+        "QBR decks",
+        "A first draft from real numbers."
+      ],
+      [
+        "Template fields",
+        "Your own deck, filled in."
+      ]
+    ],
+    "site": "https://microsoft.com/",
+    "docs": "https://docs.accordee.app/apps/powerpoint",
+    "statusUrl": "https://status.microsoft.com/",
+    "support": "support@microsoft.com",
+    "order": 22
+  },
+  {
+    "id": "adobe",
+    "name": "Adobe Acrobat",
+    "connected": false,
+    "purpose": "Send contracts for e-signature",
+    "description": "Send contracts for signature with Adobe Acrobat Sign and track them from Awaiting signature to Active.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/adobe.png",
+    "framed": false,
+    "heading": "Adobe Acrobat Integration",
+    "website": "adobe.com/sign",
+    "tags": [
+      "E-signature",
+      "Contracts",
+      "PDF"
+    ],
+    "details": [
+      "Send contracts for signature with Adobe Acrobat Sign and track them from Awaiting signature to Active.",
+      "When every signer has signed, the contract moves to Active and the signed PDF is attached."
+    ],
+    "features": [
+      [
+        "E-signature",
+        "Send a contract to its signers."
+      ],
+      [
+        "Auto status",
+        "Signed means Active, no manual step."
+      ]
+    ],
+    "site": "https://adobe.com/",
+    "docs": "https://docs.accordee.app/apps/adobe",
+    "statusUrl": "https://status.adobe.com/",
+    "support": "support@adobe.com",
+    "order": 23
+  },
+  {
+    "id": "asana",
+    "name": "Asana",
+    "connected": false,
+    "purpose": "Create onboarding projects when contracts are signed",
+    "description": "Plan onboarding and delivery work in Asana, started straight from a signed contract.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/asana.png",
+    "framed": true,
+    "heading": "Asana Integration",
+    "website": "asana.com",
+    "tags": [
+      "Projects",
+      "Tasks",
+      "Onboarding"
+    ],
+    "details": [
+      "Plan onboarding and delivery work in Asana, started straight from a signed contract.",
+      "A workflow step creates an Asana project from a template when a contract is signed, and its progress shows on the contract."
+    ],
+    "features": [
+      [
+        "Projects from contracts",
+        "Start an onboarding project the moment a deal closes."
+      ],
+      [
+        "Progress on records",
+        "See open and completed Asana tasks on the contract."
+      ]
+    ],
+    "site": "https://asana.com/",
+    "docs": "https://docs.accordee.app/apps/asana",
+    "statusUrl": "https://status.asana.com/",
+    "support": "support@asana.com",
+    "order": 33
+  },
+  {
+    "id": "jira",
+    "name": "Jira",
+    "connected": false,
+    "purpose": "Link customer requests to Jira issues",
+    "description": "Connect customer feature requests and bugs to the Jira issues your engineers work on.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/jira.png",
+    "framed": true,
+    "heading": "Jira Integration",
+    "website": "atlassian.com/jira",
+    "tags": [
+      "Issues",
+      "Engineering",
+      "Feedback"
+    ],
+    "details": [
+      "Connect customer feature requests and bugs to the Jira issues your engineers work on.",
+      "Link an issue to a customer or contract and get an Inbox update when it ships, so you can tell the customer."
+    ],
+    "features": [
+      [
+        "Linked issues",
+        "See which customers asked for each issue."
+      ],
+      [
+        "Shipped alerts",
+        "Get notified when a linked issue is done."
+      ]
+    ],
+    "site": "https://atlassian.com/",
+    "docs": "https://docs.accordee.app/apps/jira",
+    "statusUrl": "https://status.atlassian.com/",
+    "support": "support@atlassian.com",
+    "order": 34
+  },
+  {
+    "id": "trello",
+    "name": "Trello",
+    "connected": false,
+    "purpose": "Turn CRM tasks into Trello cards",
+    "description": "Keep lightweight boards in Trello and send CRM tasks to them with one click.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/trello.png",
+    "framed": true,
+    "heading": "Trello Integration",
+    "website": "trello.com",
+    "tags": [
+      "Boards",
+      "Cards",
+      "Tasks"
+    ],
+    "details": [
+      "Keep lightweight boards in Trello and send CRM tasks to them with one click.",
+      "Tasks and workflow steps can create cards on any board, and moving a card to Done ticks off the CRM task."
+    ],
+    "features": [
+      [
+        "Cards from tasks",
+        "Send a task to any Trello list."
+      ],
+      [
+        "Two-way status",
+        "Done in Trello means done in the CRM."
+      ]
+    ],
+    "site": "https://trello.com/",
+    "docs": "https://docs.accordee.app/apps/trello",
+    "statusUrl": "https://status.trello.com/",
+    "support": "support@trello.com",
+    "order": 35
+  },
+  {
+    "id": "confluence",
+    "name": "Confluence",
+    "connected": false,
+    "purpose": "Attach account plans and docs to customers",
+    "description": "Keep account plans, playbooks and meeting notes in Confluence, linked to the right customer.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/confluence.png",
+    "framed": true,
+    "heading": "Confluence Integration",
+    "website": "atlassian.com/confluence",
+    "tags": [
+      "Docs",
+      "Wiki",
+      "Knowledge"
+    ],
+    "details": [
+      "Keep account plans, playbooks and meeting notes in Confluence, linked to the right customer.",
+      "Link pages to customers and contracts, and Rune can read them when drafting emails or summaries."
+    ],
+    "features": [
+      [
+        "Linked pages",
+        "Account plans one click away from the customer."
+      ],
+      [
+        "Context for Rune",
+        "Agents read linked pages for better drafts."
+      ]
+    ],
+    "site": "https://atlassian.com/",
+    "docs": "https://docs.accordee.app/apps/confluence",
+    "statusUrl": "https://status.atlassian.com/",
+    "support": "support@atlassian.com",
+    "order": 36
+  },
+  {
+    "id": "gdrive",
+    "name": "Google Drive",
+    "connected": false,
+    "purpose": "Attach Drive files to customers and contracts",
+    "description": "Store signed PDFs, proposals and decks in Google Drive and attach them to records.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/gdrive.png",
+    "framed": true,
+    "heading": "Google Drive Integration",
+    "website": "drive.google.com",
+    "tags": [
+      "Files",
+      "Documents",
+      "Storage"
+    ],
+    "details": [
+      "Store signed PDFs, proposals and decks in Google Drive and attach them to records.",
+      "Pick files from Drive on any customer or contract, and new contract PDFs can be saved to a shared folder automatically."
+    ],
+    "features": [
+      [
+        "File picker",
+        "Attach Drive files without downloading them."
+      ],
+      [
+        "Auto-save PDFs",
+        "Signed contracts land in a folder you choose."
+      ]
+    ],
+    "site": "https://drive.google.com/",
+    "docs": "https://docs.accordee.app/apps/gdrive",
+    "statusUrl": "https://status.drive.google.com/",
+    "support": "support@drive.google.com",
+    "order": 37
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote",
+    "connected": false,
+    "purpose": "Save meeting notes to customer profiles",
+    "description": "Write meeting notes in Evernote and file them under the customer they belong to.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/evernote.png",
+    "framed": true,
+    "heading": "Evernote Integration",
+    "website": "evernote.com",
+    "tags": [
+      "Notes",
+      "Meetings"
+    ],
+    "details": [
+      "Write meeting notes in Evernote and file them under the customer they belong to.",
+      "Tag a note with a customer name and it appears in their notes, searchable from ⌘K."
+    ],
+    "features": [
+      [
+        "Note sync",
+        "Tagged notes show on the customer profile."
+      ],
+      [
+        "Searchable",
+        "Find notes from the command palette."
+      ]
+    ],
+    "site": "https://evernote.com/",
+    "docs": "https://docs.accordee.app/apps/evernote",
+    "statusUrl": "https://status.evernote.com/",
+    "support": "support@evernote.com",
+    "order": 38
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "connected": false,
+    "purpose": "Share design files with customers from the CRM",
+    "description": "Share mockups and proposals designed in Figma with the customers you're working with.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/figma.png",
+    "framed": true,
+    "heading": "Figma Integration",
+    "website": "figma.com",
+    "tags": [
+      "Design",
+      "Mockups",
+      "Files"
+    ],
+    "details": [
+      "Share mockups and proposals designed in Figma with the customers you're working with.",
+      "Link Figma files to a customer or contract and they preview inline; comments from customers come back as Inbox updates."
+    ],
+    "features": [
+      [
+        "Inline previews",
+        "See the latest frame without opening Figma."
+      ],
+      [
+        "Comment updates",
+        "Customer comments arrive in your Inbox."
+      ]
+    ],
+    "site": "https://figma.com/",
+    "docs": "https://docs.accordee.app/apps/figma",
+    "statusUrl": "https://status.figma.com/",
+    "support": "support@figma.com",
+    "order": 39
+  },
+  {
+    "id": "framer",
+    "name": "Framer",
+    "connected": false,
+    "purpose": "Turn Framer form sign-ups into customers",
+    "description": "Send leads from your Framer site's forms straight into Customers with the page they came from.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/framer.png",
+    "framed": false,
+    "heading": "Framer Integration",
+    "website": "framer.com",
+    "tags": [
+      "Website",
+      "Forms",
+      "Leads"
+    ],
+    "details": [
+      "Send leads from your Framer site's forms straight into Customers with the page they came from.",
+      "Every form submission creates or updates a customer and starts the onboarding workflow you choose."
+    ],
+    "features": [
+      [
+        "Form capture",
+        "Form entries become customers."
+      ],
+      [
+        "Source pages",
+        "Know which page brought each lead."
+      ]
+    ],
+    "site": "https://framer.com/",
+    "docs": "https://docs.accordee.app/apps/framer",
+    "statusUrl": "https://status.framer.com/",
+    "support": "support@framer.com",
+    "order": 48
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "connected": false,
+    "purpose": "Sync Webflow forms and CMS with your CRM",
+    "description": "Capture Webflow form leads and publish customer stories to your Webflow CMS.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/webflow.png",
+    "framed": true,
+    "heading": "Webflow Integration",
+    "website": "webflow.com",
+    "tags": [
+      "Website",
+      "CMS",
+      "Forms"
+    ],
+    "details": [
+      "Capture Webflow form leads and publish customer stories to your Webflow CMS.",
+      "Form submissions create customers, and approved case studies can be pushed to a CMS collection."
+    ],
+    "features": [
+      [
+        "Lead forms",
+        "Webflow forms create customers."
+      ],
+      [
+        "CMS publish",
+        "Push customer stories to your site."
+      ]
+    ],
+    "site": "https://webflow.com/",
+    "docs": "https://docs.accordee.app/apps/webflow",
+    "statusUrl": "https://status.webflow.com/",
+    "support": "support@webflow.com",
+    "order": 49
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "connected": false,
+    "purpose": "Sync customers and contracts with Airtable bases",
+    "description": "Keep an Airtable base in step with your customers and contracts for planning and reporting.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/airtable.png",
+    "framed": true,
+    "heading": "Airtable Integration",
+    "website": "airtable.com",
+    "tags": [
+      "Database",
+      "Sync",
+      "Bases"
+    ],
+    "details": [
+      "Keep an Airtable base in step with your customers and contracts for planning and reporting.",
+      "Records sync both ways on a schedule, and fields you map stay matched to CRM fields."
+    ],
+    "features": [
+      [
+        "Two-way sync",
+        "Bases and the CRM stay in step."
+      ],
+      [
+        "Field mapping",
+        "Pick which columns map to which fields."
+      ]
+    ],
+    "site": "https://airtable.com/",
+    "docs": "https://docs.accordee.app/apps/airtable",
+    "statusUrl": "https://status.airtable.com/",
+    "support": "support@airtable.com",
+    "order": 51
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "connected": false,
+    "purpose": "Turn signed contracts into ClickUp projects",
+    "description": "Start onboarding projects in ClickUp when a contract is signed and see their progress on the customer.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/clickup.png",
+    "framed": true,
+    "heading": "ClickUp Integration",
+    "website": "clickup.com",
+    "tags": [
+      "Projects",
+      "Tasks",
+      "Docs"
+    ],
+    "details": [
+      "Start onboarding projects in ClickUp when a contract is signed and see their progress on the customer.",
+      "Each signed contract creates a ClickUp list from your template; task status flows back to the CRM."
+    ],
+    "features": [
+      [
+        "Project templates",
+        "Spin up onboarding from a template."
+      ],
+      [
+        "Status sync",
+        "See project progress on the customer."
+      ]
+    ],
+    "site": "https://clickup.com/",
+    "docs": "https://docs.accordee.app/apps/clickup",
+    "statusUrl": "https://status.clickup.com/",
+    "support": "support@clickup.com",
+    "order": 52
+  },
+  {
+    "id": "monday",
+    "name": "monday.com",
+    "connected": false,
+    "purpose": "Run onboarding boards in monday.com",
+    "description": "Create monday.com items for new customers and keep their status visible on the customer profile.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/monday.png",
+    "framed": true,
+    "heading": "monday.com Integration",
+    "website": "monday.com",
+    "tags": [
+      "Boards",
+      "Projects",
+      "Automation"
+    ],
+    "details": [
+      "Create monday.com items for new customers and keep their status visible on the customer profile.",
+      "New customers and signed contracts add items to the board you choose; board status shows in the CRM."
+    ],
+    "features": [
+      [
+        "Board items",
+        "New customers become board items."
+      ],
+      [
+        "Status column",
+        "See board status on the customer."
+      ]
+    ],
+    "site": "https://monday.com/",
+    "docs": "https://docs.accordee.app/apps/monday",
+    "statusUrl": "https://status.monday.com/",
+    "support": "support@monday.com",
+    "order": 53
+  },
+  {
+    "id": "workflowy",
+    "name": "Workflowy",
+    "connected": false,
+    "purpose": "Keep account plans as Workflowy outlines",
+    "description": "Link Workflowy outlines to customers so account plans and meeting notes are one click away.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/workflowy.png",
+    "framed": false,
+    "heading": "Workflowy Integration",
+    "website": "workflowy.com",
+    "tags": [
+      "Notes",
+      "Outlines",
+      "Planning"
+    ],
+    "details": [
+      "Link Workflowy outlines to customers so account plans and meeting notes are one click away.",
+      "Each customer can link to a Workflowy bullet; new notes from meetings are added as children."
+    ],
+    "features": [
+      [
+        "Linked outlines",
+        "Open a customer's plan in Workflowy."
+      ],
+      [
+        "Meeting notes",
+        "Add notes under the right bullet."
+      ]
+    ],
+    "site": "https://workflowy.com/",
+    "docs": "https://docs.accordee.app/apps/workflowy",
+    "statusUrl": "https://status.workflowy.com/",
+    "support": "support@workflowy.com",
+    "order": 54
+  },
+  {
+    "id": "office",
+    "name": "Microsoft 365",
+    "connected": false,
+    "purpose": "Use Word, Excel and Outlook with your CRM",
+    "description": "Connect Microsoft 365 once to use Word, Excel, PowerPoint and Outlook across the CRM.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/office.png",
+    "framed": true,
+    "heading": "Microsoft 365 Integration",
+    "website": "microsoft365.com",
+    "tags": [
+      "Office",
+      "Documents",
+      "Calendar"
+    ],
+    "details": [
+      "Connect Microsoft 365 once to use Word, Excel, PowerPoint and Outlook across the CRM.",
+      "One sign-in covers every Microsoft app, with documents saved to OneDrive and mail threaded into Messages."
+    ],
+    "features": [
+      [
+        "Single sign-in",
+        "One connection for all Office apps."
+      ],
+      [
+        "Shared files",
+        "Documents save to OneDrive automatically."
+      ]
+    ],
+    "site": "https://microsoft365.com/",
+    "docs": "https://docs.accordee.app/apps/office",
+    "statusUrl": "https://status.microsoft365.com/",
+    "support": "support@microsoft365.com",
+    "order": 55
+  },
+  {
+    "id": "creativecloud",
+    "name": "Adobe Creative Cloud",
+    "connected": false,
+    "purpose": "Share brand assets and proposals from Creative Cloud",
+    "description": "Attach Creative Cloud files to customers and keep proposal designs and brand assets in one place.",
+    "section": "Collaboration",
+    "category": "Collaboration",
+    "asset": "/sites/accordee/discovery/creativecloud.png",
+    "framed": false,
+    "heading": "Adobe Creative Cloud Integration",
+    "website": "adobe.com/creativecloud",
+    "tags": [
+      "Design",
+      "Assets",
+      "Brand"
+    ],
+    "details": [
+      "Attach Creative Cloud files to customers and keep proposal designs and brand assets in one place.",
+      "Files from Creative Cloud Libraries can be attached to any record and stay up to date when edited."
+    ],
+    "features": [
+      [
+        "Asset library",
+        "Attach design files to records."
+      ],
+      [
+        "Live files",
+        "Attached files update when edited."
+      ]
+    ],
+    "site": "https://adobe.com/",
+    "docs": "https://docs.accordee.app/apps/creativecloud",
+    "statusUrl": "https://status.adobe.com/",
+    "support": "support@adobe.com",
+    "order": 56
+  },
+  {
+    "id": "webhooks",
+    "name": "Webhooks",
+    "connected": false,
+    "purpose": "Send CRM events to any URL as JSON",
+    "description": "Send CRM events – new contracts, payments, overdue invoices – to any URL as JSON, and use them as workflow actions.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/webhooks.svg",
+    "framed": true,
+    "heading": "Outgoing webhooks",
+    "website": "Built in · HTTPS",
+    "tags": [
+      "Developer",
+      "Events",
+      "Automation"
+    ],
+    "details": [
+      "Pick the events you care about and the CRM POSTs a signed JSON payload to your endpoint each time one happens.",
+      "Webhooks can also be added as a step in any workflow."
+    ],
+    "features": [
+      [
+        "Signed payloads",
+        "Every request carries an HMAC signature you can verify."
+      ],
+      [
+        "Retries",
+        "Failed deliveries retry with backoff for 24 hours."
+      ]
+    ],
+    "site": "https://xn--built%20in%20%20https-78a/",
+    "docs": "https://docs.accordee.app/apps/webhooks",
+    "statusUrl": "https://status.xn--built%20in%20%20https-78a/",
+    "support": "support@Built in %C2%B7 HTTPS",
+    "order": 5
+  },
+  {
+    "id": "csv",
+    "name": "CSV import",
+    "connected": false,
+    "purpose": "Import customers and contracts from a spreadsheet",
+    "description": "Bring customers, contacts and contracts in from a spreadsheet with column mapping and a preview.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/csv.svg",
+    "framed": true,
+    "heading": "CSV import",
+    "website": "Built in",
+    "tags": [
+      "Import",
+      "Data",
+      "Spreadsheets"
+    ],
+    "details": [
+      "Upload a CSV, map its columns to CRM fields and preview the result before anything is saved.",
+      "Duplicates are matched by website or email and updated instead of created twice."
+    ],
+    "features": [
+      [
+        "Column mapping",
+        "Match spreadsheet columns to fields once, reuse next time."
+      ],
+      [
+        "Preview",
+        "See every change before you import it."
+      ]
+    ],
+    "site": "https://built%20in/",
+    "docs": "https://docs.accordee.app/apps/csv",
+    "statusUrl": "https://status.built%20in/",
+    "support": "support@Built in",
+    "order": 6
+  },
+  {
+    "id": "api",
+    "name": "REST API",
+    "connected": false,
+    "purpose": "Read and write records with scoped API keys",
+    "description": "Read and write every record from your own code with scoped API keys.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/api.svg",
+    "framed": true,
+    "heading": "REST API",
+    "website": "Built in · api keys",
+    "tags": [
+      "Developer",
+      "API"
+    ],
+    "details": [
+      "Create API keys scoped to the records they need and call the same endpoints the app uses.",
+      "Every request is logged with the key that made it."
+    ],
+    "features": [
+      [
+        "Scoped keys",
+        "Limit a key to read-only or to specific modules."
+      ],
+      [
+        "Request log",
+        "Audit every call by key, endpoint and time."
+      ]
+    ],
+    "site": "https://xn--built%20in%20%20api%20keys-2hb/",
+    "docs": "https://docs.accordee.app/apps/api",
+    "statusUrl": "https://status.xn--built%20in%20%20api%20keys-2hb/",
+    "support": "support@Built in %C2%B7 api keys",
+    "order": 7
+  },
+  {
+    "id": "statuspage",
+    "name": "Statuspage",
+    "connected": false,
+    "purpose": "Warn account owners about incidents",
+    "description": "Show which customers are affected when your Statuspage reports an incident.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/statuspage.png",
+    "framed": true,
+    "heading": "Statuspage Integration",
+    "website": "atlassian.com/statuspage",
+    "tags": [
+      "Status",
+      "Incidents",
+      "Uptime"
+    ],
+    "details": [
+      "Show which customers are affected when your Statuspage reports an incident.",
+      "Open incidents appear as an Inbox update for owners of affected accounts, with a ready-to-send message."
+    ],
+    "features": [
+      [
+        "Incident alerts",
+        "Owners hear about outages first."
+      ],
+      [
+        "Customer drafts",
+        "Rune drafts the update email for you."
+      ]
+    ],
+    "site": "https://atlassian.com/",
+    "docs": "https://docs.accordee.app/apps/statuspage",
+    "statusUrl": "https://status.atlassian.com/",
+    "support": "support@atlassian.com",
+    "order": 12
+  },
+  {
+    "id": "opsgenie",
+    "name": "Opsgenie",
+    "connected": false,
+    "purpose": "Alert owners when key accounts are affected",
+    "description": "Route Opsgenie alerts to account owners when an incident touches their customers.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/opsgenie.png",
+    "framed": true,
+    "heading": "Opsgenie Integration",
+    "website": "atlassian.com/opsgenie",
+    "tags": [
+      "Incidents",
+      "On-call",
+      "Alerts"
+    ],
+    "details": [
+      "Route Opsgenie alerts to account owners when an incident touches their customers.",
+      "Alerts tagged with a customer create an Inbox update and a follow-up task for the owner."
+    ],
+    "features": [
+      [
+        "Owner alerts",
+        "The right person hears first."
+      ],
+      [
+        "Follow-up tasks",
+        "A task to check in after the fix."
+      ]
+    ],
+    "site": "https://atlassian.com/",
+    "docs": "https://docs.accordee.app/apps/opsgenie",
+    "statusUrl": "https://status.atlassian.com/",
+    "support": "support@atlassian.com",
+    "order": 28
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "connected": false,
+    "purpose": "Link customer requests to GitHub issues",
+    "description": "Connect GitHub issues and releases to the customers who asked for them.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/github.png",
+    "framed": true,
+    "heading": "GitHub Integration",
+    "website": "github.com",
+    "tags": [
+      "Code",
+      "Issues",
+      "Releases"
+    ],
+    "details": [
+      "Connect GitHub issues and releases to the customers who asked for them.",
+      "Link issues to customers, and release notes that mention them become Inbox updates you can forward."
+    ],
+    "features": [
+      [
+        "Linked issues",
+        "Track requests from customer to merged PR."
+      ],
+      [
+        "Release updates",
+        "Know when a requested fix ships."
+      ]
+    ],
+    "site": "https://github.com/",
+    "docs": "https://docs.accordee.app/apps/github",
+    "statusUrl": "https://status.github.com/",
+    "support": "support@github.com",
+    "order": 42
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab",
+    "connected": false,
+    "purpose": "Link customer requests to GitLab issues",
+    "description": "Connect GitLab issues and merge requests to the customers waiting on them.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/gitlab.png",
+    "framed": true,
+    "heading": "GitLab Integration",
+    "website": "gitlab.com",
+    "tags": [
+      "Code",
+      "Issues",
+      "Releases"
+    ],
+    "details": [
+      "Connect GitLab issues and merge requests to the customers waiting on them.",
+      "Linked issues show on the customer, and a closed issue sends you an Inbox update."
+    ],
+    "features": [
+      [
+        "Linked issues",
+        "Every request traced to its issue."
+      ],
+      [
+        "Closed alerts",
+        "Get told when the work is done."
+      ]
+    ],
+    "site": "https://gitlab.com/",
+    "docs": "https://docs.accordee.app/apps/gitlab",
+    "statusUrl": "https://status.gitlab.com/",
+    "support": "support@gitlab.com",
+    "order": 43
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "connected": false,
+    "purpose": "Connect the CRM to 7,000+ apps without code",
+    "description": "Trigger Zaps from CRM events and create records from any app Zapier supports.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/zapier.png",
+    "framed": true,
+    "heading": "Zapier Integration",
+    "website": "zapier.com",
+    "tags": [
+      "Automation",
+      "No-code",
+      "Triggers"
+    ],
+    "details": [
+      "Trigger Zaps from CRM events and create records from any app Zapier supports.",
+      "Every workflow trigger is available in Zapier, and Zaps can create customers, contracts and tasks."
+    ],
+    "features": [
+      [
+        "CRM triggers",
+        "New customer, signed contract, overdue invoice…"
+      ],
+      [
+        "Create records",
+        "Add customers and tasks from any app."
+      ]
+    ],
+    "site": "https://zapier.com/",
+    "docs": "https://docs.accordee.app/apps/zapier",
+    "statusUrl": "https://status.zapier.com/",
+    "support": "support@zapier.com",
+    "order": 44
+  },
+  {
+    "id": "aws",
+    "name": "Amazon Web Services",
+    "connected": false,
+    "purpose": "Stream CRM events to AWS",
+    "description": "Send CRM events to Amazon EventBridge and back up records and documents to S3.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/aws.png",
+    "framed": true,
+    "heading": "Amazon Web Services Integration",
+    "website": "aws.amazon.com",
+    "tags": [
+      "Cloud",
+      "S3",
+      "Events"
+    ],
+    "details": [
+      "Send CRM events to Amazon EventBridge and back up records and documents to S3.",
+      "Events are delivered to EventBridge in real time; nightly exports land in the S3 bucket you choose."
+    ],
+    "features": [
+      [
+        "Event streaming",
+        "Send CRM events to EventBridge."
+      ],
+      [
+        "S3 backups",
+        "Nightly exports of records and files."
+      ]
+    ],
+    "site": "https://aws.amazon.com/",
+    "docs": "https://docs.accordee.app/apps/aws",
+    "statusUrl": "https://status.aws.amazon.com/",
+    "support": "support@aws.amazon.com",
+    "order": 57
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "connected": false,
+    "purpose": "Use your own OpenAI key for Rune",
+    "description": "Bring your own OpenAI API key so agents run on your account, with usage shown in Settings.",
+    "section": "Development",
+    "category": "Development",
+    "asset": "/sites/accordee/discovery/openai.png",
+    "framed": true,
+    "heading": "OpenAI Integration",
+    "website": "platform.openai.com",
+    "tags": [
+      "AI",
+      "API",
+      "Models"
+    ],
+    "details": [
+      "Bring your own OpenAI API key so agents run on your account, with usage shown in Settings.",
+      "Requests from agents use your key and models; spend appears next to AI credits in Settings."
+    ],
+    "features": [
+      [
+        "Your own key",
+        "Agents run on your OpenAI account."
+      ],
+      [
+        "Usage view",
+        "See tokens and spend per agent."
+      ]
+    ],
+    "site": "https://platform.openai.com/",
+    "docs": "https://docs.accordee.app/apps/openai",
+    "statusUrl": "https://status.platform.openai.com/",
+    "support": "support@platform.openai.com",
+    "order": 58
+  },
+  {
+    "id": "jsm",
+    "name": "Jira Service Management",
+    "connected": false,
+    "purpose": "See service requests and SLAs on customers",
+    "description": "Track customer service requests in Jira Service Management and see them beside every account.",
+    "section": "CRM",
+    "category": "CRM",
+    "asset": "/sites/accordee/discovery/jsm.png",
+    "framed": true,
+    "heading": "Jira Service Management Integration",
+    "website": "atlassian.com/jira/service-management",
+    "tags": [
+      "Service desk",
+      "Tickets",
+      "SLAs"
+    ],
+    "details": [
+      "Track customer service requests in Jira Service Management and see them beside every account.",
+      "Open requests and SLA breaches show on the customer profile and can block a renewal workflow until resolved."
+    ],
+    "features": [
+      [
+        "Request list",
+        "Open requests on each customer."
+      ],
+      [
+        "SLA warnings",
+        "Breaches flagged before renewals."
+      ]
+    ],
+    "site": "https://atlassian.com/",
+    "docs": "https://docs.accordee.app/apps/jsm",
+    "statusUrl": "https://status.atlassian.com/",
+    "support": "support@atlassian.com",
+    "order": 13
+  },
+  {
+    "id": "google",
+    "name": "Google Workspace",
+    "connected": false,
+    "purpose": "Sign in with Google and sync your directory",
+    "description": "Let your team sign in with Google and keep members in sync with your Workspace directory.",
+    "section": "CRM",
+    "category": "CRM",
+    "asset": "/sites/accordee/discovery/google.png",
+    "framed": true,
+    "heading": "Google Workspace Integration",
+    "website": "workspace.google.com",
+    "tags": [
+      "Sign-in",
+      "Directory",
+      "Contacts"
+    ],
+    "details": [
+      "Let your team sign in with Google and keep members in sync with your Workspace directory.",
+      "New Workspace users can be invited automatically, and contacts are matched to CRM records by email."
+    ],
+    "features": [
+      [
+        "Google sign-in",
+        "One click to sign in, no new password."
+      ],
+      [
+        "Directory sync",
+        "Members follow your Workspace users."
+      ]
+    ],
+    "site": "https://workspace.google.com/",
+    "docs": "https://docs.accordee.app/apps/google",
+    "statusUrl": "https://status.workspace.google.com/",
+    "support": "support@workspace.google.com",
+    "order": 16
+  },
+  {
+    "id": "intercom",
+    "name": "Intercom",
+    "connected": false,
+    "purpose": "Bring support conversations into Messages",
+    "description": "Answer customers in Intercom and see the whole conversation history on their CRM profile.",
+    "section": "CRM",
+    "category": "CRM",
+    "asset": "/sites/accordee/discovery/intercom.png",
+    "framed": true,
+    "heading": "Intercom Integration",
+    "website": "intercom.com",
+    "tags": [
+      "Support",
+      "Chat",
+      "Conversations"
+    ],
+    "details": [
+      "Answer customers in Intercom and see the whole conversation history on their CRM profile.",
+      "Open conversations sync into Messages, and contract and billing context is shown to your support team in Intercom."
+    ],
+    "features": [
+      [
+        "Conversation sync",
+        "Intercom chats appear on the customer's timeline."
+      ],
+      [
+        "Account context",
+        "Plan, renewal and balance shown beside each chat."
+      ]
+    ],
+    "site": "https://intercom.com/",
+    "docs": "https://docs.accordee.app/apps/intercom",
+    "statusUrl": "https://status.intercom.com/",
+    "support": "support@intercom.com",
+    "order": 31
+  },
+  {
+    "id": "zendesk",
+    "name": "Zendesk",
+    "connected": false,
+    "purpose": "See open tickets on every customer",
+    "description": "Track support tickets in Zendesk and spot accounts with open issues before renewals.",
+    "section": "CRM",
+    "category": "CRM",
+    "asset": "/sites/accordee/discovery/zendesk.png",
+    "framed": true,
+    "heading": "Zendesk Integration",
+    "website": "zendesk.com",
+    "tags": [
+      "Support",
+      "Tickets",
+      "Help desk"
+    ],
+    "details": [
+      "Track support tickets in Zendesk and spot accounts with open issues before renewals.",
+      "Open and recent tickets appear on the customer profile, and a workflow can flag renewals with unresolved tickets."
+    ],
+    "features": [
+      [
+        "Ticket list",
+        "Open tickets and their status on each customer."
+      ],
+      [
+        "Renewal alerts",
+        "Warns when a renewing account has open tickets."
+      ]
+    ],
+    "site": "https://zendesk.com/",
+    "docs": "https://docs.accordee.app/apps/zendesk",
+    "statusUrl": "https://status.zendesk.com/",
+    "support": "support@zendesk.com",
+    "order": 32
+  },
+  {
+    "id": "outlook",
+    "name": "Outlook",
+    "connected": false,
+    "purpose": "Sync Outlook email and meetings",
+    "description": "Use your Outlook mailbox and calendar with the CRM instead of a shared inbox.",
+    "section": "Emails",
+    "category": "Emails",
+    "asset": "/sites/accordee/discovery/outlook.png",
+    "framed": true,
+    "heading": "Outlook Integration",
+    "website": "outlook.com",
+    "tags": [
+      "Email",
+      "Calendar",
+      "Microsoft 365"
+    ],
+    "details": [
+      "Use your Outlook mailbox and calendar with the CRM instead of a shared inbox.",
+      "Emails with customers thread into Messages and Outlook meetings appear on the customer's activity."
+    ],
+    "features": [
+      [
+        "Email sync",
+        "Customer emails land in Messages."
+      ],
+      [
+        "Calendar sync",
+        "Meetings logged on the right account."
+      ]
+    ],
+    "site": "https://outlook.com/",
+    "docs": "https://docs.accordee.app/apps/outlook",
+    "statusUrl": "https://status.outlook.com/",
+    "support": "support@outlook.com",
+    "order": 11
+  },
+  {
+    "id": "mailchimp",
+    "name": "Mailchimp",
+    "connected": false,
+    "purpose": "Sync customers to Mailchimp audiences",
+    "description": "Keep Mailchimp audiences in sync with your customer list and tags.",
+    "section": "Emails",
+    "category": "Emails",
+    "asset": "/sites/accordee/discovery/mailchimp.png",
+    "framed": true,
+    "heading": "Mailchimp Integration",
+    "website": "mailchimp.com",
+    "tags": [
+      "Email marketing",
+      "Audiences",
+      "Campaigns"
+    ],
+    "details": [
+      "Keep Mailchimp audiences in sync with your customer list and tags.",
+      "Tags become audience segments, and campaign opens and clicks show on each customer's activity."
+    ],
+    "features": [
+      [
+        "Audience sync",
+        "Customers and tags stay in sync."
+      ],
+      [
+        "Campaign activity",
+        "Opens and clicks on the timeline."
+      ]
+    ],
+    "site": "https://mailchimp.com/",
+    "docs": "https://docs.accordee.app/apps/mailchimp",
+    "statusUrl": "https://status.mailchimp.com/",
+    "support": "support@mailchimp.com",
+    "order": 27
+  },
+  {
+    "id": "quickbooks",
+    "name": "QuickBooks",
+    "connected": false,
+    "purpose": "Sync invoices and payments with QuickBooks",
+    "description": "Keep invoices and payments in QuickBooks in step with your contracts and balances.",
+    "section": "Finance",
+    "category": "Finance",
+    "asset": "/sites/accordee/discovery/quickbooks.png",
+    "framed": true,
+    "heading": "QuickBooks Integration",
+    "website": "quickbooks.intuit.com",
+    "tags": [
+      "Accounting",
+      "Invoices",
+      "Payments"
+    ],
+    "details": [
+      "Keep invoices and payments in QuickBooks in step with your contracts and balances.",
+      "Invoices are created in QuickBooks from contracts, and payments recorded there update Balances."
+    ],
+    "features": [
+      [
+        "Invoice sync",
+        "Contracts become QuickBooks invoices."
+      ],
+      [
+        "Payment sync",
+        "Balances update when you're paid."
+      ]
+    ],
+    "site": "https://quickbooks.intuit.com/",
+    "docs": "https://docs.accordee.app/apps/quickbooks",
+    "statusUrl": "https://status.quickbooks.intuit.com/",
+    "support": "support@quickbooks.intuit.com",
+    "order": 24
+  },
+  {
+    "id": "freshbooks",
+    "name": "FreshBooks",
+    "connected": false,
+    "purpose": "Send invoices through FreshBooks",
+    "description": "Bill customers from FreshBooks and see what each one owes in the CRM.",
+    "section": "Finance",
+    "category": "Finance",
+    "asset": "/sites/accordee/discovery/freshbooks.png",
+    "framed": true,
+    "heading": "FreshBooks Integration",
+    "website": "freshbooks.com",
+    "tags": [
+      "Accounting",
+      "Invoices",
+      "Small business"
+    ],
+    "details": [
+      "Bill customers from FreshBooks and see what each one owes in the CRM.",
+      "Contracts create FreshBooks invoices, and overdue ones show in Balances and trigger chase workflows."
+    ],
+    "features": [
+      [
+        "Invoice sync",
+        "Contracts billed in FreshBooks."
+      ],
+      [
+        "Overdue tracking",
+        "Late invoices flagged in Balances."
+      ]
+    ],
+    "site": "https://freshbooks.com/",
+    "docs": "https://docs.accordee.app/apps/freshbooks",
+    "statusUrl": "https://status.freshbooks.com/",
+    "support": "support@freshbooks.com",
+    "order": 25
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "connected": false,
+    "purpose": "Bring Shopify customers and orders in",
+    "description": "Connect your Shopify store to see each customer's orders and lifetime value.",
+    "section": "Finance",
+    "category": "Finance",
+    "asset": "/sites/accordee/discovery/shopify.png",
+    "framed": true,
+    "heading": "Shopify Integration",
+    "website": "shopify.com",
+    "tags": [
+      "Commerce",
+      "Orders",
+      "Customers"
+    ],
+    "details": [
+      "Connect your Shopify store to see each customer's orders and lifetime value.",
+      "Store customers are matched to CRM records and new orders appear in Transactions."
+    ],
+    "features": [
+      [
+        "Order history",
+        "Orders on every customer profile."
+      ],
+      [
+        "Lifetime value",
+        "Spend tracked across orders."
+      ]
+    ],
+    "site": "https://shopify.com/",
+    "docs": "https://docs.accordee.app/apps/shopify",
+    "statusUrl": "https://status.shopify.com/",
+    "support": "support@shopify.com",
+    "order": 26
+  },
+  {
+    "id": "paypal",
+    "name": "PayPal",
+    "connected": false,
+    "purpose": "Collect invoice payments with PayPal",
+    "description": "Let customers pay invoices with PayPal and see those payments land in Transactions.",
+    "section": "Finance",
+    "category": "Finance",
+    "asset": "/sites/accordee/discovery/paypal.png",
+    "framed": true,
+    "heading": "PayPal Integration",
+    "website": "paypal.com",
+    "tags": [
+      "Payments",
+      "Invoices",
+      "Payouts"
+    ],
+    "details": [
+      "Let customers pay invoices with PayPal and see those payments land in Transactions.",
+      "Each invoice gets a PayPal link; completed payments are matched to the invoice and update Balances."
+    ],
+    "features": [
+      [
+        "Pay links",
+        "Add a PayPal link to every invoice."
+      ],
+      [
+        "Auto matching",
+        "Payments close the right invoice."
+      ]
+    ],
+    "site": "https://paypal.com/",
+    "docs": "https://docs.accordee.app/apps/paypal",
+    "statusUrl": "https://status.paypal.com/",
+    "support": "support@paypal.com",
+    "order": 45
+  },
+  {
+    "id": "wise",
+    "name": "Wise",
+    "connected": false,
+    "purpose": "Track international bank transfers",
+    "description": "Receive payments in many currencies with Wise and see each transfer next to the invoice it pays.",
+    "section": "Finance",
+    "category": "Finance",
+    "asset": "/sites/accordee/discovery/wise.png",
+    "framed": false,
+    "heading": "Wise Integration",
+    "website": "wise.com",
+    "tags": [
+      "Bank transfers",
+      "Multi-currency",
+      "Payments"
+    ],
+    "details": [
+      "Receive payments in many currencies with Wise and see each transfer next to the invoice it pays.",
+      "Incoming Wise transfers are read every hour and matched to open invoices by reference and amount."
+    ],
+    "features": [
+      [
+        "Transfer feed",
+        "Incoming transfers in Transactions."
+      ],
+      [
+        "Currency view",
+        "See amounts in USD and the original currency."
+      ]
+    ],
+    "site": "https://wise.com/",
+    "docs": "https://docs.accordee.app/apps/wise",
+    "statusUrl": "https://status.wise.com/",
+    "support": "support@wise.com",
+    "order": 46
+  },
+  {
+    "id": "gmeet",
+    "name": "Google Meet",
+    "connected": true,
+    "purpose": "Schedule customer calls with a Meet link",
+    "description": "Create Google Meet links for meetings you schedule in this workspace and keep each call next to the customer it was with.",
+    "section": "Communication",
+    "category": "Communication",
+    "asset": "/sites/accordee/discovery/gmeet.png",
+    "framed": true,
+    "heading": "Google Meet Integration",
+    "website": "meet.google.com",
+    "tags": [
+      "Meetings",
+      "Video",
+      "Calls"
+    ],
+    "details": [
+      "Create Google Meet links for meetings you schedule in this workspace and keep each call next to the customer it was with.",
+      "Meetings get a Meet link automatically, and an AI agent can join to take notes and pull out next steps."
+    ],
+    "features": [
+      [
+        "Meeting links",
+        "Every meeting you schedule gets its own Meet link."
+      ],
+      [
+        "Call summaries",
+        "An agent joins, takes notes and shares a summary."
+      ]
+    ],
+    "site": "https://meet.google.com/",
+    "docs": "https://docs.accordee.app/apps/gmeet",
+    "statusUrl": "https://status.meet.google.com/",
+    "support": "support@meet.google.com",
+    "order": 8
+  },
+  {
+    "id": "teams",
+    "name": "Microsoft Teams",
+    "connected": true,
+    "purpose": "Schedule customer calls on Teams",
+    "description": "Create Teams meetings from your workspace for customers on Microsoft 365, with the call logged on their profile.",
+    "section": "Communication",
+    "category": "Communication",
+    "asset": "/sites/accordee/discovery/teams.png",
+    "framed": true,
+    "heading": "Microsoft Teams Integration",
+    "website": "teams.microsoft.com",
+    "tags": [
+      "Meetings",
+      "Video",
+      "Microsoft 365"
+    ],
+    "details": [
+      "Create Teams meetings from your workspace for customers on Microsoft 365, with the call logged on their profile.",
+      "Meetings get a Teams link automatically, and an AI agent can join to take notes and pull out next steps."
+    ],
+    "features": [
+      [
+        "Meeting links",
+        "Every meeting you schedule gets its own Teams link."
+      ],
+      [
+        "Call summaries",
+        "An agent joins, takes notes and shares a summary."
+      ]
+    ],
+    "site": "https://teams.microsoft.com/",
+    "docs": "https://docs.accordee.app/apps/teams",
+    "statusUrl": "https://status.teams.microsoft.com/",
+    "support": "support@teams.microsoft.com",
+    "order": 9
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "connected": false,
+    "purpose": "Post updates to your community server",
+    "description": "Keep customer communities on Discord and hear about account activity where your team already talks.",
+    "section": "Communication",
+    "category": "Communication",
+    "asset": "/sites/accordee/discovery/discord.png",
+    "framed": false,
+    "heading": "Discord Integration",
+    "website": "discord.com",
+    "tags": [
+      "Community",
+      "Chat",
+      "Notifications"
+    ],
+    "details": [
+      "Keep customer communities on Discord and hear about account activity where your team already talks.",
+      "Workflow steps can post to any channel, and messages from known customers are linked to their profile."
+    ],
+    "features": [
+      [
+        "Channel posts",
+        "Send workflow alerts to Discord channels."
+      ],
+      [
+        "Member matching",
+        "Recognise customers in your server."
+      ]
+    ],
+    "site": "https://discord.com/",
+    "docs": "https://docs.accordee.app/apps/discord",
+    "statusUrl": "https://status.discord.com/",
+    "support": "support@discord.com",
+    "order": 10
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "connected": true,
+    "purpose": "Log calls and attach recordings to customers",
+    "description": "Run customer calls on Zoom and keep every meeting next to the account it was about.",
+    "section": "Communication",
+    "category": "Communication",
+    "asset": "/sites/accordee/discovery/zoom.png",
+    "framed": true,
+    "heading": "Zoom Integration",
+    "website": "zoom.us",
+    "tags": [
+      "Meetings",
+      "Video",
+      "Calls"
+    ],
+    "details": [
+      "Run customer calls on Zoom and keep every meeting next to the account it was about.",
+      "Meetings with a customer's contacts are logged on their timeline, and Rune can summarise recordings into notes and follow-up tasks."
+    ],
+    "features": [
+      [
+        "Meeting log",
+        "Every call shows up on the customer's activity."
+      ],
+      [
+        "Call summaries",
+        "Rune turns recordings into notes and next steps."
+      ]
+    ],
+    "site": "https://zoom.us/",
+    "docs": "https://docs.accordee.app/apps/zoom",
+    "statusUrl": "https://status.zoom.us/",
+    "support": "support@zoom.us",
+    "order": 29
+  },
+  {
+    "id": "loom",
+    "name": "Loom",
+    "connected": false,
+    "purpose": "Send video walkthroughs from Messages",
+    "description": "Record quick video walkthroughs and send them to customers without scheduling a call.",
+    "section": "Communication",
+    "category": "Communication",
+    "asset": "/sites/accordee/discovery/loom.png",
+    "framed": true,
+    "heading": "Loom Integration",
+    "website": "loom.com",
+    "tags": [
+      "Video",
+      "Async",
+      "Messages"
+    ],
+    "details": [
+      "Record quick video walkthroughs and send them to customers without scheduling a call.",
+      "Paste a Loom link into a message and the CRM shows a preview, tracks views and adds them to the customer's activity."
+    ],
+    "features": [
+      [
+        "Rich previews",
+        "Loom links open inline in Messages."
+      ],
+      [
+        "View tracking",
+        "See when a customer watched your video."
+      ]
+    ],
+    "site": "https://loom.com/",
+    "docs": "https://docs.accordee.app/apps/loom",
+    "statusUrl": "https://status.loom.com/",
+    "support": "support@loom.com",
+    "order": 30
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "connected": false,
+    "purpose": "Get alerts and reply to customers on Telegram",
+    "description": "Send workflow alerts to Telegram chats and keep customer conversations next to their profile.",
+    "section": "Communication",
+    "category": "Communication",
+    "asset": "/sites/accordee/discovery/telegram.png",
+    "framed": false,
+    "heading": "Telegram Integration",
+    "website": "telegram.org",
+    "tags": [
+      "Chat",
+      "Notifications",
+      "Bots"
+    ],
+    "details": [
+      "Send workflow alerts to Telegram chats and keep customer conversations next to their profile.",
+      "A Telegram bot posts alerts to chats you pick, and messages from known contacts thread into Messages."
+    ],
+    "features": [
+      [
+        "Bot alerts",
+        "Post workflow updates to any chat."
+      ],
+      [
+        "Chat threads",
+        "Customer chats appear in Messages."
+      ]
+    ],
+    "site": "https://telegram.org/",
+    "docs": "https://docs.accordee.app/apps/telegram",
+    "statusUrl": "https://status.telegram.org/",
+    "support": "support@telegram.org",
+    "order": 47
+  },
+  {
+    "id": "treehouse",
+    "name": "Treehouse",
+    "connected": false,
+    "purpose": "Track customer training progress",
+    "description": "Enrol customers' teams in Treehouse courses and follow their progress during onboarding.",
+    "section": "Others",
+    "category": "Others",
+    "asset": "/sites/accordee/discovery/treehouse.png",
+    "framed": true,
+    "heading": "Treehouse Integration",
+    "website": "teamtreehouse.com",
+    "tags": [
+      "Learning",
+      "Training",
+      "Onboarding"
+    ],
+    "details": [
+      "Enrol customers' teams in Treehouse courses and follow their progress during onboarding.",
+      "Course completion shows on the customer profile, and low progress can trigger a check-in task."
+    ],
+    "features": [
+      [
+        "Course progress",
+        "See who finished their onboarding track."
+      ],
+      [
+        "Check-in nudges",
+        "A task when a team falls behind."
+      ]
+    ],
+    "site": "https://teamtreehouse.com/",
+    "docs": "https://docs.accordee.app/apps/treehouse",
+    "statusUrl": "https://status.teamtreehouse.com/",
+    "support": "support@teamtreehouse.com",
+    "order": 40
+  },
+  {
+    "id": "gads",
+    "name": "Google Ads",
+    "connected": false,
+    "purpose": "See which campaigns brought in revenue",
+    "description": "Connect Google Ads to see which campaigns turned into customers and contracts.",
+    "section": "Others",
+    "category": "Others",
+    "asset": "/sites/accordee/discovery/gads.png",
+    "framed": true,
+    "heading": "Google Ads Integration",
+    "website": "ads.google.com",
+    "tags": [
+      "Ads",
+      "Attribution",
+      "Revenue"
+    ],
+    "details": [
+      "Connect Google Ads to see which campaigns turned into customers and contracts.",
+      "Customers carry their first campaign, and closed revenue is sent back to Google Ads as conversions."
+    ],
+    "features": [
+      [
+        "Campaign attribution",
+        "Revenue by campaign on Home and in exports."
+      ],
+      [
+        "Offline conversions",
+        "Signed contracts reported back to Ads."
+      ]
+    ],
+    "site": "https://ads.google.com/",
+    "docs": "https://docs.accordee.app/apps/gads",
+    "statusUrl": "https://status.ads.google.com/",
+    "support": "support@ads.google.com",
+    "order": 41
+  },
+  {
+    "id": "pinterest",
+    "name": "Pinterest",
+    "connected": false,
+    "purpose": "Build Pinterest ad audiences from customers",
+    "description": "Sync customer segments to Pinterest Ads to reach look-alike audiences and re-engage accounts.",
+    "section": "Others",
+    "category": "Others",
+    "asset": "/sites/accordee/discovery/pinterest.png",
+    "framed": false,
+    "heading": "Pinterest Integration",
+    "website": "pinterest.com",
+    "tags": [
+      "Ads",
+      "Audiences",
+      "Marketing"
+    ],
+    "details": [
+      "Sync customer segments to Pinterest Ads to reach look-alike audiences and re-engage accounts.",
+      "Segments you pick are kept in step with a Pinterest audience; conversions show on the customer."
+    ],
+    "features": [
+      [
+        "Audience sync",
+        "Customer segments become ad audiences."
+      ],
+      [
+        "Conversion tracking",
+        "See which ads brought customers."
+      ]
+    ],
+    "site": "https://pinterest.com/",
+    "docs": "https://docs.accordee.app/apps/pinterest",
+    "statusUrl": "https://status.pinterest.com/",
+    "support": "support@pinterest.com",
+    "order": 50
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "connected": false,
+    "purpose": "Ask about customers from ChatGPT",
+    "description": "Look up customers, contracts and balances from ChatGPT with the workspace integration.",
+    "section": "Others",
+    "category": "Others",
+    "asset": "/sites/accordee/discovery/chatgpt.png",
+    "framed": false,
+    "heading": "ChatGPT Integration",
+    "website": "chatgpt.com",
+    "tags": [
+      "AI",
+      "Assistant",
+      "Chat"
+    ],
+    "details": [
+      "Look up customers, contracts and balances from ChatGPT with the workspace integration.",
+      "The ChatGPT app reads the records you can see and can draft emails or tasks for you to confirm."
+    ],
+    "features": [
+      [
+        "Record lookup",
+        "Ask about any customer or contract."
+      ],
+      [
+        "Drafts",
+        "Draft emails and tasks to confirm."
+      ]
+    ],
+    "site": "https://chatgpt.com/",
+    "docs": "https://docs.accordee.app/apps/chatgpt",
+    "statusUrl": "https://status.chatgpt.com/",
+    "support": "support@chatgpt.com",
+    "order": 59
+  },
+  {
+    "id": "ganalytics",
+    "name": "Google Analytics",
+    "connected": false,
+    "purpose": "See how customers found you",
+    "description": "Bring Google Analytics source and campaign data onto each customer and into Home dashboards.",
+    "section": "Others",
+    "category": "Others",
+    "asset": "/sites/accordee/discovery/ganalytics.png",
+    "framed": true,
+    "heading": "Google Analytics Integration",
+    "website": "analytics.google.com",
+    "tags": [
+      "Analytics",
+      "Traffic",
+      "Marketing"
+    ],
+    "details": [
+      "Bring Google Analytics source and campaign data onto each customer and into Home dashboards.",
+      "First-touch source and campaign are saved on new customers; traffic metrics are available as dashboard cards."
+    ],
+    "features": [
+      [
+        "Lead source",
+        "Know which channel brought each customer."
+      ],
+      [
+        "Traffic cards",
+        "Add analytics cards to dashboards."
+      ]
+    ],
+    "site": "https://analytics.google.com/",
+    "docs": "https://docs.accordee.app/apps/ganalytics",
+    "statusUrl": "https://status.analytics.google.com/",
+    "support": "support@analytics.google.com",
+    "order": 60
+  },
+  {
+    "id": "meta",
+    "name": "Meta Ads",
+    "connected": false,
+    "purpose": "Turn Meta lead ads into customers",
+    "description": "Capture leads from Facebook and Instagram lead ads and sync customer segments as ad audiences.",
+    "section": "Others",
+    "category": "Others",
+    "asset": "/sites/accordee/discovery/meta.png",
+    "framed": true,
+    "heading": "Meta Ads Integration",
+    "website": "business.facebook.com",
+    "tags": [
+      "Ads",
+      "Lead forms",
+      "Audiences"
+    ],
+    "details": [
+      "Capture leads from Facebook and Instagram lead ads and sync customer segments as ad audiences.",
+      "Lead form submissions create customers, and chosen segments stay in step with a custom audience."
+    ],
+    "features": [
+      [
+        "Lead ads",
+        "Lead form entries become customers."
+      ],
+      [
+        "Audiences",
+        "Sync segments to Meta Ads."
+      ]
+    ],
+    "site": "https://business.facebook.com/",
+    "docs": "https://docs.accordee.app/apps/meta",
+    "statusUrl": "https://status.business.facebook.com/",
+    "support": "support@business.facebook.com",
+    "order": 61
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon Business",
+    "connected": false,
+    "purpose": "Send customer gifts with Amazon Business",
+    "description": "Order onboarding kits and thank-you gifts for customers with Amazon Business and track delivery.",
+    "section": "Others",
+    "category": "Others",
+    "asset": "/sites/accordee/discovery/amazon.png",
+    "framed": true,
+    "heading": "Amazon Business Integration",
+    "website": "business.amazon.com",
+    "tags": [
+      "Purchasing",
+      "Orders",
+      "Gifts"
+    ],
+    "details": [
+      "Order onboarding kits and thank-you gifts for customers with Amazon Business and track delivery.",
+      "Orders are placed from a customer profile; delivery status and cost are logged in Activities."
+    ],
+    "features": [
+      [
+        "Gift orders",
+        "Order gifts from a customer profile."
+      ],
+      [
+        "Delivery status",
+        "Track shipping in Activities."
+      ]
+    ],
+    "site": "https://business.amazon.com/",
+    "docs": "https://docs.accordee.app/apps/amazon",
+    "statusUrl": "https://status.business.amazon.com/",
+    "support": "support@business.amazon.com",
+    "order": 62
+  },
+  {
+    "id": "uber",
+    "name": "Uber for Business",
+    "connected": false,
+    "purpose": "Book rides to customer meetings",
+    "description": "Book Uber rides to customer meetings and log trip costs against the account.",
+    "section": "Others",
+    "category": "Others",
+    "asset": "/sites/accordee/discovery/uber.png",
+    "framed": false,
+    "heading": "Uber for Business Integration",
+    "website": "uber.com/business",
+    "tags": [
+      "Travel",
+      "Expenses",
+      "Meetings"
+    ],
+    "details": [
+      "Book Uber rides to customer meetings and log trip costs against the account.",
+      "Rides booked from a meeting task are tagged with the customer, and receipts are attached to the record."
+    ],
+    "features": [
+      [
+        "Ride booking",
+        "Book a ride from a meeting task."
+      ],
+      [
+        "Trip costs",
+        "Receipts logged on the customer."
+      ]
+    ],
+    "site": "https://uber.com/",
+    "docs": "https://docs.accordee.app/apps/uber",
+    "statusUrl": "https://status.uber.com/",
+    "support": "support@uber.com",
+    "order": 63
+  }
+]

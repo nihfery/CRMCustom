@@ -1,0 +1,42 @@
+@font-face {
+  font-family: "Accordee Inter";
+  src: url("/sites/accordee/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Accordee Hedvig";
+  src: url("/sites/accordee/hedvig.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+.accordee {
+  --ac-bg: #fff;
+  --ac-sidebar: #fafafa;
+  --ac-text: #09090b;
+  --ac-secondary: #52525b;
+  --ac-muted: #71717a;
+  --ac-border: #0000001a;
+  --ac-hover: #f4f4f5;
+  --ac-active: #f0f0f1;
+  --ac-serif: "Accordee Hedvig", Georgia, serif;
+  min-height: 100dvh;
+  color: var(--ac-text);
+  background: var(--ac-bg);
+  font: 400 14px/1.5 "Accordee Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.accordee :where(button:not(:disabled), a, select, summary) { cursor: pointer; }
+.accordee :where(button, input, select, textarea) { font-family: inherit; }
+.accordee :where(button, a, input, select, textarea):focus-visible { outline: 2px solid #a1a1aa; outline-offset: 2px; }
+.ac-agent-mark { display: inline-block; flex-shrink: 0; }
+
+.ac-agent-space { display: flex; flex-flow: column; min-height: 0; min-width: 0; flex: 1; width: 100%; }
+.ac-home-scroll { display: flex; flex: 1; min-height: 0; min-width: 0; flex-flow: column; overflow-y: auto; }
+.ac-home-content { display: flex; width: 100%; min-height: 100%; flex-direction: column; justify-content: space-between; gap: 48px; padding: 32px 16px 24px; }
+@media (min-width: 768px) {
+  .ac-home-content { gap: 64px; padding: 68px 34px 24px; }
+}

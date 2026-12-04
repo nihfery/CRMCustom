@@ -1,0 +1,1584 @@
+{
+  "folders": {
+    "Inbox": [
+      "EM-001",
+      "EM-009",
+      "EM-013",
+      "EM-026",
+      "EM-016",
+      "EM-004",
+      "EM-005",
+      "EM-010",
+      "EM-015",
+      "EM-024",
+      "EM-023",
+      "EM-011",
+      "EM-006",
+      "EM-017",
+      "EM-025",
+      "EM-022",
+      "EM-027",
+      "EM-021",
+      "EM-008"
+    ],
+    "Starred": [
+      "EM-001",
+      "EM-017"
+    ],
+    "Sent": [
+      "EM-002",
+      "EM-014",
+      "EM-007",
+      "EM-019"
+    ],
+    "Drafts": [
+      "EM-028",
+      "EM-030",
+      "EM-029",
+      "EM-031"
+    ],
+    "Archive": [
+      "EM-003",
+      "EM-020",
+      "EM-012",
+      "EM-018"
+    ]
+  },
+  "rows": [
+    {
+      "id": "EM-001",
+      "group": "Today",
+      "sender": "John Harry",
+      "time": "8:12 AM",
+      "subject": "Contract extension: two options for 2027",
+      "preview": "Marta has gone through the terms and is happy with them. We'll come to tomorrow's call ready to agree on 14 seats and a signing date. See you at 10:20.",
+      "company": "Pinnacle Software",
+      "badge": "4",
+      "starred": true,
+      "unread": false,
+      "files": true,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g6",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Pinnacle Software",
+          "url": "/customers/10",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to John Harry",
+          "date": "Thu, Oct 22, 4:20 PM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi John,\n\nAs promised, here are the two ways we could extend CT-1013 past next August:\n\n1. Keep the Starter plan for 12 more months at today's price.\n2. Move to Growth for 24 months, with the extra workflow seats included and 10% off the second year.\n\nThe PDF has the numbers side by side. Happy to walk through it on Wednesday's call.\n\nBest,\nJane",
+          "files": [
+            "Pinnacle-extension-options.pdf"
+          ]
+        },
+        {
+          "sender": "John Harry",
+          "addr": "john.harry@summit.com",
+          "to": "to me, cc Marta Kowalska",
+          "date": "Fri, Oct 23, 9:05 AM",
+          "group": "",
+          "avatar": "avatar-12",
+          "body": "Thanks Jane, this is clear. Option 2 looks closer to what we need, but our legal counsel Marta will want to see the 24-month terms before the meeting. I've copied her here.\n\nCould you also confirm whether the seat count can change mid-term?\n\nJohn",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to John Harry",
+          "date": "Sat, Oct 24, 11:40 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Of course. Seats can go up at any time and are prorated; they can come down once, at the 12-month mark. I'll send the full terms to Marta today.\n\nJane",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "john.harry@summit.com",
+          "to": "to me",
+          "date": "Tue, Oct 27, 8:12 AM",
+          "group": "",
+          "avatar": "avatar-12",
+          "body": "Morning Jane, Marta has gone through the terms and is happy with them. We'll come to tomorrow's call ready to agree on 14 seats and a signing date. See you at 10:20.\n\nJohn",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Contract extension: two options for 2027",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-009",
+      "group": "Today",
+      "sender": "Veronica Han",
+      "time": "7:55 AM",
+      "subject": "Renewal before November 1",
+      "preview": "Our Scale plan ends on November 1 and I haven't seen the renewal paperwork yet. We'd like to renew, but we need INV-00112 sorted first; I believe it was paid twice in August. Can you check?",
+      "company": "Matrix Networks",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-08",
+      "mesh": "mesh-g4",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "Matrix Networks",
+          "url": "/customers/23",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "veronica.han@heritage.com",
+          "to": "to me",
+          "date": "Tue, Oct 27, 7:55 AM",
+          "group": "",
+          "avatar": "avatar-08",
+          "body": "Hi Jane,\n\nOur Scale plan ends on November 1 and I haven't seen the renewal paperwork yet. We'd like to renew, but we need INV-00112 sorted first; I believe it was paid twice in August. Can you check?\n\nVeronica",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Renewal before November 1",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-013",
+      "group": "Today",
+      "sender": "Oliver Okafor",
+      "time": "7:30 AM",
+      "subject": "SSO setup before the kickoff",
+      "preview": "Good idea, Oliver. Have an Okta admin on the call and the list of people who need access. We'll do the rest together.",
+      "company": "NexGen Solutions",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-06",
+      "mesh": "mesh-g6",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "NexGen Solutions",
+          "url": "/customers/4",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Oliver Okafor",
+          "addr": "oliver.okafor@summit.com",
+          "to": "to me",
+          "date": "Tue, Oct 27, 6:50 AM",
+          "group": "",
+          "avatar": "avatar-06",
+          "body": "Hi Jane,\n\nBefore today's 9:30 kickoff: we use Okta, and I'd like to set up single sign-on during the call if possible. Is there anything I should prepare?\n\nOliver",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Oliver Okafor",
+          "date": "Tue, Oct 27, 7:30 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Good idea, Oliver. Have an Okta admin on the call and the list of people who need access. We'll do the rest together.\n\nJane",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "SSO setup before the kickoff",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-026",
+      "group": "Yesterday",
+      "sender": "Priya Raman",
+      "time": "Yesterday",
+      "subject": "Intro: Accordee for Northpeak Labs?",
+      "preview": "Lucas Kim at Quantum suggested I reach out. We're a 60-person team at Northpeak Labs looking to replace our CRM in Q1. Would you have 30 minutes next week for a demo?",
+      "company": "",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-22",
+      "mesh": "",
+      "path": "/emails",
+      "links": [],
+      "letters": [
+        {
+          "sender": "Priya Raman",
+          "addr": "priya@northpeak.io",
+          "to": "to me",
+          "date": "Mon, Oct 26, 7:05 PM",
+          "group": "",
+          "avatar": "avatar-22",
+          "body": "Hi Jane,\n\nLucas Kim at Quantum suggested I reach out. We're a 60-person team at Northpeak Labs looking to replace our CRM in Q1. Would you have 30 minutes next week for a demo?\n\nPriya Raman\nHead of Operations, Northpeak Labs",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Intro: Accordee for Northpeak Labs?",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-016",
+      "group": "Yesterday",
+      "sender": "Mei Lindqvist",
+      "time": "Yesterday",
+      "subject": "Signed: workflow automation add-on",
+      "preview": "Signed copy attached. We're excited to get started. Who should we talk to about setting up the first workflows?",
+      "company": "Hyperion Labs",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": true,
+      "avatar": "avatar-11",
+      "mesh": "mesh-g5",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Hyperion Labs",
+          "url": "/customers/12",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Mei Lindqvist",
+          "addr": "mei.lindqvist@summit.com",
+          "to": "to me",
+          "date": "Mon, Oct 26, 6:20 PM",
+          "group": "",
+          "avatar": "avatar-11",
+          "body": "Hi Jane,\n\nSigned copy attached. We're excited to get started. Who should we talk to about setting up the first workflows?\n\nMei",
+          "files": [
+            "CT-1016-signed.pdf"
+          ]
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Signed: workflow automation add-on",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-004",
+      "group": "Yesterday",
+      "sender": "John Harry",
+      "time": "Yesterday",
+      "subject": "Payment reminder: INV-00007",
+      "preview": "Sorry about this. Our card expired and the payments bounced. I've updated it and our finance team will pay both on Friday.",
+      "company": "Summit Software Systems",
+      "badge": "2",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Summit Software Systems",
+          "url": "/customers/2",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to John Harry",
+          "date": "Tue, Oct 20, 10:00 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi John,\n\nA friendly reminder that INV-00007 ($420) was due on October 1 and INV-00006 from July is still open too. You can pay both from the link in the original invoices.\n\nLet me know if anything's holding them up.\n\nJane",
+          "files": []
+        },
+        {
+          "sender": "John Harry",
+          "addr": "john.harry@summit.com",
+          "to": "to me",
+          "date": "Mon, Oct 26, 3:32 PM",
+          "group": "",
+          "avatar": "avatar-12",
+          "body": "Hi Jane, sorry about this. Our card expired and the payments bounced. I've updated it and our finance team will pay both on Friday.\n\nJohn",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Payment reminder: INV-00007",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-005",
+      "group": "Yesterday",
+      "sender": "Sarah Silva",
+      "time": "Yesterday",
+      "subject": "Question on invoice INV-00010",
+      "preview": "Our accounts team can't release payment for INV-00010 without a purchase order number on the invoice. Could you reissue it with PO-4471? The PO is attached.",
+      "company": "Quantum Innovations",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": true,
+      "avatar": "avatar-08",
+      "mesh": "mesh-g1",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "Quantum Innovations",
+          "url": "/customers/3",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Sarah Silva",
+          "addr": "sarah.silva@heritage.com",
+          "to": "to me",
+          "date": "Mon, Oct 26, 1:15 PM",
+          "group": "",
+          "avatar": "avatar-08",
+          "body": "Hello Jane,\n\nOur accounts team can't release payment for INV-00010 without a purchase order number on the invoice. Could you reissue it with PO-4471? The PO is attached.\n\nThanks,\nSarah",
+          "files": [
+            "PO-4471.pdf"
+          ]
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Question on invoice INV-00010",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-010",
+      "group": "Yesterday",
+      "sender": "Hana Haddad",
+      "time": "Yesterday",
+      "subject": "Renewal paperwork with our redlines",
+      "preview": "Thanks Jane. Our legal team made two small changes to the liability section; the redlined copy is attached. If those are fine we can sign this week.",
+      "company": "Stratosphere Innovations",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": true,
+      "avatar": "avatar-25",
+      "mesh": "mesh-g6",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Stratosphere Innovations",
+          "url": "/customers/16",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Hana Haddad",
+          "date": "Sun, Oct 25, 2:20 PM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi Hana,\n\nAttached is the renewal for your Scale plan (CT-1021), which ends on November 1. Nothing changes except the new support hours.\n\nJane",
+          "files": []
+        },
+        {
+          "sender": "Hana Haddad",
+          "addr": "hana.haddad@summit.com",
+          "to": "to me",
+          "date": "Mon, Oct 26, 10:05 AM",
+          "group": "",
+          "avatar": "avatar-25",
+          "body": "Thanks Jane. Our legal team made two small changes to the liability section; the redlined copy is attached. If those are fine we can sign this week.\n\nHana",
+          "files": [
+            "Stratosphere-renewal-redlines.docx"
+          ]
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Renewal paperwork with our redlines",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-015",
+      "group": "This week",
+      "sender": "Oliver Tanaka",
+      "time": "Sun",
+      "subject": "Questions about the workflow automation add-on",
+      "preview": "We're looking at the add-on (CT-1024). Two questions: does it include Slack notifications, and can we try it for a month before committing?",
+      "company": "ByteWave Technologies",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-07",
+      "mesh": "mesh-g4",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "ByteWave Technologies",
+          "url": "/customers/17",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Oliver Tanaka",
+          "addr": "oliver.tanaka@heritage.com",
+          "to": "to me",
+          "date": "Sun, Oct 25, 4:10 PM",
+          "group": "",
+          "avatar": "avatar-07",
+          "body": "Hi Jane,\n\nWe're looking at the add-on (CT-1024). Two questions: does it include Slack notifications, and can we try it for a month before committing?\n\nOliver",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Questions about the workflow automation add-on",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-024",
+      "group": "This week",
+      "sender": "Priya Silva",
+      "time": "Sun",
+      "subject": "INV-00072 approved for payment",
+      "preview": "Quick note that INV-00072 ($24,360) is approved and will be paid before the 31st.",
+      "company": "Luminary Systems",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-11",
+      "mesh": "mesh-g5",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Luminary Systems",
+          "url": "/customers/18",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Priya Silva",
+          "addr": "priya.silva@summit.com",
+          "to": "to me",
+          "date": "Sun, Oct 25, 11:15 AM",
+          "group": "",
+          "avatar": "avatar-11",
+          "body": "Hi Jane, quick note that INV-00072 ($24,360) is approved and will be paid before the 31st.\n\nPriya",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "INV-00072 approved for payment",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-023",
+      "group": "This week",
+      "sender": "John Harry",
+      "time": "Sat",
+      "subject": "Premium support add-on",
+      "preview": "Premium support gives you a named engineer and a one-hour response time, around the clock. The contract (CT-1019) is ready; once it's signed it starts the same day.",
+      "company": "Catalyst Cybernetics",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g3",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Catalyst Cybernetics",
+          "url": "/customers/14",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "John Harry",
+          "addr": "john.harry@summit.com",
+          "to": "to me",
+          "date": "Sat, Oct 24, 1:05 PM",
+          "group": "",
+          "avatar": "avatar-12",
+          "body": "Hi Jane,\n\nWe've had two outages on our side this month and would like faster answers from your team. What does the premium support add-on include, and how quickly can it start?",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to John Harry",
+          "date": "Sat, Oct 24, 3:45 PM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi John, premium support gives you a named engineer and a one-hour response time, around the clock. The contract (CT-1019) is ready; once it's signed it starts the same day.\n\nJane",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Premium support add-on",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-011",
+      "group": "This week",
+      "sender": "Amara Brennan",
+      "time": "Sat",
+      "subject": "Budget approval for the renewal",
+      "preview": "Happy to, Amara. I'll put together a one-page usage summary by Thursday.",
+      "company": "Cortex Technologies",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-15",
+      "mesh": "mesh-g1",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "Cortex Technologies",
+          "url": "/customers/9",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Amara Brennan",
+          "addr": "amara.brennan@heritage.com",
+          "to": "to me",
+          "date": "Fri, Oct 23, 12:30 PM",
+          "group": "",
+          "avatar": "avatar-15",
+          "body": "Hello Jane,\n\nThe renewal for our Growth plan (ends December 1) is in this quarter's budget review. Could you send a short summary of what we used this year? It would help me get it approved.\n\nAmara",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Amara Brennan",
+          "date": "Sat, Oct 24, 9:15 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Happy to, Amara. I'll put together a one-page usage summary by Thursday.\n\nJane",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Marta Kowalska, You",
+      "detailTitle": "Budget approval for the renewal",
+      "participants": [
+        "avatar-12",
+        "avatar-09",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-006",
+      "group": "This week",
+      "sender": "Tomás Lindqvist",
+      "time": "Sat",
+      "subject": "Our payment run has moved",
+      "preview": "Heads-up that our payment run has moved from the 1st to the 15th of each month. INV-00016 will be paid on November 15, and we'd like future invoices to be due on the 15th as well.",
+      "company": "Apex Dynamics",
+      "badge": "",
+      "starred": false,
+      "unread": true,
+      "files": false,
+      "avatar": "avatar-05",
+      "mesh": "mesh-g5",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Apex Dynamics",
+          "url": "/customers/6",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Tomás Lindqvist",
+          "addr": "tomas.lindqvist@summit.com",
+          "to": "to me",
+          "date": "Sat, Oct 24, 8:45 AM",
+          "group": "",
+          "avatar": "avatar-05",
+          "body": "Hi Jane,\n\nHeads-up that our payment run has moved from the 1st to the 15th of each month. INV-00016 will be paid on November 15, and we'd like future invoices to be due on the 15th as well.\n\nBest,\nTomás",
+          "files": []
+        }
+      ],
+      "people": "Tomás Lindqvist, You",
+      "detailTitle": "Our payment run has moved",
+      "participants": [
+        "avatar-05",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-017",
+      "group": "This week",
+      "sender": "Oliver Whitfield",
+      "time": "Fri",
+      "subject": "Pricing for 40 more seats",
+      "preview": "At 40 more seats you'd move into our next volume tier, which brings the per-seat price down by about 12%. Let's go through the exact numbers at Thursday's pricing call.",
+      "company": "Dynamo Systems",
+      "badge": "2",
+      "starred": true,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-25",
+      "mesh": "mesh-g5",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Dynamo Systems",
+          "url": "/customers/24",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Oliver Whitfield",
+          "addr": "oliver.whitfield@summit.com",
+          "to": "to me",
+          "date": "Thu, Oct 22, 11:25 AM",
+          "group": "",
+          "avatar": "avatar-25",
+          "body": "Hi Jane,\n\nWe're adding a second team in January, about 40 people. What would that do to our Enterprise pricing? A rough number is fine for now.\n\nOliver",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Oliver Whitfield",
+          "date": "Fri, Oct 23, 10:00 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi Oliver, at 40 more seats you'd move into our next volume tier, which brings the per-seat price down by about 12%. Let's go through the exact numbers at Thursday's pricing call.\n\nJane",
+          "files": []
+        }
+      ],
+      "people": "Oliver Whitfield, You",
+      "detailTitle": "Pricing for 40 more seats",
+      "participants": [
+        "avatar-25",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-025",
+      "group": "This week",
+      "sender": "Veronica Han",
+      "time": "Fri",
+      "subject": "Weekly pipeline: renewals at risk",
+      "preview": "On it. I'll check the double payment on INV-00112 today.",
+      "company": "",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-08",
+      "mesh": "",
+      "path": "/emails",
+      "links": [],
+      "letters": [
+        {
+          "sender": "Veronica Han",
+          "addr": "veronica@locally.inc",
+          "to": "to me",
+          "date": "Fri, Oct 23, 8:30 AM",
+          "group": "",
+          "avatar": "avatar-08",
+          "body": "Morning Jane,\n\nThree renewals in November need attention: Matrix Networks (open invoice), Stratosphere Innovations (legal redlines) and Vanguard Digital (no reply yet). Can you take Matrix?\n\nVeronica",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Veronica Han",
+          "date": "Fri, Oct 23, 9:10 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "On it. I'll check the double payment on INV-00112 today.",
+          "files": []
+        }
+      ],
+      "people": "Veronica Han, You",
+      "detailTitle": "Weekly pipeline: renewals at risk",
+      "participants": [
+        "avatar-08",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-022",
+      "group": "This week",
+      "sender": "Sarah Silva",
+      "time": "Thu",
+      "subject": "Security questionnaire",
+      "preview": "Completed questionnaire attached, along with our latest penetration test summary.",
+      "company": "Alpine Secure",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": true,
+      "avatar": "avatar-08",
+      "mesh": "mesh-g5",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Alpine Secure",
+          "url": "/customers/30",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Sarah Silva",
+          "addr": "sarah.silva@summit.com",
+          "to": "to me",
+          "date": "Fri, Oct 16, 9:40 AM",
+          "group": "",
+          "avatar": "avatar-08",
+          "body": "Hello Jane,\n\nAs part of our vendor review, could you fill in the attached security questionnaire by the end of the month?\n\nSarah",
+          "files": [
+            "Vendor-security-questionnaire.xlsx"
+          ]
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Sarah Silva",
+          "date": "Thu, Oct 22, 5:30 PM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi Sarah, completed questionnaire attached, along with our latest penetration test summary.\n\nJane",
+          "files": [
+            "Accordee-security-answers.xlsx",
+            "Pentest-summary-2026.pdf"
+          ]
+        }
+      ],
+      "people": "Sarah Silva, You",
+      "detailTitle": "Security questionnaire",
+      "participants": [
+        "avatar-08",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-027",
+      "group": "This week",
+      "sender": "Dev Anand",
+      "time": "Wed",
+      "subject": "Demo request from Brightline Health",
+      "preview": "We run a network of clinics and are evaluating CRMs for our partnerships team (about 15 people). Could we book a demo, and do you support single sign-on?",
+      "company": "",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-29",
+      "mesh": "",
+      "path": "/emails",
+      "links": [],
+      "letters": [
+        {
+          "sender": "Dev Anand",
+          "addr": "dev@brightline.health",
+          "to": "to me",
+          "date": "Wed, Oct 21, 1:40 PM",
+          "group": "",
+          "avatar": "avatar-29",
+          "body": "Hello,\n\nWe run a network of clinics and are evaluating CRMs for our partnerships team (about 15 people). Could we book a demo, and do you support single sign-on?\n\nDev Anand\nBrightline Health",
+          "files": []
+        }
+      ],
+      "people": "Dev Anand, You",
+      "detailTitle": "Demo request from Brightline Health",
+      "participants": [
+        "avatar-29",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-021",
+      "group": "October",
+      "sender": "Veronica Han",
+      "time": "Oct 20",
+      "subject": "Quarterly check-in",
+      "preview": "Thursday at 11 it is. I'll bring someone who can show you the workflow that automates the export.",
+      "company": "Heritage Manufacturing",
+      "badge": "3",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-08",
+      "mesh": "mesh-g2",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "Heritage Manufacturing",
+          "url": "/customers/1",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Veronica Han",
+          "date": "Mon, Oct 19, 10:10 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi Veronica,\n\nIt's been three months since the Scale plan went live. Could we book 30 minutes to see how it's going and what you'd like to get out of the next quarter?\n\nJane",
+          "files": []
+        },
+        {
+          "sender": "Veronica Han",
+          "addr": "veronica.han@heritage.com",
+          "to": "to me",
+          "date": "Tue, Oct 20, 2:55 PM",
+          "group": "",
+          "avatar": "avatar-08",
+          "body": "Hi Jane, good timing. The team loves the dashboards, but the weekly export to our ERP is still manual. Thursday at 11 works for me.",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Veronica Han",
+          "date": "Tue, Oct 20, 3:20 PM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Thursday at 11 it is. I'll bring someone who can show you the workflow that automates the export.",
+          "files": []
+        }
+      ],
+      "people": "Veronica Han, You",
+      "detailTitle": "Quarterly check-in",
+      "participants": [
+        "avatar-08",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-008",
+      "group": "October",
+      "sender": "John Harry",
+      "time": "Oct 18",
+      "subject": "Outstanding balance for EchoWare Solutions",
+      "preview": "That works. I'll note it on the account. Thanks for being upfront, John.",
+      "company": "EchoWare Solutions",
+      "badge": "3",
+      "starred": false,
+      "unread": false,
+      "files": true,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g2",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "EchoWare Solutions",
+          "url": "/customers/19",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to John Harry",
+          "date": "Thu, Oct 15, 11:00 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi John,\n\nWe now have two overdue invoices on your account: INV-00084 (July) and INV-00086 (August), $7,840 each. I've attached a statement. Could we set up a call to agree on a plan?\n\nJane",
+          "files": [
+            "Statement-EchoWare-Oct.pdf"
+          ]
+        },
+        {
+          "sender": "John Harry",
+          "addr": "john.harry@heritage.com",
+          "to": "to me",
+          "date": "Sat, Oct 17, 4:40 PM",
+          "group": "",
+          "avatar": "avatar-12",
+          "body": "Hi Jane, it's been a tight quarter for us. Could we pay the July invoice now and the August one at the end of November?",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to John Harry, cc James Karen Baker",
+          "date": "Sun, Oct 18, 9:10 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "That works. I'll note it on the account. Thanks for being upfront, John.",
+          "files": []
+        }
+      ],
+      "people": "John Harry, James Karen Baker, You",
+      "detailTitle": "Outstanding balance for EchoWare Solutions",
+      "participants": [
+        "avatar-12",
+        "avatar-21",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-002",
+      "group": "Today",
+      "sender": "To John Harry",
+      "time": "9:40 AM",
+      "subject": "Agenda for tomorrow's contract extension meeting",
+      "preview": "Here's the plan for tomorrow at 10:20 (Google Meet link in the invite):",
+      "company": "Pinnacle Software",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g6",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Pinnacle Software",
+          "url": "/customers/10",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to John Harry, cc Lily Sinh Katty",
+          "date": "Tue, Oct 27, 9:40 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi John,\n\nHere's the plan for tomorrow at 10:20 (Google Meet link in the invite):\n\n• The two extension options and what changes for your team\n• Seat count for 2027 (we've pencilled in 14)\n• A signing date that works for Marta\n\nRune will join to take notes, so we'll all get the same summary afterwards.\n\nJane",
+          "files": []
+        }
+      ],
+      "people": "John Harry, Lily Sinh Katty, You",
+      "detailTitle": "Agenda for tomorrow's contract extension meeting",
+      "participants": [
+        "avatar-12",
+        "avatar-17",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-014",
+      "group": "Yesterday",
+      "sender": "To Lucas Kim",
+      "time": "Yesterday",
+      "subject": "QBR deck for this afternoon",
+      "preview": "Attached is the deck for today's quarterly business review: usage trends, the goals we set in July and the open support tickets. See you at 2pm.",
+      "company": "Quantum Innovations",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": true,
+      "avatar": "avatar-21",
+      "mesh": "mesh-g1",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "Quantum Innovations",
+          "url": "/customers/3",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Lucas Kim, cc Veronica Han",
+          "date": "Mon, Oct 26, 5:45 PM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi Lucas,\n\nAttached is the deck for today's quarterly business review: usage trends, the goals we set in July and the open support tickets. See you at 2pm.\n\nJane",
+          "files": [
+            "Quantum-QBR-Q3.pptx"
+          ]
+        }
+      ],
+      "people": "Lucas Kim, Veronica Han, You",
+      "detailTitle": "QBR deck for this afternoon",
+      "participants": [
+        "avatar-21",
+        "avatar-08",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-007",
+      "group": "This week",
+      "sender": "To Lily Sinh Katty",
+      "time": "Wed",
+      "subject": "Friendly reminder: INV-00029",
+      "preview": "Just a nudge that INV-00029 ($3,240) was due on August 31. If it's already on its way, please ignore this. Otherwise, the payment link is in the invoice email.",
+      "company": "Elevate Digital",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g4",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "Elevate Digital",
+          "url": "/customers/11",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Lily Sinh Katty",
+          "date": "Wed, Oct 21, 9:30 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi Lily,\n\nJust a nudge that INV-00029 ($3,240) was due on August 31. If it's already on its way, please ignore this. Otherwise, the payment link is in the invoice email.\n\nThanks,\nJane",
+          "files": []
+        }
+      ],
+      "people": "Lily Sinh Katty, You",
+      "detailTitle": "Friendly reminder: INV-00029",
+      "participants": [
+        "avatar-17",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-019",
+      "group": "October",
+      "sender": "To Mei Novak",
+      "time": "Oct 1",
+      "subject": "Invoice INV-00117 for October",
+      "preview": "Please find INV-00117 ($9,360) for your Scale plan attached, due October 31.",
+      "company": "Polaris Cloud",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": true,
+      "avatar": "avatar-18",
+      "mesh": "mesh-g3",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadQualified",
+          "url": "/leads/LD-1024",
+          "title": ""
+        },
+        {
+          "text": "Polaris Cloud",
+          "url": "/customers/26",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Mei Novak",
+          "date": "Thu, Oct 1, 8:00 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi Mei,\n\nPlease find INV-00117 ($9,360) for your Scale plan attached, due October 31.\n\nThanks,\nJane",
+          "files": [
+            "INV-00117.pdf"
+          ]
+        }
+      ],
+      "people": "Mei Novak, You",
+      "detailTitle": "Invoice INV-00117 for October",
+      "participants": [
+        "avatar-18",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-028",
+      "group": "Today",
+      "sender": "Draft to John Harry",
+      "time": "10:15 AM",
+      "subject": "Pinnacle extension: proposed terms",
+      "preview": "Following up on today's call, here are the terms we agreed on:",
+      "company": "Pinnacle Software",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g6",
+      "path": "/emails",
+      "links": [],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "To John Harry",
+          "date": "10:15 AM",
+          "avatar": "avatar-03",
+          "body": "Hi John and Marta,\n\nFollowing up on today's call, here are the terms we agreed on:\n\n• Growth plan, 24 months from August 1, 2027\n• 14 seats, prorated if you add more\n• 10% off the second year\n\nI'll send the contract for signature once you confirm.\n\nJane",
+          "files": []
+        }
+      ],
+      "people": "",
+      "detailTitle": "Pinnacle extension: proposed terms"
+    },
+    {
+      "id": "EM-030",
+      "group": "Today",
+      "sender": "Draft to Tomás Lindqvist",
+      "time": "9:55 AM",
+      "subject": "Re: Your payment run",
+      "preview": "Thanks for letting me know. I've noted November 15 for INV-00016 and asked our finance team to move your future due dates to the 15th.",
+      "company": "Apex Dynamics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-05",
+      "mesh": "mesh-g5",
+      "path": "/emails",
+      "links": [],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "To Tomás Lindqvist",
+          "date": "9:55 AM",
+          "avatar": "avatar-03",
+          "body": "Hi Tomás,\n\nThanks for letting me know. I've noted November 15 for INV-00016 and asked our finance team to move your future due dates to the 15th.\n\nJane",
+          "files": []
+        }
+      ],
+      "people": "",
+      "detailTitle": "Re: Your payment run"
+    },
+    {
+      "id": "EM-029",
+      "group": "Yesterday",
+      "sender": "Draft to John Harry",
+      "time": "Yesterday",
+      "subject": "Renewal proposal for Vanguard Digital",
+      "preview": "Your Scale plan renews on November 1. I'd like to propose…",
+      "company": "Vanguard Digital",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-12",
+      "mesh": "mesh-g1",
+      "path": "/emails",
+      "links": [],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "To John Harry",
+          "date": "Yesterday",
+          "avatar": "avatar-03",
+          "body": "Hi John,\n\nYour Scale plan renews on November 1. I'd like to propose…",
+          "files": []
+        }
+      ],
+      "people": "",
+      "detailTitle": "Renewal proposal for Vanguard Digital"
+    },
+    {
+      "id": "EM-031",
+      "group": "This week",
+      "sender": "Draft to Lily Sinh Katty",
+      "time": "Sun",
+      "subject": "Follow-up from the board meeting",
+      "preview": "Hope the board meeting went well. Any news on the renewal?",
+      "company": "Fjord Robotics",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g1",
+      "path": "/emails",
+      "links": [],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "To Lily Sinh Katty",
+          "date": "Sun",
+          "avatar": "avatar-03",
+          "body": "Hi Lily,\n\nHope the board meeting went well. Any news on the renewal?",
+          "files": []
+        }
+      ],
+      "people": "",
+      "detailTitle": "Follow-up from the board meeting"
+    },
+    {
+      "id": "EM-003",
+      "group": "October",
+      "sender": "Lily Sinh Katty",
+      "time": "Oct 18",
+      "subject": "Handover notes: Pinnacle Software",
+      "preview": "Super helpful, thank you Lily. I'll loop you into the meeting.",
+      "company": "Pinnacle Software",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g6",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Pinnacle Software",
+          "url": "/customers/10",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "lily@locally.inc",
+          "to": "to me",
+          "date": "Sun, Oct 18, 5:10 PM",
+          "group": "",
+          "avatar": "avatar-17",
+          "body": "Jane, quick handover before you take the extension conversation:\n\n• They're on Starter (CT-1013) with 8 seats and use workflows daily.\n• John is the decision maker; Marta Kowalska handles legal.\n• Last QBR they asked about the Growth plan's automation limits.\n\nLily",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Lily Sinh Katty",
+          "date": "Sun, Oct 18, 6:02 PM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Super helpful, thank you Lily. I'll loop you into the meeting.",
+          "files": []
+        }
+      ],
+      "people": "Lily Sinh Katty, You",
+      "detailTitle": "Handover notes: Pinnacle Software",
+      "participants": [
+        "avatar-17",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-020",
+      "group": "October",
+      "sender": "To James Karen Baker",
+      "time": "Oct 6",
+      "subject": "Your account review",
+      "preview": "Thanks for the time yesterday. As discussed, I've attached the account review with the usage numbers and the three things we'll improve this quarter.",
+      "company": "Global Dynamics Corp",
+      "badge": "",
+      "starred": false,
+      "unread": false,
+      "files": true,
+      "avatar": "avatar-21",
+      "mesh": "mesh-g3",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Global Dynamics Corp",
+          "url": "/customers/0",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to James Karen Baker",
+          "date": "Tue, Oct 6, 10:30 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hello,\n\nThanks for the time yesterday. As discussed, I've attached the account review with the usage numbers and the three things we'll improve this quarter.\n\nJane",
+          "files": [
+            "Global-Dynamics-account-review.pdf"
+          ]
+        }
+      ],
+      "people": "James Karen Baker, You",
+      "detailTitle": "Your account review",
+      "participants": [
+        "avatar-21",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-012",
+      "group": "September",
+      "sender": "Lily Sinh Katty",
+      "time": "Sep 19",
+      "subject": "Renewal and the open invoice",
+      "preview": "Thanks Jane, we'll pay it with the next run and get back to you on the renewal after our board meeting.",
+      "company": "Fjord Robotics",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-17",
+      "mesh": "mesh-g1",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "Fjord Robotics",
+          "url": "/customers/27",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Lily Sinh Katty",
+          "date": "Thu, Sep 17, 10:30 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "Hi Lily,\n\nYour Growth plan comes up for renewal on December 1. Before then, could you take a look at INV-00126 from August?\n\nJane",
+          "files": []
+        },
+        {
+          "sender": "Lily Sinh Katty",
+          "addr": "lily.katty@heritage.com",
+          "to": "to me",
+          "date": "Sat, Sep 19, 3:00 PM",
+          "group": "",
+          "avatar": "avatar-17",
+          "body": "Thanks Jane, we'll pay it with the next run and get back to you on the renewal after our board meeting.",
+          "files": []
+        }
+      ],
+      "people": "Lily Sinh Katty, You",
+      "detailTitle": "Renewal and the open invoice",
+      "participants": [
+        "avatar-17",
+        "avatar-03"
+      ]
+    },
+    {
+      "id": "EM-018",
+      "group": "August",
+      "sender": "Priya Silva",
+      "time": "Aug 19",
+      "subject": "Thanks for a smooth onboarding",
+      "preview": "That's lovely to hear, Priya. Thank you for being so organised!",
+      "company": "Synergy Tech",
+      "badge": "2",
+      "starred": false,
+      "unread": false,
+      "files": false,
+      "avatar": "avatar-11",
+      "mesh": "mesh-g4",
+      "path": "/emails",
+      "links": [
+        {
+          "text": "Upsell leadProposal",
+          "url": "/leads/LD-1025",
+          "title": ""
+        },
+        {
+          "text": "Synergy Tech",
+          "url": "/customers/5",
+          "title": ""
+        }
+      ],
+      "letters": [
+        {
+          "sender": "Priya Silva",
+          "addr": "priya.silva@heritage.com",
+          "to": "to me",
+          "date": "Tue, Aug 18, 2:00 PM",
+          "group": "",
+          "avatar": "avatar-11",
+          "body": "Jane, a quick note to say thank you. The import went through without a hitch and the team is already using the dashboards every morning.\n\nPriya",
+          "files": []
+        },
+        {
+          "sender": "You",
+          "addr": "jane@locally.inc",
+          "to": "to Priya Silva",
+          "date": "Wed, Aug 19, 9:00 AM",
+          "group": "",
+          "avatar": "avatar-03",
+          "body": "That's lovely to hear, Priya. Thank you for being so organised!",
+          "files": []
+        }
+      ],
+      "people": "Priya Silva, You",
+      "detailTitle": "Thanks for a smooth onboarding",
+      "participants": [
+        "avatar-11",
+        "avatar-03"
+      ]
+    }
+  ]
+}

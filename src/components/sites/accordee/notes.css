@@ -1,0 +1,696 @@
+.ac-note-editor {
+  position: fixed;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  right: 16px;
+  bottom: 16px;
+  width: min(620px, calc(100vw - 32px));
+  height: min(700px, calc(100dvh - 32px));
+  max-width: 100vw;
+  max-height: 100dvh;
+  border: 1px solid var(--ac-border);
+  border-radius: 16px;
+  background: var(--ac-bg);
+  color: var(--ac-text);
+  box-shadow: 0 20px 70px #0002;
+}
+.ac-note-editor[data-layout="Drawer"] {
+  inset: 0 0 0 auto;
+  width: min(620px, 100vw);
+  height: 100dvh;
+  border-radius: 0;
+}
+.ac-note-editor[data-layout="Full screen"] {
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  border-radius: 0;
+}
+.ac-note-editor[data-layout="Minimize"] {
+  width: min(340px, calc(100vw - 32px));
+  height: 44px;
+  border-radius: 9px;
+}
+.ac-note-resize {
+  position: absolute;
+  z-index: 1;
+  inset: 0 auto auto 0;
+  width: 14px;
+  height: 14px;
+  cursor: nwse-resize;
+  touch-action: none;
+}
+.ac-note-editor > header {
+  height: 44px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--ac-border);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.ac-note-editor > header > button,
+.ac-note-tools button {
+  height: 28px;
+  min-width: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border-radius: 5px;
+  color: var(--ac-muted);
+}
+.ac-note-editor > header > button:hover,
+.ac-note-tools button:hover,
+.ac-note-links button:hover,
+.ac-note-start button:hover,
+.ac-note-byline button:hover,
+.ac-note-handles button:hover {
+  background: var(--ac-hover);
+  color: var(--ac-text);
+}
+.ac-note-editor > header .ac-note-ident {
+  min-width: 0;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ac-text);
+  text-align: left;
+  cursor: inherit;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ac-note-editor > header > span {
+  margin-left: auto;
+}
+.ac-note-editor > header > i {
+  height: 16px;
+  width: 1px;
+  background: var(--ac-border);
+}
+.ac-note-ident .ac-shell-avatar,
+.ac-note-byline button .ac-shell-avatar,
+.ac-notes-grid .ac-shell-avatar {
+  width: 16px;
+  height: 16px;
+}
+.ac-note-scroll {
+  min-height: 0;
+  flex: 1;
+  position: relative;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.ac-note-scroll article {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 680px;
+  padding: 32px 64px 64px 40px;
+}
+.ac-note-tools {
+  position: absolute;
+  right: 12px;
+  top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 1;
+}
+.ac-note-tools button {
+  height: 32px;
+  width: 32px;
+}
+.ac-note-links,
+.ac-note-links > span,
+.ac-note-links button,
+.ac-note-byline,
+.ac-note-byline > button,
+.ac-note-author,
+.ac-note-ai-badge {
+  display: flex;
+  align-items: center;
+}
+.ac-note-links {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ac-note-links > span {
+  gap: 4px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 2px 3px 2px 7px;
+  height: 26px;
+  border: 1px solid var(--ac-border);
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--ac-secondary);
+}
+.ac-note-links > span a {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ac-note-links a:hover {
+  text-decoration: underline;
+}
+.ac-note-links button {
+  height: 28px;
+  padding: 0 6px;
+  gap: 6px;
+  border-radius: 5px;
+  font-size: 13px;
+  color: var(--ac-muted);
+}
+.ac-note-links > span button {
+  height: 20px;
+  width: 20px;
+  padding: 0;
+  justify-content: center;
+}
+.ac-note-title {
+  margin-top: 16px;
+  width: 100%;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+  background: transparent;
+  color: var(--ac-text);
+  outline: none;
+  border: none;
+  letter-spacing: -0.03em;
+}
+.ac-note-title::placeholder {
+  color: color-mix(in srgb, var(--ac-muted) 65%, transparent);
+}
+.ac-note-byline {
+  gap: 6px 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  color: var(--ac-muted);
+  font-size: 14px;
+  line-height: 24px;
+}
+.ac-note-byline b {
+  font-weight: 400;
+}
+.ac-note-author {
+  gap: 8px;
+  color: var(--ac-text);
+}
+.ac-note-author .ac-shell-avatar {
+  width: 20px;
+  height: 20px;
+}
+.ac-note-byline button {
+  height: 26px;
+  gap: 6px;
+  color: var(--ac-text);
+  border-radius: 5px;
+  padding: 0 4px;
+}
+.ac-note-ai-badge {
+  gap: 4px;
+  color: var(--ac-secondary);
+  font-size: 12px;
+  border: 1px solid var(--ac-border);
+  border-radius: 5px;
+  padding: 0 5px;
+}
+.ac-note-blocks {
+  margin-top: 32px;
+}
+.ac-note-block {
+  position: relative;
+}
+.ac-note-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.ac-note-line > span {
+  min-width: 12px;
+  font-size: 14px;
+  line-height: 28px;
+}
+.ac-note-line textarea {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  min-height: 28px;
+  field-sizing: content;
+  resize: none;
+  overflow: hidden;
+  border: 0;
+  background: transparent;
+  color: var(--ac-text);
+  font-size: 14px;
+  line-height: 28px;
+  outline: none;
+}
+.ac-note-line textarea::placeholder {
+  color: color-mix(in srgb, var(--ac-muted) 73%, transparent);
+}
+.ac-note-block[data-kind="h1"] textarea {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 34px;
+}
+.ac-note-block[data-kind="h2"] textarea {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 32px;
+}
+.ac-note-block[data-kind="h3"] textarea {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 28px;
+}
+.ac-note-line > img {
+  max-width: 100%;
+  border-radius: 7px;
+}
+.ac-note-block[data-kind="bullet"] .ac-note-line,
+.ac-note-block[data-kind="number"] .ac-note-line {
+  padding-left: 3px;
+}
+.ac-note-handles {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  right: 100%;
+  height: 28px;
+  opacity: 0;
+  color: var(--ac-muted);
+}
+.ac-note-handles button {
+  display: grid;
+  place-items: center;
+  width: 17px;
+  height: 20px;
+  border-radius: 3px;
+}
+.ac-note-block:hover .ac-note-handles,
+.ac-note-handles:focus-within {
+  opacity: 1;
+}
+.ac-note-start {
+  display: grid;
+  gap: 0;
+  margin-top: 28px;
+}
+.ac-note-start button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ac-secondary);
+  width: 100%;
+  min-height: 36px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  text-align: left;
+  font-size: 14px;
+}
+.ac-note-start button svg,
+.ac-note-start small {
+  color: var(--ac-muted);
+}
+.ac-note-start small {
+  margin: 22px 8px 4px;
+  font-size: 13px;
+}
+.ac-note-commands {
+  position: relative;
+  z-index: 2;
+  background: var(--ac-bg);
+  border: 1px solid var(--ac-border);
+  padding: 4px;
+  border-radius: 8px;
+  box-shadow: 0 5px 18px #0002;
+  width: min(300px, 100%);
+  max-height: 260px;
+  overflow: auto;
+}
+.ac-note-commands button {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 6px;
+  text-align: left;
+  font-size: 13px;
+  border-radius: 5px;
+}
+.ac-note-commands button[data-active="true"] {
+  background: var(--ac-hover);
+}
+.ac-note-commands small {
+  display: block;
+  color: var(--ac-muted);
+  font-size: 12px;
+}
+.ac-note-writing,
+.ac-note-notice {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ac-muted);
+  font-size: 12px;
+}
+.ac-note-writing {
+  padding: 9px 0;
+}
+.ac-note-writing button {
+  margin-left: auto;
+  text-decoration: underline;
+}
+.ac-note-notice {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  border: 1px solid var(--ac-border);
+  background: var(--ac-bg);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.ac-notes-grid {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  align-content: start;
+  padding: 20px;
+}
+.ac-notes-grid > button {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--ac-border);
+  border-radius: 8px;
+  text-align: left;
+  min-width: 0;
+  color: var(--ac-text);
+  font-size: 13px;
+}
+.ac-notes-grid > button:hover {
+  background: var(--ac-hover);
+}
+.ac-notes-grid > button > svg,
+.ac-notes-grid small,
+.ac-notes-grid footer {
+  color: var(--ac-muted);
+}
+.ac-notes-grid strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+.ac-notes-grid span,
+.ac-notes-grid small {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ac-notes-grid p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: var(--ac-secondary);
+}
+.ac-notes-grid footer {
+  margin-top: auto;
+  font-size: 12px;
+}
+@media (max-width: 639px) {
+  .ac-note-scroll article {
+    padding: 24px 24px 60px;
+  }
+  .ac-note-tools,
+  .ac-note-resize {
+    display: none;
+  }
+  .ac-note-editor > header {
+    padding: 0 12px;
+    gap: 6px;
+  }
+  .ac-note-handles button:first-child {
+    display: none;
+  }
+  .ac-note-byline {
+    font-size: 13px;
+  }
+}
+.ac-note-editor .ac-note-ai-badge {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  height: 22px;
+  margin-top: 20px;
+  padding: 2px 10px;
+  border: 0;
+  border-radius: 20px;
+  background: var(--ac-hover);
+  color: var(--ac-secondary);
+  font-size: 12px;
+}
+.ac-note-title {
+  font-weight: 440;
+  letter-spacing: normal;
+}
+.ac-note-byline {
+  margin-top: 12px;
+  gap: 4px 8px;
+}
+.ac-note-byline > button {
+  height: 28px;
+}
+.ac-note-author .ac-agent-mark {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--ac-border);
+  border-radius: 50%;
+  padding: 3px;
+}
+.ac-note-links > span {
+  height: 28px;
+  gap: 6px;
+  font-size: 13px;
+  padding: 2px 4px 2px 8px;
+}
+.ac-note-links > span button {
+  opacity: 0;
+}
+.ac-note-links > span:hover button,
+.ac-note-links > span button:focus-visible {
+  opacity: 1;
+}
+.ac-note-block[data-kind="h1"]:not(:first-child),
+.ac-note-block[data-kind="h2"]:not(:first-child),
+.ac-note-block[data-kind="h3"]:not(:first-child) {
+  padding-top: 12px;
+}
+.ac-note-editor > header .ac-note-ident:hover {
+  background: transparent;
+}
+.ac-note-editor > header button[aria-label="Layout"] {
+  padding: 0 6px;
+  gap: 3px;
+}
+.ac-note-editor .lucide {
+  stroke-width: 1.55;
+}
+.ac-note-editor[data-layout="Drawer"] {
+  position: absolute;
+  inset: 0 0 0 auto;
+  height: 100%;
+  width: min(680px, 100%);
+  border-radius: 0;
+}
+.ac-note-editor[data-layout="Full screen"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.ac-note-minimized {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: min(320px, calc(100vw - 32px));
+  height: 46px;
+  padding: 8px 8px 8px 12px;
+  border: 1px solid var(--ac-border);
+  border-radius: 12px;
+  background: var(--ac-bg);
+  box-shadow: 0 10px 25px #0002;
+  color: var(--ac-muted);
+}
+.ac-note-minimized button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+}
+.ac-note-minimized button:first-of-type {
+  display: block;
+  flex: 1;
+  width: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  font-size: 13px;
+  color: var(--ac-text);
+}
+.ac-note-minimized button:hover {
+  background: var(--ac-hover);
+}
+@media (max-width: 767px) {
+  .ac-note-editor[data-layout="Drawer"] {
+    top: 4px;
+    height: calc(100% - 4px);
+    border-width: 1px 0 0;
+    border-radius: 12px 12px 0 0;
+  }
+}
+.ac-notes-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 16px;
+}
+.ac-notes-grid section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ac-notes-grid h2 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 4px;
+  line-height: 20px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--ac-secondary);
+}
+.ac-notes-grid h2 small {
+  padding: 0 4px;
+  background: var(--ac-active);
+  height: 16px;
+  line-height: 16px;
+  font-size: 11px;
+  border-radius: 4px;
+  color: var(--ac-muted);
+}
+.ac-notes-grid section > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.ac-note-card {
+  display: flex;
+  flex-direction: column;
+  height: 172px;
+  text-align: left;
+  cursor: pointer;
+  padding: 16px;
+  border: 1px solid var(--ac-border);
+  border-radius: 12px;
+  background: var(--ac-bg);
+  box-shadow: 0 1px 2px #0001;
+  min-width: 0;
+  font-size: 13px;
+}
+.ac-note-card:hover {
+  border-color: color-mix(in srgb, var(--ac-muted) 60%, var(--ac-border));
+}
+.ac-note-card header,
+.ac-note-card footer,
+.ac-note-card a,
+.ac-note-card small,
+.ac-note-card footer > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.ac-note-card header {
+  min-height: 28px;
+}
+.ac-note-card header small,
+.ac-note-card footer a {
+  margin-left: auto;
+}
+.ac-note-card strong {
+  font-size: 14px;
+  font-weight: 440;
+  margin-top: 12px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.ac-note-card p {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--ac-muted);
+  -webkit-line-clamp: 2;
+}
+.ac-note-card footer {
+  margin-top: auto;
+  color: var(--ac-text);
+  font-size: 13px;
+}
+.ac-note-card footer a {
+  color: var(--ac-secondary);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.ac-note-card footer .ac-shell-avatar,
+.ac-note-card footer .ac-agent-mark {
+  width: 20px;
+  height: 20px;
+}
+.ac-note-card footer .ac-agent-mark {
+  padding: 3px;
+  border-radius: 50%;
+  border: 1px solid var(--ac-border);
+}
+.ac-note-card a:hover {
+  text-decoration: underline;
+}
+@media (min-width: 1536px) {
+  .ac-notes-grid section > div {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 1023px) {
+  .ac-notes-grid section > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 639px) {
+  .ac-notes-grid section > div {
+    grid-template-columns: 1fr;
+  }
+}

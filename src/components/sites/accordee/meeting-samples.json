@@ -1,0 +1,682 @@
+[
+  {
+    "id": "health-check",
+    "title": "Health check",
+    "date": "2026-10-15",
+    "start": 870,
+    "duration": 30,
+    "company": "Vistula Software",
+    "href": "/customers/31",
+    "mesh": "g2",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt120-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "Veronica Han",
+        "role": "Founder & CEO · Vistula Software",
+        "avatar": "a17"
+      },
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Your team",
+        "avatar": "a17"
+      }
+    ],
+    "agent": "Clara",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [
+      "Health check · notes"
+    ],
+    "agenda": ""
+  },
+  {
+    "id": "monthly-check-in",
+    "title": "Monthly check-in",
+    "date": "2026-10-19",
+    "start": 630,
+    "duration": 30,
+    "company": "Quantum Innovations",
+    "href": "/customers/3",
+    "mesh": "g1",
+    "service": "Microsoft Teams",
+    "room": "https://teams.microsoft.com/l/meetup-join/mt-117",
+    "color": "violet",
+    "people": [
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Founder & CEO · Quantum Innovations",
+        "avatar": "a19"
+      },
+      {
+        "name": "John Harry",
+        "role": "Your team",
+        "avatar": "a12"
+      }
+    ],
+    "agent": "None",
+    "flags": {},
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "kickoff-retro",
+    "title": "Kickoff retro",
+    "date": "2026-10-21",
+    "start": 660,
+    "duration": 30,
+    "company": "NexGen Solutions",
+    "href": "/customers/4",
+    "mesh": "g6",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt115-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "Veronica Han",
+        "role": "Founder & CEO · NexGen Solutions",
+        "avatar": "a17"
+      },
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Your team",
+        "avatar": "a17"
+      }
+    ],
+    "agent": "Clara",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [
+      "Kickoff retro · notes"
+    ],
+    "agenda": ""
+  },
+  {
+    "id": "discovery-call",
+    "title": "Discovery call",
+    "date": "2026-10-22",
+    "start": 900,
+    "duration": 45,
+    "company": "Dynamo Systems",
+    "href": "/customers/24",
+    "mesh": "g5",
+    "service": "Zoom",
+    "room": "https://zoom.us/j/8000918604",
+    "color": "blue",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · Dynamo Systems",
+        "avatar": "a12"
+      },
+      {
+        "name": "Oliver Whitfield",
+        "role": "IT Lead · Dynamo Systems",
+        "avatar": "a25"
+      },
+      {
+        "name": "Veronica Han",
+        "role": "Your team",
+        "avatar": "a08"
+      }
+    ],
+    "agent": "Rune",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [
+      "Discovery call · notes"
+    ],
+    "agenda": ""
+  },
+  {
+    "id": "implementation-sync",
+    "title": "Implementation sync",
+    "date": "2026-10-26",
+    "start": 600,
+    "duration": 30,
+    "company": "Pinnacle Software",
+    "href": "/customers/10",
+    "mesh": "g6",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt108-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · Pinnacle Software",
+        "avatar": "a12"
+      },
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Your team",
+        "avatar": "a17"
+      }
+    ],
+    "agent": "None",
+    "flags": {},
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "product-demo",
+    "title": "Product demo",
+    "date": "2026-10-26",
+    "start": 960,
+    "duration": 45,
+    "company": "Bosphorus Systems",
+    "href": "/customers/38",
+    "mesh": "g3",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt107-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · Bosphorus Systems",
+        "avatar": "a12"
+      },
+      {
+        "name": "Priya Lindqvist",
+        "role": "VP of Sales · Bosphorus Systems",
+        "avatar": "a12"
+      },
+      {
+        "name": "Jane Moore",
+        "role": "Your team",
+        "avatar": "a03"
+      }
+    ],
+    "agent": "Rune",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [
+      "Product demo · notes"
+    ],
+    "agenda": ""
+  },
+  {
+    "id": "onboarding-kickoff",
+    "title": "Onboarding kickoff",
+    "date": "2026-10-27",
+    "start": 570,
+    "duration": 45,
+    "company": "NexGen Solutions",
+    "href": "/customers/4",
+    "mesh": "g6",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt103-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "Veronica Han",
+        "role": "Founder & CEO · NexGen Solutions",
+        "avatar": "a17"
+      },
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Your team",
+        "avatar": "a17"
+      }
+    ],
+    "agent": "Clara",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [
+      "Onboarding kickoff · notes"
+    ],
+    "agenda": "Introductions, rollout timeline, admin setup and data import plan."
+  },
+  {
+    "id": "quarterly-business-review",
+    "title": "Quarterly business review",
+    "date": "2026-10-27",
+    "start": 840,
+    "duration": 60,
+    "company": "Quantum Innovations",
+    "href": "/customers/3",
+    "mesh": "g1",
+    "service": "Zoom",
+    "room": "https://zoom.us/j/8000807738",
+    "color": "blue",
+    "people": [
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Founder & CEO · Quantum Innovations",
+        "avatar": "a19"
+      },
+      {
+        "name": "Veronica Han",
+        "role": "Your team",
+        "avatar": "a08"
+      }
+    ],
+    "agent": "Rune",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": "Usage trends, goals for next quarter and open support tickets."
+  },
+  {
+    "id": "contract-extension-meeting",
+    "title": "Contract extension meeting",
+    "date": "2026-10-28",
+    "start": 620,
+    "duration": 40,
+    "company": "Pinnacle Software",
+    "href": "/customers/10",
+    "mesh": "g6",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt101-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · Pinnacle Software",
+        "avatar": "a12"
+      },
+      {
+        "name": "Jane Moore",
+        "role": "Your team",
+        "avatar": "a03"
+      }
+    ],
+    "agent": "Rune",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": "Walk through the two extension options, confirm seat count for 2027 and agree on a signing date."
+  },
+  {
+    "id": "support-escalation",
+    "title": "Support escalation",
+    "date": "2026-10-28",
+    "start": 900,
+    "duration": 30,
+    "company": "Dynamo Systems",
+    "href": "/customers/24",
+    "mesh": "g5",
+    "service": "Microsoft Teams",
+    "room": "https://teams.microsoft.com/l/meetup-join/mt-110",
+    "color": "violet",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · Dynamo Systems",
+        "avatar": "a12"
+      },
+      {
+        "name": "Oliver Whitfield",
+        "role": "IT Lead · Dynamo Systems",
+        "avatar": "a25"
+      },
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Your team",
+        "avatar": "a17"
+      }
+    ],
+    "agent": "Clara",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "renewal-check-in",
+    "title": "Renewal check-in",
+    "date": "2026-10-29",
+    "start": 660,
+    "duration": 30,
+    "company": "ByteWave Technologies",
+    "href": "/customers/17",
+    "mesh": "g4",
+    "service": "Microsoft Teams",
+    "room": "https://teams.microsoft.com/l/meetup-join/mt-104",
+    "color": "violet",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · ByteWave Technologies",
+        "avatar": "a12"
+      },
+      {
+        "name": "Oliver Tanaka",
+        "role": "IT Lead · ByteWave Technologies",
+        "avatar": "a07"
+      },
+      {
+        "name": "Jane Moore",
+        "role": "Your team",
+        "avatar": "a03"
+      }
+    ],
+    "agent": "None",
+    "flags": {},
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "pricing-discussion",
+    "title": "Pricing discussion",
+    "date": "2026-10-29",
+    "start": 930,
+    "duration": 45,
+    "company": "Dynamo Systems",
+    "href": "/customers/24",
+    "mesh": "g5",
+    "service": "Zoom",
+    "room": "https://zoom.us/j/8000831495",
+    "color": "blue",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · Dynamo Systems",
+        "avatar": "a12"
+      },
+      {
+        "name": "Veronica Han",
+        "role": "Your team",
+        "avatar": "a08"
+      }
+    ],
+    "agent": "Theo",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "security-review",
+    "title": "Security review",
+    "date": "2026-10-30",
+    "start": 780,
+    "duration": 60,
+    "company": "Vistula Software",
+    "href": "/customers/31",
+    "mesh": "g2",
+    "service": "Microsoft Teams",
+    "room": "https://teams.microsoft.com/l/meetup-join/mt-106",
+    "color": "violet",
+    "people": [
+      {
+        "name": "Veronica Han",
+        "role": "Founder & CEO · Vistula Software",
+        "avatar": "a17"
+      },
+      {
+        "name": "John Harry",
+        "role": "Your team",
+        "avatar": "a12"
+      }
+    ],
+    "agent": "Rune",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "expansion-planning",
+    "title": "Expansion planning",
+    "date": "2026-10-31",
+    "start": 600,
+    "duration": 60,
+    "company": "Quantum Innovations",
+    "href": "/customers/3",
+    "mesh": "g1",
+    "service": "Zoom",
+    "room": "https://zoom.us/j/8000863171",
+    "color": "blue",
+    "people": [
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Founder & CEO · Quantum Innovations",
+        "avatar": "a19"
+      },
+      {
+        "name": "Veronica Han",
+        "role": "Your team",
+        "avatar": "a08"
+      }
+    ],
+    "agent": "Aether",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "executive-sponsor-call",
+    "title": "Executive sponsor call",
+    "date": "2026-11-03",
+    "start": 540,
+    "duration": 30,
+    "company": "NexGen Solutions",
+    "href": "/customers/4",
+    "mesh": "g6",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt111-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "Veronica Han",
+        "role": "Founder & CEO · NexGen Solutions",
+        "avatar": "a17"
+      },
+      {
+        "name": "Jane Moore",
+        "role": "Your team",
+        "avatar": "a03"
+      }
+    ],
+    "agent": "Rune",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "data-migration-review",
+    "title": "Data migration review",
+    "date": "2026-11-04",
+    "start": 810,
+    "duration": 60,
+    "company": "ByteWave Technologies",
+    "href": "/customers/17",
+    "mesh": "g4",
+    "service": "Zoom",
+    "room": "https://zoom.us/j/8000886928",
+    "color": "blue",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · ByteWave Technologies",
+        "avatar": "a12"
+      },
+      {
+        "name": "John Harry",
+        "role": "Your team",
+        "avatar": "a12"
+      }
+    ],
+    "agent": "Rune",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "training-session",
+    "title": "Training session",
+    "date": "2026-11-05",
+    "start": 660,
+    "duration": 90,
+    "company": "Vistula Software",
+    "href": "/customers/31",
+    "mesh": "g2",
+    "service": "Microsoft Teams",
+    "room": "https://teams.microsoft.com/l/meetup-join/mt-113",
+    "color": "violet",
+    "people": [
+      {
+        "name": "Veronica Han",
+        "role": "Founder & CEO · Vistula Software",
+        "avatar": "a17"
+      },
+      {
+        "name": "Mei Lindqvist",
+        "role": "Head of Operations · Vistula Software",
+        "avatar": "a11"
+      },
+      {
+        "name": "Lily Sinh Katty",
+        "role": "Your team",
+        "avatar": "a17"
+      }
+    ],
+    "agent": "None",
+    "flags": {},
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "renewal-negotiation",
+    "title": "Renewal negotiation",
+    "date": "2026-11-06",
+    "start": 840,
+    "duration": 45,
+    "company": "Bosphorus Systems",
+    "href": "/customers/38",
+    "mesh": "g3",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt114-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · Bosphorus Systems",
+        "avatar": "a12"
+      },
+      {
+        "name": "Veronica Han",
+        "role": "Your team",
+        "avatar": "a08"
+      }
+    ],
+    "agent": "Theo",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "roadmap-preview",
+    "title": "Roadmap preview",
+    "date": "2026-11-10",
+    "start": 960,
+    "duration": 45,
+    "company": "Pinnacle Software",
+    "href": "/customers/10",
+    "mesh": "g6",
+    "service": "Zoom",
+    "room": "https://zoom.us/j/8000934442",
+    "color": "blue",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · Pinnacle Software",
+        "avatar": "a12"
+      },
+      {
+        "name": "Jane Moore",
+        "role": "Your team",
+        "avatar": "a03"
+      }
+    ],
+    "agent": "Aether",
+    "flags": {
+      "Summarize the call": true,
+      "Capture action items": true,
+      "Assist live": false
+    },
+    "notes": [],
+    "agenda": ""
+  },
+  {
+    "id": "contract-signing",
+    "title": "Contract signing",
+    "date": "2026-11-12",
+    "start": 600,
+    "duration": 30,
+    "company": "ByteWave Technologies",
+    "href": "/customers/17",
+    "mesh": "g4",
+    "service": "Google Meet",
+    "room": "https://meet.google.com/mt119-acc-ord",
+    "color": "emerald",
+    "people": [
+      {
+        "name": "John Harry",
+        "role": "Founder & CEO · ByteWave Technologies",
+        "avatar": "a12"
+      },
+      {
+        "name": "Oliver Tanaka",
+        "role": "IT Lead · ByteWave Technologies",
+        "avatar": "a07"
+      },
+      {
+        "name": "Veronica Han",
+        "role": "Your team",
+        "avatar": "a08"
+      }
+    ],
+    "agent": "None",
+    "flags": {},
+    "notes": [],
+    "agenda": ""
+  }
+]
